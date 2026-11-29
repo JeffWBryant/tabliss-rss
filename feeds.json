@@ -1,9 +1,16 @@
 {
-  "updated": "2026-11-29T01:07:48.601523+00:00",
+  "updated": "2026-11-29T09:15:51.152005+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Arrow Video Reveals ‘The Hidden’, ‘Eyes of a Stranger’, ‘Stephen King’s Cat’s Eye’ and ‘A Bay of Blood’ in February 2027 Releases",
+          "link": "https://bloody-disgusting.com/home-video/3976956/arrow-video-reveals-the-hidden-eyes-of-a-stranger-stephen-kings-cats-eye-and-a-bay-of-blood-in-february-2027-releases/",
+          "description": "Arrow Video is dipping into the Warner Bros. catalogue once again, announcing 4K UHD releases of the sci-fi horror cult favorite The Hidden and Stephen King’s Cat’s Eye, as well as a Blu-Ray release of Eyes of a Stranger. And in case you passed on Severin’s release of Mario Bava‘s A Bay of Blood, Ar",
+          "date": "2026-11-29T01:21:35+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/11/abayofblood.jpg?resize=1000%2C1000&#038;ssl=1"
+        },
         {
           "title": "‘The Holy Boy’ Review: A Strange Town Hides a Terrifying Secret in Paolo Strippoli’s Morality Chiller",
           "link": "https://bloody-disgusting.com/reviews/3976960/the-holy-boy-review-a-strange-town-hides-a-terrifying-secret-in-paolo-strippolis-morality-chiller/",
@@ -66,13 +73,6 @@
           "description": "The doors of Good Mourning Funeral Home are officially open. Developer Happy Volcano and publisher Oro Interactive’s Grave Mistakes is out now on Steam, with up to 4 players given the responsibility of running the local funeral home. As an extra bonus, the game is available with a 25% launch discoun",
           "date": "2026-11-27T14:30:20+00:00",
           "image": ""
-        },
-        {
-          "title": "‘Cronos: The New Dawn – The Final Countdown Edition’ Announced for December 3 Release",
-          "link": "https://bloody-disgusting.com/video-games/3976943/cronos-the-new-dawn-the-final-countdown-edition-announced-for-december-3-release/",
-          "description": "Arriving on the same day as the launch of the Lazarus DLC, Bloober Team has announced The Final Countdown Edition of Cronos: The New Dawn for those looking for a stocking stuffer this holiday season. Launching December 3 for PC via Steam and the Epic Games Store, the PlayStation 5, the Xbox Series, ",
-          "date": "2026-11-27T12:30:39+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/11/cronosfinalcountdown.jpg?resize=1920%2C1080&#038;ssl=1"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Iron Man PS5 Dev's Website Updated Before The Game Awards",
+          "link": "https://www.pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
+          "description": "Suited and booted? Eagle-eyed fans have noticed a new website for Marvel’s Iron Man dev Motive, suggesting updates about the game may be imminent. You may recall an internal trailer leaked earlier this year , which was confirmed by the studio. “See you when we’re ready,” it said at the time. Read th",
+          "date": "2026-11-29T01:15:00+00:00",
+          "image": "https://images.pushsquare.com/c5e9a77de901c/large.jpg"
+        },
+        {
           "title": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
           "link": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
           "description": "Drone on. GTA 6’s Platinum Trophy will require real dedication, as you’ll need to do and see virtually everything in the game to unlock it. While Rockstar doesn’t demand 100% to achieve, well, 100% completion , you’re going to need to commit 100s of hours to unlock almost all the content in the game",
@@ -441,13 +448,6 @@
           "description": "Criminally overrated? It's been a full week since GTA 6 released, if you can believe it. After years and years and years of waiting for it to finally arrive, I hope that you've been enjoying your life in Leonida. I say that because it's quite obviously time to rate the game for yourself. Read the fu",
           "date": "2026-11-27T17:00:00+00:00",
           "image": "https://images.pushsquare.com/5c29f24b0ef7b/large.jpg"
-        },
-        {
-          "title": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free",
-          "link": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free",
-          "description": "Gone fishin'. Developer Team Cherry has announced the release date and pricing for Sea of Sorrow , the DLC for Hollow Knight: Silksong , and it's great news on both accounts. As revealed in its recent Cherry Time presentation , Sea of Sorrow will make its launch on 11th December, 2026, and even bett",
-          "date": "2026-11-27T16:30:00+00:00",
-          "image": "https://images.pushsquare.com/9e672d76c84a3/large.jpg"
         }
       ]
     },
