@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:49:18.226579+00:00",
+  "updated": "2026-11-29T01:07:48.601523+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy",
+          "link": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
+          "description": "Drone on. GTA 6’s Platinum Trophy will require real dedication, as you’ll need to do and see virtually everything in the game to unlock it. While Rockstar doesn’t demand 100% to achieve, well, 100% completion , you’re going to need to commit 100s of hours to unlock almost all the content in the game",
+          "date": "2026-11-29T01:00:00+00:00",
+          "image": "https://images.pushsquare.com/d52f1387c45d1/large.jpg"
+        },
+        {
           "title": "Poll: Are You Happy with Your PS Plus Essential Games for December 2026?",
           "link": "https://www.pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026",
           "description": "Plus or minus? Well, here we are. This is the final PS Plus Essential poll of 2026, and I'm left wondering where the last 12 months have gone! Looking back on PS Plus' offerings over the course of the year, it's been a fairly strong period for the subscription service. Most of these polls have been ",
@@ -441,13 +448,6 @@
           "description": "Gone fishin'. Developer Team Cherry has announced the release date and pricing for Sea of Sorrow , the DLC for Hollow Knight: Silksong , and it's great news on both accounts. As revealed in its recent Cherry Time presentation , Sea of Sorrow will make its launch on 11th December, 2026, and even bett",
           "date": "2026-11-27T16:30:00+00:00",
           "image": "https://images.pushsquare.com/9e672d76c84a3/large.jpg"
-        },
-        {
-          "title": "Review: Zero Parades: Director's Cut (PS5) - A Riveting Spy Thriller That Still Lacks Disco Elysium's Bite",
-          "link": "https://www.pushsquare.com/reviews/ps5/zero-parades-directors-cut",
-          "description": "The devil is in the details. I’m on sub-level three of a long-abandoned rocket silo, reading heavily redacted files by flashlight. Most of the screen is black, save for a little pang of light from my torch, and my heart beats rapidly as I comb through reams of text on the right of the screen. It’s n",
-          "date": "2026-11-27T16:00:00+00:00",
-          "image": "https://images.pushsquare.com/reviews/ps5/zero-parades-directors-cut/large.jpg"
         }
       ]
     },
