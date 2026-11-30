@@ -1,9 +1,16 @@
 {
-  "updated": "2026-11-29T18:07:58.419861+00:00",
+  "updated": "2026-11-30T00:39:02.299794+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Horror Job Sim ‘Retail Hell’ Heading to Consoles [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3976983/horror-job-sim-retail-hell-heading-to-consoles-trailer/",
+          "description": "Console fans will be able to join Steam players in Feardemic and developer LEAP Game Studios’ psychological horror job sim game Retail Hell. Released to Steam this past May, Retail Hell will be coming to the PlayStation 5, Xbox Series, and the Nintendo Switch. No release date has been announced for ",
+          "date": "2026-11-29T18:30:40+00:00",
+          "image": ""
+        },
         {
           "title": "Physical Edition of ‘Backrooms Level X’ Available Now for PlayStation 5 [Trailer]",
           "link": "https://bloody-disgusting.com/video-games/3976979/physical-edition-of-backrooms-level-x-available-now-for-playstation-5-trailer/",
@@ -66,13 +73,6 @@
           "description": "Many other forms of media create stories that have you sit with discomfort, but it’s harder to pull off in a video game. With the medium being so active, it needs the player to want to continue for the story to move forward. If it’s making the player squirm, they’ll often put the controller down […]",
           "date": "2026-11-27T16:00:46+00:00",
           "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/11/aminima03.jpg?resize=1920%2C1080&#038;ssl=1"
-        },
-        {
-          "title": "5 Hidden Gem Horror Movies from the Early 2000s Worth Revisiting",
-          "link": "https://bloody-disgusting.com/editorials/3976584/5-underrated-horror-movies-from-the-2000s/",
-          "description": "Horror fans may remember the early aughts as an era dominated by J-Horror and studio-backed remakes, but that has more to do with a generalized lack of independent marketing and distribution than a lack of quality horror flicks. As a matter of fact, there were actually plenty of great genre movies t",
-          "date": "2026-11-27T15:00:39+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2024/05/Reeker-2005-Devon-Gummersall.jpg?resize=1024%2C576&#038;ssl=1"
         }
       ]
     },
