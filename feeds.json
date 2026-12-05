@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:25:54.311938+00:00",
+  "updated": "2026-12-05T23:25:31.562477+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -80,6 +80,13 @@
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
         {
+          "title": "Anthony Ippolito and Peter Farrelly Talk Finding I Play Rocky’s Sylvester Stallone",
+          "link": "https://www.denofgeek.com/movies/anthony-ippolito-peter-farrelly-finding-stallone-i-play-rocky/",
+          "description": "If you’ve seen I Play Rocky, the new film from director Peter Farrelly (the Oscar-winning Green Book), you’ve probably been KO’d by the performance from Anthony Ippolito as Sylvester Stallone. Far from being a “Rocky plays Rocky” farce, Ippolito is equally the charming, witty, and driven Stallone an",
+          "date": "2026-12-05T22:15:42+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/11/Sylvester-Stallone-in-I-Play-Rocky-Review.jpg"
+        },
+        {
           "title": "Mad Cave and the Tragedy of Indie Comics",
           "link": "https://www.denofgeek.com/comics/mad-cave-and-the-tragedy-of-indie-comics/",
           "description": "Mad Cave Studios has recently made headlines, but not in the way that comic fans might want. Two weeks ago, news broke that the publisher was laying off staff members. This followed a previous cut that saw a pair of editors and a pair of executives depart. Prior to that, a report from Graphic Policy",
@@ -141,19 +148,19 @@
           "description": "There's nothing wrong with suspending disbelief when you're watching a movie. Nobody goes to see an action film expecting every car chase to follow the rules of physics. But some scenes are so ridiculous that you start wondering how the characters managed to pull them off in the first place. Could I",
           "date": "2026-12-04T13:15:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-12.jpg"
-        },
-        {
-          "title": "Holiday Movie Season Preview: Beyond Just Dunesday!",
-          "link": "https://www.denofgeek.com/movies/holiday-movie-season-preview-beyond-just-dunesday/",
-          "description": "The holiday season is upon us, and the goodies and feasts aren’t just for family gatherings. Movie studios close out their year by offering their very best to viewers, from spectacular blockbusters to respectable awards players. Of course everyone knows that we’ll finally see both Avengers: Doomsday",
-          "date": "2026-12-04T13:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Dune-and-Avengers-Doomsday.jpg"
         }
       ]
     },
     "Fangoria": {
       "url": "https://www.fangoria.com/feed/",
       "articles": [
+        {
+          "title": "PARANORMAL ACTIVITY On Broadway Scared Me In A Way The Film Could Not",
+          "link": "https://www.fangoria.com/paranormal-activity-broadway-review/",
+          "description": "PARANORMAL ACTIVITY didn't hit as hard after it became a cultural phenomenon in 2007, but the Broadway production offers a new way to experience the scares.",
+          "date": "2026-12-05T18:00:18+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/08/PARANORMAL_ACTIVITY_BOSTON_1381_PJZEDIT_v001.jpg"
+        },
         {
           "title": "Free Horror Movies Streaming This Month",
           "link": "https://www.fangoria.com/free-horror-movies-streaming-this-month/",
@@ -216,13 +223,6 @@
           "description": "Here’s when you can take a bite of James A. Janisse and Chelsea Rebecca’s debut horror anthology.",
           "date": "2026-12-03T19:01:26+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/10/Screenshot-2026-10-11-at-9.48.35-PM-scaled-e1796323296545.png"
-        },
-        {
-          "title": "An Award-Winning International Horror Movie Is Coming To Cinemas For A Limited Time",
-          "link": "https://www.fangoria.com/the-vile-regal-cinemas/",
-          "description": "The year might be coming to an end, but Dark Sky Films is bringing one last, award-winning horror film to Regal Cinemas. Get all the details here.",
-          "date": "2026-12-03T18:03:54+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/unnamed.jpg"
         }
       ]
     },
@@ -380,6 +380,27 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Fortnite Goes First-Person in New Infinite Season on PS5",
+          "link": "https://www.pushsquare.com/news/2026/12/fortnite-goes-first-person-in-new-infinite-season-on-ps5",
+          "description": "Temporary timed mode joins new gimmicks. Fortnite is adding a time limited first-person Battle Royale mode to its stable of established third-person playlists. The mode – which will be available temporarily, presumably as a testing ground – is part of the live service’s highly anticipated new Infini",
+          "date": "2026-12-05T20:15:00+00:00",
+          "image": "https://images.pushsquare.com/5f629110775be/large.jpg"
+        },
+        {
+          "title": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
+          "link": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
+          "description": "Fun racing missions for kids. The next major update for Gran Turismo 7 , due out on 10th December, will include tons of content for established players. However, one thing that stood out to me is the new Family Mode, which includes a bunch of racing-themed minigames for kids. This actually looks lik",
+          "date": "2026-12-05T19:45:00+00:00",
+          "image": "https://images.pushsquare.com/f57bc9f83ce65/large.jpg"
+        },
+        {
+          "title": "Capcom's Bringing Resident Evil Veronica to The Game Awards",
+          "link": "https://www.pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards",
+          "description": "Streaming on Thursday, 10th December. Geoff Keighley has confirmed our next look at Resident Evil Veronica will be part of The Game Awards next week. In a social media post, he shared the game will be part of the show via an image and caption: \"Thursday, you're cordially invited to Rockfort Island.\"",
+          "date": "2026-12-05T18:30:00+00:00",
+          "image": "https://images.pushsquare.com/e1f757d3db12a/large.jpg"
+        },
+        {
           "title": "Beloved Power Rangers PS4 Fighter Suddenly Delisted, Going Offline",
           "link": "https://www.pushsquare.com/news/2026/12/beloved-power-rangers-ps4-fighter-suddenly-delisted-going-offline",
           "description": "Off the grid. Beloved Power Rangers fighting game Battle for the Grid will be delisted immediately on the PS Store . The PS4 brawler from 2019 built up a cult audience for its surprisingly strong 3-on-3 gameplay and fairly innovative online feature set for the time. Read the full article on pushsqua",
@@ -427,27 +448,6 @@
           "description": "Finger on the Pulse. The new PlayStation Pulse Wireless Headset is a sequel of sorts to the PlayStation Pulse Elite from 2024. It is the cheaper of two models (the other being the Pulse Edge), and promises superior sound quality without the meaty price tag. I’ve been testing these over the last few ",
           "date": "2026-12-04T19:00:00+00:00",
           "image": "https://images.pushsquare.com/b459aa27f0c6f/large.jpg"
-        },
-        {
-          "title": "Poll: Vote for Your PS5 Game of the Year 2026",
-          "link": "https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-year-2026",
-          "description": "Help decide Push Square's GOTY. Our Game of the Year coverage on Push Square begins right here, right now, with one of the most important parts of the whole thing: the community poll. Longtime readers will know that this is where you get to have your say in our official Game of the Year rankings. Yo",
-          "date": "2026-12-04T17:00:00+00:00",
-          "image": "https://images.pushsquare.com/863e9387164e3/large.jpg"
-        },
-        {
-          "title": "New Wolverine PS5 Patch Adds Suit, More Combat Trials, and Permadeath Mode for Free",
-          "link": "https://www.pushsquare.com/news/2026/12/new-wolverine-ps5-patch-adds-suit-more-combat-trials-and-permadeath-mode-for-free",
-          "description": "Update available to download now. Insomniac has revealed that a new Marvel's Wolverine update goes live on PS5 today that adds an additional suit, more Nightmare Trials, new abilities, and a permadeath mode to the game. Patch 1.003.000 is available to download now, weighing in at 1.721GB. Read the f",
-          "date": "2026-12-04T16:30:00+00:00",
-          "image": "https://images.pushsquare.com/e2e45d1fd8316/large.jpg"
-        },
-        {
-          "title": "Level-5 Says You Can't Post Professor Layton Puzzle Solutions Online",
-          "link": "https://www.pushsquare.com/news/2026/12/level-5-says-you-cant-post-professor-layton-puzzle-solutions-online",
-          "description": "It's prohibited, apparently. I understand the puzzles in Professor Layton and the New World of Steam are the entire point of the game, but I’m not really sure how Level-5 believes it’s going to prohibit fans from sharing solutions online. In a new guidelines page , the Japanese dev says it’s “prohib",
-          "date": "2026-12-04T16:00:00+00:00",
-          "image": "https://images.pushsquare.com/ff64b32f90a79/large.jpg"
         }
       ]
     },
