@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:04:28.276378+00:00",
+  "updated": "2026-12-05T08:16:57.731316+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,20 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Talking Point: What Are You Playing This Weekend? - Issue 661",
+          "link": "https://www.pushsquare.com/news/2026/12/talking-point-what-are-you-playing-this-weekend-issue-661",
+          "description": "A legendary issue. How are we feeling about GTA 6 now it's been out a couple of weeks? Still enjoying it? Finished it? Maybe you're playing something new already, like Rayman Legends Retold . It'll be interesting to hear how you're getting on. Aaron Bayne It's another weekend of GTA 6. I'm on Chapte",
+          "date": "2026-12-05T01:00:00+00:00",
+          "image": "https://images.pushsquare.com/397624be7d5eb/large.jpg"
+        },
+        {
+          "title": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More",
+          "link": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
+          "description": "Jak for good? Wow, it’s been 25 years since Jak & Daxter: The Precursor Legacy . Naughty Dog’s classic PS2 platformer may not have had the cultural impact of Crash Bandicoot or the longevity of Ratchet & Clank , but it’s still a great game. I personally think the franchise peaked with its first inst",
+          "date": "2026-12-05T00:30:00+00:00",
+          "image": "https://images.pushsquare.com/ccc8ebc58a85e/large.jpg"
+        },
+        {
           "title": "Hardware Review: PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight",
           "link": "https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight",
           "description": "Finger on the Pulse. The new PlayStation Pulse Wireless Headset is a sequel of sorts to the PlayStation Pulse Elite from 2024. It is the cheaper of two models (the other being the Pulse Edge), and promises superior sound quality without the meaty price tag. I’ve been testing these over the last few ",
@@ -434,20 +448,6 @@
           "description": "The story continues, and your choices carry over. AdHoc Studio has confirmed that a second season of Dispatch is officially happening, with development currently in the early stages. Robert Robertson voice actor Aaron Paul ( Breaking Bad ) shared the news on stage at Dispatch: Night Shift, a one-nig",
           "date": "2026-12-04T10:30:00+00:00",
           "image": "https://images.pushsquare.com/d77e96ae3f77c/large.jpg"
-        },
-        {
-          "title": "The Talos Principle 3 Asks the Big Questions When It Launches on PS5 in March",
-          "link": "https://www.pushsquare.com/news/2026/12/the-talos-principle-3-asks-the-big-questions-when-it-launches-on-ps5-in-march",
-          "description": "Puzzling indeed. Publisher Devolver Digital and developer Croteam have announced the release date for The Talos Principle 3 , the third and final game in the acclaimed puzzle series. It comes to PS5 on 11th March, 2027, as revealed in this brief new trailer: Read the full article on pushsquare.com",
-          "date": "2026-12-04T10:00:00+00:00",
-          "image": "https://images.pushsquare.com/12584ef81bd48/large.jpg"
-        },
-        {
-          "title": "PS1 FPS Alien Trilogy Revived by Nightdive for PS5",
-          "link": "https://www.pushsquare.com/news/2026/12/ps1-fps-alien-trilogy-revived-by-nightdive-for-ps5",
-          "description": "Let 'er Ripley. Hands up if you had Alien Trilogy on PS1. The 1996 Probe Entertainment FPS was always on the shelf at my local Woolworths (UK readers will remember) but I personally never picked it up. Read the full article on pushsquare.com",
-          "date": "2026-12-04T03:00:00+00:00",
-          "image": "https://images.pushsquare.com/455654b00a2d0/large.jpg"
         }
       ]
     },
