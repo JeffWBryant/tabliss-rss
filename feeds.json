@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-06T04:13:24.081947+00:00",
+  "updated": "2026-12-06T13:51:18.075103+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Zombie Survival Sim ‘God Save Birmingham’ Launches Into Early Access March 2027 [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3977600/zombie-survival-sim-god-save-birmingham-launches-into-early-access-march-2027-trailer/",
+          "description": "After all of the playtests, Kakao Games and developer Ocean Drive Studio have finally announced that their physics-driven zombie survival simulator God Save Birmingham will launch into Early Access on Steam in March 2027. The Early Access version will contain the “foundational vision” for the game: ",
+          "date": "2026-12-06T12:30:19+00:00",
+          "image": ""
+        },
         {
           "title": "13 New Horror Movies Released This Week – Friday, December 4",
           "link": "https://bloody-disgusting.com/movie/3977566/13-new-horror-movies-released-this-week-friday-december-4/",
@@ -65,13 +72,6 @@
           "link": "https://bloody-disgusting.com/movie/3977535/asia-argento-starring-death-has-no-master-lands-u-s-distribution-following-oscar-submission/",
           "description": "Venezuela’s official Oscar submission, the psychological thriller Death Has No Master, has been picked up for U.S. distribution by Dark Sky Films for a theatrical release in 2027. Writer/Director Jorge Thielen Armand’s psychological horror movie stars Asia Argento, Dogreika Tovar, and Jorge Thielen ",
           "date": "2026-12-04T18:15:58+00:00",
-          "image": ""
-        },
-        {
-          "title": "‘Happy Death Day’s Jessica Rothe Sells Pitch ‘The Woman in the Barn’ to Blumhouse Atomic",
-          "link": "https://bloody-disgusting.com/movie/3977534/blumhouse-atomic-jessica-rothe-the-woman-in-the-barn/",
-          "description": "It’s Jessica Rothe‘s world and we’re just living in it. Few actors were as busy on the festival circuit this year than the breakout star of Happy Death Day, as her movies Imposters and Pathetic Fallacy earned major buzz, as did River, which is set to be unleashed on audiences in January. Another fes",
-          "date": "2026-12-04T18:06:20+00:00",
           "image": ""
         }
       ]
