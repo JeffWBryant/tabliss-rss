@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:25:31.562477+00:00",
+  "updated": "2026-12-06T04:13:24.081947+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,10 +380,17 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
-          "title": "Fortnite Goes First-Person in New Infinite Season on PS5",
-          "link": "https://www.pushsquare.com/news/2026/12/fortnite-goes-first-person-in-new-infinite-season-on-ps5",
-          "description": "Temporary timed mode joins new gimmicks. Fortnite is adding a time limited first-person Battle Royale mode to its stable of established third-person playlists. The mode – which will be available temporarily, presumably as a testing ground – is part of the live service’s highly anticipated new Infini",
-          "date": "2026-12-05T20:15:00+00:00",
+          "title": "These 15+ PS5 Games Will Be Delisted in December 2026",
+          "link": "https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026",
+          "description": "Going offline. The end of the year is always a prime time for PS5 game delistings and server closures, but fortunately we’re being spared a large list this year. That said, there are about 15 titles with impending changes you need to be aware of, so here’s the full list: Read the full article on pus",
+          "date": "2026-12-06T01:00:00+00:00",
+          "image": "https://images.pushsquare.com/27ed3754d272a/large.jpg"
+        },
+        {
+          "title": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season",
+          "link": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season",
+          "description": "Tops over 19 million players. Fortnite is adding a time limited first-person Battle Royale mode to its stable of established third-person playlists. The mode – which will be available temporarily, presumably as a testing ground – is part of the live service’s highly anticipated new Infinite arc, whi",
+          "date": "2026-12-06T00:30:00+00:00",
           "image": "https://images.pushsquare.com/5f629110775be/large.jpg"
         },
         {
@@ -441,13 +448,6 @@
           "description": "Jak for good? Wow, it’s been 25 years since Jak & Daxter: The Precursor Legacy . Naughty Dog’s classic PS2 platformer may not have had the cultural impact of Crash Bandicoot or the longevity of Ratchet & Clank , but it’s still a great game. I personally think the franchise peaked with its first inst",
           "date": "2026-12-05T00:30:00+00:00",
           "image": "https://images.pushsquare.com/ccc8ebc58a85e/large.jpg"
-        },
-        {
-          "title": "Hardware Review: PlayStation Pulse Wireless Headset - Essential PS5 Accessory Punches Above Its Weight",
-          "link": "https://www.pushsquare.com/features/hardware-review-playstation-pulse-wireless-headset-essential-ps5-accessory-punches-above-its-weight",
-          "description": "Finger on the Pulse. The new PlayStation Pulse Wireless Headset is a sequel of sorts to the PlayStation Pulse Elite from 2024. It is the cheaper of two models (the other being the Pulse Edge), and promises superior sound quality without the meaty price tag. I’ve been testing these over the last few ",
-          "date": "2026-12-04T19:00:00+00:00",
-          "image": "https://images.pushsquare.com/b459aa27f0c6f/large.jpg"
         }
       ]
     },
