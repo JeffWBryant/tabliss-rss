@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:42:52.669289+00:00",
+  "updated": "2026-12-07T03:11:41.899815+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Geoff Keighley Focuses on 'Family and Love' with His Annual The Game Awards Hype Trailer",
+          "link": "https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer",
+          "description": "Are you not entertained? Geoff Keighley may be one of the busiest men in gaming this week, but he always takes the time to cut his own hype trailer for The Game Awards . Broadcasting live later this week, on 10th December , the event is now the single biggest show in the gaming calendar. It’ll be wa",
+          "date": "2026-12-07T00:30:00+00:00",
+          "image": "https://images.pushsquare.com/11a29f647ab35/large.jpg"
+        },
+        {
           "title": "Silver Palace's Resident Evil-Inspired Gothic Multiplayer Mode Fully Revealed for PS5",
           "link": "https://www.pushsquare.com/news/2026/12/silver-palaces-resident-evil-inspired-gothic-multiplayer-mode-fully-revealed-for-ps5",
           "description": "Coming free in a future update. Silver Palace is a Victorian open world RPG that’s launching on 14th December for PS5, and you can read my full report on its pre-launch blowout through here . However, you may recall at Gamescom earlier this year, Elementa teased a Resident Evil -inspired online mult",
@@ -441,13 +448,6 @@
           "description": "As voted by you. Right, before we even begin, I want to make something very clear: GTA 6 wasn't the only PS5 game to release in November. I'm trying to host a legitimate Game of the Month poll, here. That said, I'd be shocked (and honestly, highly suspicious) if anything managed to beat it. Read the",
           "date": "2026-12-05T15:00:00+00:00",
           "image": "https://images.pushsquare.com/bdb6498a2437b/large.jpg"
-        },
-        {
-          "title": "Guide: These 20+ PS5 Games Are Coming Out Next Week (7-13th December)",
-          "link": "https://www.pushsquare.com/guides/these-20plus-ps5-games-are-coming-out-next-week-7-13th-december",
-          "description": "Professor Layton! Stage Tour! Attack on Titan 3! We're getting closer to Christmas now, but new games are coming as quickly as ever. Next week sees the arrival of some major titles, like Stage Tour and Professor Layton and the New World of Steam , the latter making its PS5 debut. Read the full artic",
-          "date": "2026-12-05T12:00:00+00:00",
-          "image": "https://images.pushsquare.com/dd32327d115de/large.jpg"
         }
       ]
     },
