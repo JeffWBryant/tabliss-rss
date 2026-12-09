@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-09T01:25:31.745305+00:00",
+  "updated": "2026-12-09T13:29:24.807014+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Free New Game+ Update Coming to ‘Valor Mortis’ on December 10 [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3977879/free-new-game-update-coming-to-valor-mortis-on-december-10-trailer/",
+          "description": "Publisher Lyrical Games and developer One More Level have announced the first major free update for Valor Mortis is a New Game+ mode, which will arrive on December 10. The update will arrive alongside “another wave of community-requested bug fixes and quality-of-life tweaks.” New Game+ will be trigg",
+          "date": "2026-12-09T12:30:08+00:00",
+          "image": ""
+        },
         {
           "title": "Isabel May Returning For ‘Scream 8’; ‘Deadstream’ Filmmakers to Direct",
           "link": "https://bloody-disgusting.com/movie/3977875/isabel-may-returning-for-scream-8-deadstream-filmmakers-to-direct/",
@@ -66,19 +73,61 @@
           "description": "Two-person independent studio IronVane Studios has released the gameplay trailer for its debut first-person psychological horror game, Silent Frequency. Launching on Steam on January 28, the new trailer offers the first extended look at a single night inside an abandoned radio tower. The story for S",
           "date": "2026-12-08T18:30:48+00:00",
           "image": ""
-        },
-        {
-          "title": "‘Godzilla x Kong: Supernova’ Teaser Trailer – Godzilla Faces an Infected King Kong in March 2027",
-          "link": "https://bloody-disgusting.com/movie/3977794/godzilla-x-kong-supernova-teaser-trailer-godzilla-faces-an-infected-king-kong-in-march-2027/",
-          "description": "While Toho just brought their own version of the King of the Monsters back to the big screen in Godzilla Minus Zero, Legendary’s Monsterverse is getting set to expand here in the United States with a very different Godzilla movie. I’m of course talking about Godzilla x Kong: Supernova, the latest fe",
-          "date": "2026-12-08T17:07:24+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/HZB8oGXaAAAAIHx.jpg?resize=1638%2C2048&#038;ssl=1"
         }
       ]
     },
     "Den of Geek": {
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
+        {
+          "title": "15 Successful Men Who Decided Family Came Second",
+          "link": "https://www.denofgeek.com/msn/15-successful-men-who-decided-family-came-second/",
+          "description": "John Lennon had a complicated relationship with his eldest son, and Steve Jobs spent years getting to know the daughter he initially refused to acknowledge. Neither incident is particularly unusual among famous men of their generations. Some of the biggest names in Hollywood have spoken quite openly",
+          "date": "2026-12-09T13:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-27.jpg"
+        },
+        {
+          "title": "15 Vintage Basements With Design Choices Across the Spectrum",
+          "link": "https://www.denofgeek.com/msn/15-vintage-basements-with-design-choices-across-the-spectrum/",
+          "description": "The basement was often the one room in the house where families could get a little creative with their decorating. Upstairs, everything had to look presentable for visitors, but downstairs was another story. There was room for the pool table, the old television, and the furniture nobody wanted to ge",
+          "date": "2026-12-09T12:45:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/4_86727a.jpg"
+        },
+        {
+          "title": "15 Times Someone Hated an Actor’s Portrayal of Them",
+          "link": "https://www.denofgeek.com/msn/15-times-someone-hated-an-actors-portrayal-of-them/",
+          "description": "Imagine sitting in a movie theater and watching an actor recreate some of the most important moments of your life. Would you recognize yourself in the character on screen? Would you remember those conversations happening the same way? For some of the real people behind Hollywood's biographical movie",
+          "date": "2026-12-09T12:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-26.jpg"
+        },
+        {
+          "title": "15 Historical Figures With Some Baggage in Their Past",
+          "link": "https://www.denofgeek.com/msn/15-historical-figures-with-some-baggage-in-their-past/",
+          "description": "We tend to think of historical figures, particularly the ones we admire, as having done absolutely nothing wrong throughout their lives. Real human beings, though, are far more complex than that, with seemingly contradictory actions framing who they are. This is why we’ve compiled a list of historic",
+          "date": "2026-12-09T12:15:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-20.jpg"
+        },
+        {
+          "title": "14 Times Someone Went From Reality TV to Prison",
+          "link": "https://www.denofgeek.com/msn/14-times-someone-went-from-reality-tv-to-prison/",
+          "description": "Reality TV is all about large personalities trying to one-up each other on screen, which is the essence of its form of entertainment. Many reality stars capitalize on their newfound fame through business ventures, endorsements, and television appearances, although others find themselves making headl",
+          "date": "2026-12-09T12:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/2_f63fc2.jpg"
+        },
+        {
+          "title": "15 Comedies Where the Plot Was Never the Point",
+          "link": "https://www.denofgeek.com/msn/15-comedies-where-the-plot-was-never-the-point/",
+          "description": "We often treat movies with little to no plot like bad ones, although as we will see throughout this list, that isn’t always the case. At least for comedies in particular, having a good time (and even better laughs) is far more important than a gripping plot. This is why we’ve decided to gather the c",
+          "date": "2026-12-09T11:45:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/image_6dbf77.png"
+        },
+        {
+          "title": "Early Access Games That Took Their Sweet Time",
+          "link": "https://www.denofgeek.com/msn/early-access-games-that-took-their-sweet-time/",
+          "description": "Early access can be both a blessing and a curse in the video game world. It allows developers to fund ambitious projects while gathering valuable feedback, all while players find themselves waiting years for a proper release, wondering whether the finished product will ever see the light of day. Som",
+          "date": "2026-12-09T11:15:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/1_2a42aa.jpg"
+        },
         {
           "title": "The Frank Miller Story That Changed Comics Forever",
           "link": "https://www.denofgeek.com/comics/frank-miller-story-that-changed-comics-forever-ronin/",
@@ -99,55 +148,6 @@
           "description": "This article appears in the new issue of DEN OF GEEK magazine. Find out how you can subscribe to get the full physical copy right here! Among the last things Paul Atreides ever saw on his homeworld of Caladan were the graves of his ancestors. Proud and mighty members of House Atreides ruled this pla",
           "date": "2026-12-08T17:30:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Dune-Part-Three-Den-of-Geek-Cover-Story.jpg"
-        },
-        {
-          "title": "Avengers: Doomsday Teaser Corrects a Common X-Men Misconception",
-          "link": "https://www.denofgeek.com/movies/avengers-doomsday-teaser-corrects-x-men-misconception/",
-          "description": "Given the fact that it’s an Avengers movie about Doctor Doom, Avengers: Doomsday has featured X-Men leader Cyclops as the unlikely focus of its marketing campaign. But his presence in commercials has not been unwelcome, especially since the film gives James Marsden of the 2000s X-Men movies the oppo",
-          "date": "2026-12-08T17:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Avengers_-Doomsday.jpg"
-        },
-        {
-          "title": "The Simpsons vs. The Future Isn’t the First Time The Simpsons Parodied a Marvel Movie",
-          "link": "https://www.denofgeek.com/tv/the-simpsons-vs-the-future-marvel-movie-parody/",
-          "description": "The Simpsons is no stranger to mocking current pop culture trends, and that extends to the trailer for its upcoming feature film, The Simpsons vs. The Future: The Movie. This trailer parodies Avengers: Doomsday, featuring a metal-clad villain who feels very similar to Doctor Doom, Bart as Thor (comp",
-          "date": "2026-12-08T15:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/The-Simpsons-Marvel-Bart.png"
-        },
-        {
-          "title": "15 Movies Based on a True Story, But You’d Never Know It",
-          "link": "https://www.denofgeek.com/msn/15-movies-based-on-a-true-story-but-youd-never-know-it/",
-          "description": "There are certain movie stories that are so extraordinary, audiences assume they must have come from a screenwriter’s imagination. Yet behind the larger than life stories are, believe it or not, real life stories that were the inspiration for many of them. Not every film here is a documentary, thoug",
-          "date": "2026-12-08T14:30:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-12.jpg"
-        },
-        {
-          "title": "15 Old Shopping Mall Photos Remebering Another World",
-          "link": "https://www.denofgeek.com/msn/15-old-shopping-mall-photos-remebering-another-world/",
-          "description": "Remember when going to the mall on a Saturday was something you looked forward to all week? You could spend hours browsing the stores with your friends, even if you barely had enough money to buy lunch at the food court. There was always something to look at, whether it was a new video game display,",
-          "date": "2026-12-08T14:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-22.jpg"
-        },
-        {
-          "title": "15 Funny Jokes to Tell the Guy Next to You at the Doctor’s Office",
-          "link": "https://www.denofgeek.com/msn/15-funny-jokes-to-tell-the-guy-next-to-you-at-the-doctors-office/",
-          "description": "There's only so much time you can spend reading the posters on the walls of a doctor's office. You've probably checked your phone a dozen times, looked at the clock, and wondered whether the person sitting next to you has been waiting even longer than you have. If you're feeling particularly sociabl",
-          "date": "2026-12-08T13:30:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-25.jpg"
-        },
-        {
-          "title": "5 Movies That Show Their Age, and 5 Movies That Don’t",
-          "link": "https://www.denofgeek.com/msn/5-movies-that-show-their-age-and-5-movies-that-dont/",
-          "description": "It's been more than 30 years since Jurassic Park came out, and those dinosaurs still look pretty good. Meanwhile, some movies from the same decade haven't been quite so lucky. It can be fun to revisit them, though. Anyone who remembers the early days of the internet will probably get a kick out of w",
-          "date": "2026-12-08T13:15:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-23.jpg"
-        },
-        {
-          "title": "15 Historical Photos We Wouldn’t Want to Be a Part Of",
-          "link": "https://www.denofgeek.com/msn/15-historical-photos-we-wouldnt-want-to-be-a-part-of/",
-          "description": "Old photographs often make us wish we could spend a day in another era, but there are certainly a few exceptions. Imagine going to work on the upper floors of the Empire State Building while it was still under construction, or having to get around Paris in a boat because your street was underwater. ",
-          "date": "2026-12-08T13:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/5_b828be.jpg"
         }
       ]
     },
@@ -230,6 +230,27 @@
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
         {
+          "title": "GTA 6 Has a Very Annoying Issue and It’s Not the Weather",
+          "link": "https://www.playstationlifestyle.net/2026/12/09/gta-6-issue-money-deposit-slider",
+          "description": "After the recent GTA 6 PS5 updates, there was a lot of hue and cry about the weather system, but the game has another annoying issue that needs to be addressed. Players have to use a slider to deposit their money, and it’s quite possibly one of the worst in-game mechanics in GTA 6. GTA […] The post ",
+          "date": "2026-12-09T13:00:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/gta-6-issue.jpg?w=1024"
+        },
+        {
+          "title": "Awesome 2024 PS5 Adventure Game Now Free for All, No Catch",
+          "link": "https://www.playstationlifestyle.net/2026/12/08/ps5-adventure-game-back-then-free-ps-store",
+          "description": "A thrilling PS5 single-player narrative adventure game that you can play offline is now completely free on the PlayStation Store. Back Then, which launched at $14.99, is now free thanks to its publisher. There’s no catch or the usual Sony glitch at play here, for a change. PS5 adventure game Back Th",
+          "date": "2026-12-09T07:28:04+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/free-ps5-adventure-game-back-then.jpg?w=1024"
+        },
+        {
+          "title": "Download PlayStation Wrap-Up 2026 Reward Now (All Regions)",
+          "link": "https://www.playstationlifestyle.net/2026/12/08/playstation-wrap-up-reward-ps-store-download-code",
+          "description": "PlayStation Wrap-Up 2026 isn’t live in all regions yet, but players can download its reward now with a PS Store code. Unlike the activity, the “unique” PlayStation avatar (pictured above) is available now in all regions. PS Store download codes for PlayStation Wrap-Up 2026 avatar reward Here are all",
+          "date": "2026-12-09T07:03:56+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/playstation-wrap-up-2026-reward.jpg?w=1024"
+        },
+        {
           "title": "PS5 Sequel to Beloved 2008 Game Sets Release Window",
           "link": "https://www.playstationlifestyle.net/2026/12/08/imperium-romanum-ii-ps5-release-window",
           "description": "Fans of a beloved historical strategy game have received a positive update. The post PS5 Sequel to Beloved 2008 Game Sets Release Window appeared first on PlayStation LifeStyle .",
@@ -277,27 +298,6 @@
           "description": "PS5 owners can now grab a popular first-person puzzle game at a massive discount on the PlayStation Store. The gothic horror title was developed and published by MediaCity Games. The Inheritance of Crimson Manor is now available for just $2.99 on the PS Store, down from its original price of $19.99.",
           "date": "2026-12-08T21:07:05+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Deepesh-personal-1200-_-675-2026-12-09T023212.522.png?w=1024"
-        },
-        {
-          "title": "Fantasy PS5 RPG Is Out Today on PlayStation Store",
-          "link": "https://www.playstationlifestyle.net/2026/12/08/elements-destiny-ps5-rpg-out-today-playstation-store",
-          "description": "A new 2D retro RPG has arrived on the PlayStation Store for PS5 players. The latest video game is developed by ShrooMoon UG and published by Deck13. Elements Destiny is finally available on PlayStation 5 via the PS Store. It’s also available on PS4, Xbox One, Series X|S, and PC. A Nintendo Switch ve",
-          "date": "2026-12-08T20:04:58+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/5.jpg?w=1024"
-        },
-        {
-          "title": "GTA 6 Players Can Earn a $250K Payday in a Very Controversial Way, Here’s How",
-          "link": "https://www.playstationlifestyle.net/2026/12/08/gta-6-players-earn-250-k-legendary-animals",
-          "description": "GTA 6 players have found an unusual way to boost their in-game earnings by $250,000 The post GTA 6 Players Can Earn a $250K Payday in a Very Controversial Way, Here’s How appeared first on PlayStation LifeStyle .",
-          "date": "2026-12-08T19:53:48+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/GTA-6-2.jpg?w=1024"
-        },
-        {
-          "title": "Massive PS Plus RPG Gets Huge Free Update Today",
-          "link": "https://www.playstationlifestyle.net/2026/12/08/runescape-dragonwilds-free-luminance-update-ps5",
-          "description": "PlayStation players now have a new reason to return to Ashenfall. RuneScape: Dragonwilds has launched its free Luminance update, adding new adventures, gear, and a long-awaited skill. The Luminance update for RuneScape: Dragonwilds is now available on PS5. Update 1.1 adds an elven-themed region, new",
-          "date": "2026-12-08T16:41:35+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Massive-PS-Plus-RPG-Gets-Huge-Free-Update-Today.jpg?w=1024"
         }
       ]
     },
@@ -380,6 +380,20 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Yakuza Dev's Ambitious Stranger Than Heaven Goes Gold Ahead of Next Month's PS5 Release",
+          "link": "https://www.pushsquare.com/news/2026/12/yakuza-devs-ambitious-stranger-than-heaven-goes-gold-ahead-of-next-months-ps5-release",
+          "description": "Heaven on the horizon. Stranger Than Heaven has officially gone gold, meaning that the game's ready to ship. RGG Studio's latest is one of January's heavy hitters, launching on the 15th — but as I keep saying, next month is packing an extremely busy schedule. It'll need strong reviews to really stan",
+          "date": "2026-12-09T13:00:00+00:00",
+          "image": "https://images.pushsquare.com/cc7c2336e43e7/large.jpg"
+        },
+        {
+          "title": "Sony Puts 128GB of Storage into New Japanese PS Portal",
+          "link": "https://www.pushsquare.com/news/2026/12/sony-puts-128gb-of-storage-into-new-japanese-ps-portal",
+          "description": "But what's it for? Sony is launching a new version of its handheld PS Portal device exclusively in Japan tomorrow, 10th December, and it's got one new feature: major internal storage. The streaming system has always had a very small amount of internal storage — mainly for the operating system itself",
+          "date": "2026-12-09T12:15:00+00:00",
+          "image": "https://images.pushsquare.com/c40239b5b2a19/large.jpg"
+        },
+        {
           "title": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
           "link": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
           "description": "They will appreciate this. Lucia appreciates it when you do the little things for her in GTA 6 , but wouldn’t it be nice if your real-life partner went the extra mile as well? Now, an industrious – and seemingly neglected – software developer has come up with a solution: the GTA 6 Missions App . Rea",
@@ -434,20 +448,6 @@
           "description": "The Experiment is an experiment. It's fair to say that the tone and general atmosphere of Fallout has changed a hell of a lot since the days of those original PC games — and Amazon's new Fallout Shelter: The Experiment show is probably the farthest the property has ever ventured from its roots. The ",
           "date": "2026-12-08T16:30:00+00:00",
           "image": "https://images.pushsquare.com/87d3af7cf0e2a/large.jpg"
-        },
-        {
-          "title": "PlayStation Wrap-Up 2026 Available This Week, Share Your Year in Gaming",
-          "link": "https://www.pushsquare.com/news/2026/12/playstation-wrap-up-2026-available-this-week-share-your-year-in-gaming",
-          "description": "Worldwide rollout from 8th to 11th December. Sony has confirmed its annual PlayStation Wrap-Up feature , which presents a Spotify Wrapped-esque look back at what you played on PS5 and PS4 this year, will go live this week. Rather than one worldwide release, the feature will be made available in stag",
-          "date": "2026-12-08T16:15:00+00:00",
-          "image": "https://images.pushsquare.com/6b00384ccaac0/large.jpg"
-        },
-        {
-          "title": "Another PS5 Live Service Game Is Shutting Down, and It Hasn't Even Left Early Access",
-          "link": "https://www.pushsquare.com/news/2026/12/another-ps5-live-service-game-is-shutting-down-and-it-hasnt-even-left-early-access",
-          "description": "Players get full refunds. Just over a week ago, on the 27th November, a game called Arkheron arrived on PS5 in early access — and now it's being shut down completely as its developer closes shop. Arkheron is a fairly unique, character-based PvP title where multiple teams of three compete to climb a ",
-          "date": "2026-12-08T16:00:00+00:00",
-          "image": "https://images.pushsquare.com/7fe339b138ddd/large.jpg"
         }
       ]
     },
