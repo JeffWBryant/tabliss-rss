@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:58:56.213243+00:00",
+  "updated": "2026-12-13T08:28:32.909978+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "DAWN OF THE DEAD’s Novelization Doesn’t Fix What’s Not Broken",
+          "link": "https://www.fangoria.com/dawn-of-the-dead-novelization/",
+          "description": "George A. Romero co-wrote the DAWN OF THE DEAD novelization, and we're delighted to share that he included a puppy character AND we finally learn what happened to Martinez!",
+          "date": "2026-12-12T21:00:34+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2024/03/dawn-of-the-dead-new.png"
+        },
+        {
           "title": "EXCLUSIVE INTERVIEW: Chris LaMartina Takes SPIRIT TASTING On Tour",
           "link": "https://www.fangoria.com/chris-lamartina-spirit-tasting-interview/",
           "description": "Chris LaMartina is one of the most exciting voices in indie horror, and FANGORIA got an exclusive insight into the road show for his next movie, SPIRIT TASTING.",
@@ -216,19 +223,19 @@
           "description": "Ahead of a new film next year, Universal is revealing what happened between the first two MUMMY movies in a new comic series.",
           "date": "2026-12-10T20:00:57+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/mummy-raise-the-dead2-copy.jpg"
-        },
-        {
-          "title": "EC Comics Climbs The SPIRE OF HAVOC With New Horror Anthology",
-          "link": "https://www.fangoria.com/spire-of-havoc-ec-comics/",
-          "description": "EC Comics is unveiling the SPIRE OF HAVOC as the first addition to their 2027 lineup: a brand new horror anthology featuring some of the best names in comics.",
-          "date": "2026-12-10T19:15:03+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/image-2-copy.jpg"
         }
       ]
     },
     "PlayStation Lifestyle": {
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
+        {
+          "title": "Acclaimed PS4, PS5 Shooter Is 75% Off on PlayStation Store",
+          "link": "https://www.playstationlifestyle.net/2026/12/12/risk-of-rain-2-ps4-ps5-deal",
+          "description": "An acclaimed PlayStation shooter game is now available on the PlayStation Store. The post Acclaimed PS4, PS5 Shooter Is 75% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
+          "date": "2026-12-13T02:00:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/dd_072b83.jpg?w=1024"
+        },
         {
           "title": "Post-Apocalyptic PS4 & PS5 RPG Is 80% Off on PlayStation Store",
           "link": "https://www.playstationlifestyle.net/2026/12/11/fallout-76-ps4-ps5-playstation-store-deal",
@@ -291,13 +298,6 @@
           "description": "A fan-beloved PS4 Lego game is currently being sold at a massive discount. The post Beloved PS4 Lego Game Is 90% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
           "date": "2026-12-11T16:54:32+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ll.jpg?w=1024"
-        },
-        {
-          "title": "PlayStation Drops Special Game Awards Weekend Deals on Major Nominees & Popular Games",
-          "link": "https://www.playstationlifestyle.net/2026/12/11/playstation-game-awards-weekend-sale",
-          "description": "Several award-nominated and popular games are now discounted for PlayStation owners. Sony has launched a special The Game Awards weekend sale featuring deals on more than 40 titles, including some of this year’s nominees. The limited-time promotion began on December 10, 2026, offering up to 90% off ",
-          "date": "2026-12-11T16:24:57+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/playstation.jpg?w=1024"
         }
       ]
     },
@@ -380,6 +380,20 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "PS5's NTE Adds Spider-Man Traversal Before Ananta, Teases 'Biggest Expansion Since Launch'",
+          "link": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
+          "description": "Four new locations coming in v2.0 next year. This is where the rubber meets the road for Hotta Studio’s NTE . It obviously had a headstart on both GTA 6 and Ananta , but with the former out now and the latter coming early next year, it’s really going to have to work hard to retain players. Read the ",
+          "date": "2026-12-13T01:30:00+00:00",
+          "image": "https://images.pushsquare.com/b7b01e5d66a87/large.jpg"
+        },
+        {
+          "title": "Halo PS5 Gets One Last Hurrah with Massive Free Firefight Update",
+          "link": "https://www.pushsquare.com/news/2026/12/halo-ps5-gets-one-last-hurrah-with-massive-free-firefight-update",
+          "description": "This is bigger than expected. In hindsight, it doesn’t really feel like Halo: Campaign Evolved had the impact we all expected it to have on the PS5. The remake was good , but it sold tamely, and the franchise has now been handed to a new studio under the Activision umbrella . Read the full article o",
+          "date": "2026-12-13T00:45:00+00:00",
+          "image": "https://images.pushsquare.com/5c0e4480a934f/large.jpg"
+        },
+        {
           "title": "Sony Pictures Animation Creates Original Short for Fortnite Winterfest",
           "link": "https://www.pushsquare.com/news/2026/12/sony-pictures-animation-creates-original-short-for-fortnite-winterfest",
           "description": "Event gets underway on 17th December. Sony Pictures Animation – the award-winning studio behind KPop Demon Hunters and the Spider-Verse trilogy – has created a new original short to promote Fortnite’s annual Winterfest event. This year’s edition will once again get underway from 17th December, and w",
@@ -434,20 +448,6 @@
           "description": "MAPPA among those involved. A theme at The Game Awards overnight was anthologies. You may have seen the announcement of Netflix’s new Cyberpunk: Night City Stories series, coming in 2027 – but Resident Evil Fragments is a similar concept that went under the radar a bit. Read the full article on push",
           "date": "2026-12-11T19:30:00+00:00",
           "image": "https://images.pushsquare.com/6d5a027962c0c/large.jpg"
-        },
-        {
-          "title": "Poll: What Was the Best PS5 Announcement at The Game Awards 2026?",
-          "link": "https://www.pushsquare.com/features/poll-what-was-the-best-ps5-announcement-at-the-game-awards-2026",
-          "description": "Make Geoff proud. Now that the dust's just about settled on Geoff Keighly's annual celebration of gaming (and expensive advertising), it's time to sit down and ponder the absolute best parts of The Game Awards 2026 . The general reaction to this year's show appears to have been fairly positive. 68% ",
-          "date": "2026-12-11T18:30:00+00:00",
-          "image": "https://images.pushsquare.com/2be75296e8466/large.jpg"
-        },
-        {
-          "title": "The Fan Reaction to Tales of the Abyss Reprise Has Been Absolutely Brutal",
-          "link": "https://www.pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal",
-          "description": "Out of Luke. As noted in my coverage of last night's reveal, Tales of the Abyss is one of the most respected instalments in Bandai Namco's RPG series — especially amongst hardcore fans. The announcement of Tales of the Abyss Reprise — a full-on remake — at The Game Awards took everyone by surprise, ",
-          "date": "2026-12-11T18:00:00+00:00",
-          "image": "https://images.pushsquare.com/ce19f76e77b50/large.jpg"
         }
       ]
     },
