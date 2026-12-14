@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-13T08:28:32.909978+00:00",
+  "updated": "2026-12-14T00:04:09.359117+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Horror Fishing Game ‘Mourning Tide’ Out Now on Steam [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3978374/horror-fishing-game-mourning-tide-out-now-on-steam-trailer/",
+          "description": "Despite missing its original intended release at the beginning of the year, Black Lantern Collective and developer Liquid Squid’s Mourning Tide is finally out now on Steam. As an added bonus, the game is currently enjoying a 10% launch discount from now until December 25. Mourning Tide is a horror f",
+          "date": "2026-12-13T18:30:45+00:00",
+          "image": ""
+        },
+        {
+          "title": "High-Speed Ski Shooter ‘DIEATHLON’ Out Now on Steam [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3978372/high-speed-ski-shooter-dieathlon-out-now-on-steam-trailer/",
+          "description": "Long Void Games and publisher Loopr Partners have released their fast-paced first-person action game DIEATHLON to Steam. The game is available with a 20% launch discount until December 24. Armed with a shotgun and racing down a frozen mountain, players race downhill at breakneck speeds while fightin",
+          "date": "2026-12-13T15:30:48+00:00",
+          "image": ""
+        },
+        {
+          "title": "‘Dungeons of DUSK’ Launches into Steam Early Access in February 2027 [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3978366/dungeons-of-dusk-launches-into-steam-early-access-in-february-2027-trailer/",
+          "description": "Initially announced around this time last year, New Blood Interactive and developer 68k Studios’ turn-based dungeon RPG Dungeons of DUSK will launch into Early Access on Steam in February 2027. According to the devs, the game is “basically finished,” with the team using the time in Early Access to f",
+          "date": "2026-12-13T12:30:14+00:00",
+          "image": ""
+        },
         {
           "title": "The Silent Killer Returns With Gory Vengeance in Exclusive New ‘In a Violent Nature 2’ Image Ahead of 2027 Release",
           "link": "https://bloody-disgusting.com/exclusives/3978296/the-silent-killer-returns-with-gory-vengeance-in-exclusive-new-in-a-violent-nature-2-image-ahead-of-2027-release/",
@@ -52,27 +73,6 @@
           "description": "It may be a bit early for Christmas gifts, but Santa has clearly been placing quite a few interesting genre films inside our stockings since December began. That’s why we’re back with yet another batch of fresh horror movies for your viewing pleasure, this time featuring even more Holiday-themed sca",
           "date": "2026-12-11T20:50:35+00:00",
           "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/american-ripper-unleashed.jpg?resize=1024%2C683&#038;ssl=1"
-        },
-        {
-          "title": "The Gore-Soaked Cult Alien Horror Movie ‘XTRO’ Is Coming to 4K UHD With New Extras",
-          "link": "https://bloody-disgusting.com/home-video/3978324/xtro-4k-release/",
-          "description": "Harry Bromley Davenport’s XTRO quickly developed cult status upon release in 1983 for its kitchen-sink plotting and extreme gore, including a graphic alien birth sequence that landed it on the supplemental “Section 3” Video Nasties list. That reputation for gore has largely made this title a relativ",
-          "date": "2026-12-11T19:12:23+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/XTRO_LimitedEdtion__ExplodedPackshot_6a364b58-4bfd-4226-b451-f35b1074d786.jpg?resize=1024%2C640&#038;ssl=1"
-        },
-        {
-          "title": "Ari Aster’s Mysterious Movie ‘Scapegoat’ Adds ‘The X-Files’ Reboot Star Himesh Patel",
-          "link": "https://bloody-disgusting.com/movie/3978321/scapegoat-ari-aster-a24-himesh-patel/",
-          "description": "Every single movie Ari Aster has released up to this point in his career has generated a lot of discussion. Many would consider his debut feature, Hereditary, to be an unrelenting horror experience, though Aster himself has dismissed these genre restrictions for the past decade. Follow-up movies Mid",
-          "date": "2026-12-11T18:49:08+00:00",
-          "image": ""
-        },
-        {
-          "title": "Ben Wheatley’s ‘Molepeople’ Finds New Star in ‘War Machine’ Actor Stephan James",
-          "link": "https://bloody-disgusting.com/movie/3978313/ben-wheatleys-molepeople-stephan-james/",
-          "description": "Paramount Primal and Blumhouse Atomic’s upcoming horror movie Molepeople received a huge shakeup in October when star LaKeith Stanfield exited the project and director Ben Wheatley (A Field in England, In the Earth, Rebecca, Meg 2: The Trench) replaced exiting filmmaker Rob Savage. Molepeople is sch",
-          "date": "2026-12-11T18:17:10+00:00",
-          "image": ""
         }
       ]
     },
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Getting Into IT And Shaping A Career In Horror With Tommy Lee Wallace",
+          "link": "https://www.fangoria.com/tommy-lee-wallace-it-halloween-3-interview/",
+          "description": "Tommy Lee Wallace helped shape some of horror's finest works, and he sat down with FANGORIA for a career retrospective. Check out our exclusive interview here:",
+          "date": "2026-12-13T18:30:02+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/image1.jpeg"
+        },
+        {
           "title": "DAWN OF THE DEAD’s Novelization Doesn’t Fix What’s Not Broken",
           "link": "https://www.fangoria.com/dawn-of-the-dead-novelization/",
           "description": "George A. Romero co-wrote the DAWN OF THE DEAD novelization, and we're delighted to share that he included a puppy character AND we finally learn what happened to Martinez!",
@@ -216,13 +223,6 @@
           "description": "ROSE OF NEVADA and THE SUBSTANCE roll into this week's top ten and favorites like INSIDIOUS: OUT OF THE FURTHER and GREEN ROOM are stoking the heat for the most popular scary movies on streaming. Find out more at FANGORIA.",
           "date": "2026-12-11T00:53:51+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/06/Rose-Of-Nevada.jpg"
-        },
-        {
-          "title": "THE MUMMY Gets A New Comic Series Ahead Of BOOK OF THE DEAD",
-          "link": "https://www.fangoria.com/the-mummy-raise-the-dead-comic/",
-          "description": "Ahead of a new film next year, Universal is revealing what happened between the first two MUMMY movies in a new comic series.",
-          "date": "2026-12-10T20:00:57+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/mummy-raise-the-dead2-copy.jpg"
         }
       ]
     },
@@ -380,6 +380,20 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Stellar Blade Fans Will Want to Keep a Close Eye on Vindictus: Defying Fate",
+          "link": "https://www.pushsquare.com/news/2026/12/stellar-blade-fans-will-want-to-keep-a-close-eye-on-vindictus-defying-fate",
+          "description": "Beta coming to PS5 early next year. Vindictus: Defying Fate reminds me a lot of Stellar Blade , and not just because of the horny character designs. The combat system actually reminds me a lot of Shift Up’s fan favourite; it appears to sit somewhere in between a Soulslike and a more traditional char",
+          "date": "2026-12-13T14:30:00+00:00",
+          "image": "https://images.pushsquare.com/4f5a072647299/large.jpg"
+        },
+        {
+          "title": "007 First Light Is Officially a Huge Hit, Doja Cat Stars in PS5 DLC Mission",
+          "link": "https://www.pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission",
+          "description": "5 million copies sold. Crown of Aleph, the first major DLC expansion for 007 First Light , will star rapper Doja Cat as new character Neenee. The new mission – Bond’s first as a 00 agent, after the conclusion of the main campaign – will see the suave spy come to Bawma’s aid once again. Those who’ve ",
+          "date": "2026-12-13T14:00:00+00:00",
+          "image": "https://images.pushsquare.com/53f93516be2f6/large.jpg"
+        },
+        {
           "title": "PS5's NTE Adds Spider-Man Traversal Before Ananta, Teases 'Biggest Expansion Since Launch'",
           "link": "https://www.pushsquare.com/news/2026/12/ps5s-nte-adds-spider-man-traversal-before-ananta-teases-biggest-expansion-since-launch",
           "description": "Four new locations coming in v2.0 next year. This is where the rubber meets the road for Hotta Studio’s NTE . It obviously had a headstart on both GTA 6 and Ananta , but with the former out now and the latter coming early next year, it’s really going to have to work hard to retain players. Read the ",
@@ -434,20 +448,6 @@
           "description": "Bolt from the blue. Insomniac Games is going the extra mile and more with its upcoming re-release of PS2 Ratchet & Clank , coming to PS5 and PS4 on 15th December via PS Plus Premium . As many of you will know by now, these emulated classics come with quality-of-life improvements like save states, re",
           "date": "2026-12-12T01:00:00+00:00",
           "image": "https://images.pushsquare.com/f02b6eb9b93e1/large.jpg"
-        },
-        {
-          "title": "Talking Point: What Are You Playing This Weekend? - Issue 662",
-          "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-662",
-          "description": "Coin pushers. Forgive us but it's a short and sweet WAYP this time. Our team's had a very busy week. Help us out in the comments, eh? Jamie O'Neill I'll be karting my way through the Blizzard Bluff and Polar Pass tracks in Crash Team Racing , because the snowy PS1 courses make me feel festive in Dec",
-          "date": "2026-12-12T00:00:00+00:00",
-          "image": "https://images.pushsquare.com/5a059122d1fa2/large.jpg"
-        },
-        {
-          "title": "Resident Evil Fragments Is an Anthology Anime from Different Studios and Directors",
-          "link": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
-          "description": "MAPPA among those involved. A theme at The Game Awards overnight was anthologies. You may have seen the announcement of Netflix’s new Cyberpunk: Night City Stories series, coming in 2027 – but Resident Evil Fragments is a similar concept that went under the radar a bit. Read the full article on push",
-          "date": "2026-12-11T19:30:00+00:00",
-          "image": "https://images.pushsquare.com/6d5a027962c0c/large.jpg"
         }
       ]
     },
