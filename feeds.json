@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-16T23:23:57.272035+00:00",
+  "updated": "2026-12-17T03:27:09.065701+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "‘Psycho Goreman’ Director’s New Movie ‘Birdie’ to Explore “Nightmare Made Flesh”",
+          "link": "https://bloody-disgusting.com/movie/3978799/birdie-movie-steven-kostanski-details/",
+          "description": "In an age where CGI grows cheaper, easier, and better-looking by the day, horror fans still hold practical effects in the highest regard. Understandably, this meant that Steven Kostanski‘s 2011 movie Manborg almost immediately became a cult favorite, not only for blending together cyborgs, vampires,",
+          "date": "2026-12-17T00:31:42+00:00",
+          "image": ""
+        },
         {
           "title": "‘Midnight Mass 2’: Mike Flanagan Rules Out Reviving the Netflix Series",
           "link": "https://bloody-disgusting.com/news/3978787/midnight-mass-season-2-mike-flanagan-netflix-series/",
@@ -66,13 +73,6 @@
           "description": "The age of streaming has allowed series of much larger scales to be developed, as streaming platforms seemingly have an endless amount of resources. One drawback, though, is that this means the length of a show’s production can be much longer, with there being an extended period of time between a sh",
           "date": "2026-12-16T18:24:19+00:00",
           "image": ""
-        },
-        {
-          "title": "Maika Monroe and Joe Keery Battle a Demonic Pact in New Horror Anthology ‘Blood Covenant’ Trailer",
-          "link": "https://bloody-disgusting.com/movie/3978730/maika-monroe-and-joe-keery-battle-a-demonic-pact-in-new-horror-anthology-blood-covenant-trailer/",
-          "description": "Maika Monroe, fresh off her memorable turn in Victorian Psycho, deals with deadly plot twists in the trailer for the horror anthology Blood Covenant arriving early next year. Framed by a meta-narrative exploring the price of artistic pursuits, it’s a demonic pact that links these tales of terror. We",
-          "date": "2026-12-16T18:03:42+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/BloodCovenant-812x1200-1.jpg?resize=812%2C1200&#038;ssl=1"
         }
       ]
     },
@@ -382,7 +382,7 @@
         {
           "title": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
           "link": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
-          "description": "That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store . A new trailer , embedded below, features almost three minutes of new gameplay – introducing a clutch of new bosses, like Sand Woman and Build Men. Read the full a",
+          "description": "That's mega, man. Mega Man: Dual Override will release on 23rd April for both the PS5 and PS4, with pre-orders open now on the PS Store . Physical versions will also be available for the PS5. A new trailer , embedded below, features almost three minutes of new gameplay – introducing a clutch of new ",
           "date": "2026-12-17T00:00:00+00:00",
           "image": "https://images.pushsquare.com/ad6eabcc2962e/large.jpg"
         },
