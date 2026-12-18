@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-18T06:25:03.177675+00:00",
+  "updated": "2026-12-18T13:13:53.890572+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "‘Toxic Crusaders’ Gets April 1 Release, New Demo on Steam [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3978928/toxic-crusaders-gets-april-1-release-new-demo-on-steam-trailer/",
+          "description": "The long, long wait for Retroware’s Toxic Crusaders will end next year when the game launches April 1 on PC via Steam, PlayStation 5, PlayStation 4, Xbox One, Xbox Series, and the Nintendo Switch. And to seemingly make up for what seems like an eternity for the game to come out, Retroware has releas",
+          "date": "2026-12-18T12:30:15+00:00",
+          "image": ""
+        },
         {
           "title": "Robert Pattinson and Matt Reeves Remaking Kyle MacLachlan’s ‘The Hidden’",
           "link": "https://bloody-disgusting.com/movie/3978922/the-hidden-movie-remake-robert-pattinson/",
@@ -66,19 +73,54 @@
           "description": "Outlast changed horror gaming in 2012, plunging players into a new level of immersive, bone-chilling gameplay that spawned sequel and prequel games. In 2024, a film adaptation was announced with Lionsgate and developer Red Barrels. That adaptation is still in development, but the rights have shifted",
           "date": "2026-12-17T18:23:19+00:00",
           "image": ""
-        },
-        {
-          "title": "Ambitious Horror Experiment ‘Family Go to the Bad House’ Stitches Together 389 Movies Into One New Film",
-          "link": "https://bloody-disgusting.com/movie/3978860/ambitious-horror-experiment-family-go-to-the-bad-house-stitches-together-389-movies-into-one-new-film/",
-          "description": "Stop me if you’ve heard this one before: a family moves into a new home only to find themselves contending with paranormal activity and things that go bump in the night. It’s a setup for countless horror films, particularly of the haunted house variety. That’s something that Hostile Dimensions and D",
-          "date": "2026-12-17T18:06:16+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/4878014np7ah1.jpg?resize=683%2C1024&#038;ssl=1"
         }
       ]
     },
     "Den of Geek": {
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
+        {
+          "title": "15 Dads Working on Their Cars Back in the Day",
+          "link": "https://www.denofgeek.com/msn/15-dads-working-on-their-cars-back-in-the-day/",
+          "description": "If your dad liked working on cars, chances are you spent at least a few afternoons of your childhood holding a flashlight or looking for a wrench in the garage. Before you could pull up a video explaining how to fix practically anything, there were repair manuals and relatives who knew their way aro",
+          "date": "2026-12-18T13:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-4.jpg"
+        },
+        {
+          "title": "15 Vintage Photos That Just Feel Like ‘Back in the Day’",
+          "link": "https://www.denofgeek.com/msn/15-vintage-photos-that-just-feel-like-back-in-the-day/",
+          "description": "Nostalgia can take us on a wild trip, even when we’re nostalgic about a time and a place we didn't live through. This is because, after years of being conditioned how something old is meant to look and feel, we know how to react to something seemingly from ‘back in the day.’ Due to these reactions, ",
+          "date": "2026-12-18T12:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-51.jpg"
+        },
+        {
+          "title": "15 People Share the Celebrity They Think ‘Annoying-ed’ Themselves Out of the Industry",
+          "link": "https://www.denofgeek.com/msn/15-people-share-the-celebrity-they-think-annoying-ed-themselves-out-of-the-industry/",
+          "description": "Careers in the entertainment industry aren’t built overnight, and oftentimes, they also aren’t lost overnight either. When a celebrity is too full of themselves, or is just a pain to work with, that attitude will come back to bite them sooner or later. This is why, in a recent Reddit post, several u",
+          "date": "2026-12-18T12:15:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-50.jpg"
+        },
+        {
+          "title": "14 Horror Movies That Aren’t Scary, Just Disturbing",
+          "link": "https://www.denofgeek.com/msn/14-horror-movies-that-arent-scary-just-disturbing/",
+          "description": "Can a horror movie be considered horror if it isn’t scary? And we aren’t talking about horror comedies, rather films that are deep rooted in horror genres, and any other label would just not fit. They do exist, and they are films that aim at disturbing the viewer rather than making them scared. This",
+          "date": "2026-12-18T12:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-49.jpg"
+        },
+        {
+          "title": "The Best And Worst Roles From Hollywood’s Biggest Names",
+          "link": "https://www.denofgeek.com/msn/the-best-and-worst-roles-from-hollywoods-biggest-names/",
+          "description": "Just like we all have our good and bad days, Hollywood stars have their good and bad roles. As the professionals they are, seeing them in bad roles has become increasingly rare, but it can still happen. They might’ve not been the right fit for the film, or the film itself might’ve been beyond saving",
+          "date": "2026-12-18T11:45:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/triple-edit-3.jpg"
+        },
+        {
+          "title": "14 Movie Heroes Who Didn’t Actually Do Anything",
+          "link": "https://www.denofgeek.com/msn/14-movie-heroes-who-didnt-actually-do-anything/",
+          "description": "We generally expect movie protagonists to play an instrumental role in resolving whatever conflict drives their story. After all, why spend two or more hours following someone around if their actions ultimately make little difference? Surprisingly, plenty of movies feature heroes whose contributions",
+          "date": "2026-12-18T11:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-46-1.jpg"
+        },
         {
           "title": "Avengers: Doomsday Ending Explained – The Fate of the Multiverse and What’s Next for Secret Wars",
           "link": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/",
@@ -106,48 +148,6 @@
           "description": "This article is sponsored by Full Moon Features. Before the smorgasbord of big budget franchise entertainment. Before corporate mergers and billionaire executives were making messes of your favorite IP at any given moment. Before “elevated horror” (whatever the hell that means). What was a dedicated",
           "date": "2026-12-17T19:00:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Full-Moon-Lunar-Lunacy-Calendar.jpg"
-        },
-        {
-          "title": "Frank Herbert Wrote a Sci-Fi Saga That Deserves the Same Treatment As Dune",
-          "link": "https://www.denofgeek.com/books/frank-herbert-sci-fi-saga-deserves-same-treatment-as-dune/",
-          "description": "When Dune: Part Three hits theaters this weekend, it will conclude Denis Villeneuve’s adaptation of Frank Herbert’s classic sci-fi novel and its first sequel. While the franchise continues with the upcoming second season of Dune: Prophecy, most people will be surprised to learn that Herbert wrote mo",
-          "date": "2026-12-17T17:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/the-pandora-sequence-1.jpg"
-        },
-        {
-          "title": "The DLC-ification of Blockbusters Like Avengers: Doomsday Needs to Stop",
-          "link": "https://www.denofgeek.com/movies/dlc-ification-blockbusters-avengers-doomsday-needs-to-stop/",
-          "description": "When audiences spill into theaters to watch Avengers: Doomsday this weekend, some of them won’t be able to see the post-credits scene for Marvel Studios’ apocalyptic blockbuster- and the reason why is utterly ridiculous. Disney recently told IGN that only people who bought tickets for “Infinity Visi",
-          "date": "2026-12-17T16:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Fantastic-Four-meets-Wakanda-in-Avengers-Doomsday.jpg"
-        },
-        {
-          "title": "15 People Share the Single Sentence Spoken to Them That Stuck With Them Forever",
-          "link": "https://www.denofgeek.com/msn/15-people-share-the-single-sentence-spoken-to-them-that-stuck-with-them-forever/",
-          "description": "It's funny how some conversations disappear from our memory almost immediately, while others stay with us for decades. Sometimes the person who said something particularly meaningful to us probably doesn't even remember the conversation. In an AskReddit thread, users shared the words they've carried",
-          "date": "2026-12-17T15:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-3.jpg"
-        },
-        {
-          "title": "15 Interviewers Share the Small Things That Made Them Not Want to Hire Someone",
-          "link": "https://www.denofgeek.com/msn/15-interviewers-share-the-small-things-that-made-them-not-want-to-hire-someone/",
-          "description": "You can spend hours preparing for a job interview without knowing exactly what the person sitting across from you is looking for. You might leave the room feeling pretty good about how things went, completely unaware that something you said in passing cost you the job. In an AskReddit thread, people",
-          "date": "2026-12-17T14:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-1.jpg"
-        },
-        {
-          "title": "5 So-Called Classics We Must Retire from the Christmas Viewing Schedule",
-          "link": "https://www.denofgeek.com/movies/so-called-classics-we-must-retire-from-christmas/",
-          "description": "Consider the fruitcake. Nobody likes fruitcake. But every year, people give one another fruitcake for Christmas. Why? Because that’s the tradition. Sure, maybe one or two people legitimately think fruitcake tastes good. But, as comedians for decades have made abundantly clear, fruitcake is a gross d",
-          "date": "2026-12-17T14:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2022/11/Den-of-Geek-29.png"
-        },
-        {
-          "title": "14 Photos Where the 1980s Still Had it All Going For Them",
-          "link": "https://www.denofgeek.com/msn/15-photos-where-the-1980s-still-had-it-all-going-for-them/",
-          "description": "Living through the '80s was probably like going through any other time, with people doing what they could to survive. The way we remember that time, though, is tinged with ideas of optimism and an overall positive attitude towards life. Honestly, we could use more of that today. This is why we’re lo",
-          "date": "2026-12-17T14:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/11/img-22-3.jpg"
         }
       ]
     },
@@ -230,6 +230,13 @@
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
         {
+          "title": "PS6 Release Date ‘Delay’ Looking Likely After Sony Statement",
+          "link": "https://www.playstationlifestyle.net/2026/12/18/sony-hints-at-ps6-release-date-delay",
+          "description": "A PS6 release date “delay” is looking very likely in light of a new statement by Sony Group CEO Hiroki Totoki. The company never officially announced a release window for its next-gen console, but with seven-year life cycles becoming the norm, PS6 was initially expected to launch by the end of 2027 ",
+          "date": "2026-12-18T13:00:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2025/05/ps6-release-date.jpg?w=1024"
+        },
+        {
           "title": "GTA 6 Fans Uncover Clues to Three Locations That Could Expand the Map",
           "link": "https://www.playstationlifestyle.net/2026/12/17/gta-6-three-locations-map-expansion-clues",
           "description": "Rockstar Games has delivered one of the most detailed open worlds in GTA 6, but fans think it could have been even bigger. Following the release of the game last month, fans have begun uncovering clues pointing to three locations that may have been cut from the game’s original map. Currently, the ga",
@@ -291,19 +298,19 @@
           "description": "An upcoming PS5 horror adventure game has finally received an official release date. The single-player game is developed by Oone-O-One Games and published by Daedalic Entertainment. Curse of the Crimson Stag will launch for PlayStation 5 on January 18, 2027, reports Gematsu. The story-driven title w",
           "date": "2026-12-16T22:28:05+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Dark-PS5-Adventure-Game-Sets-Release-Date.jpg?w=1024"
-        },
-        {
-          "title": "Acclaimed Sci-Fi PS5 Shooter to Get Free Starter Edition",
-          "link": "https://www.playstationlifestyle.net/2026/12/16/marathon-free-starter-edition-march-2027",
-          "description": "PS5 owners will soon be able to play one of 2026's most unique sci-fi games for free following the announcement of Marathon Starter Edition. The post Acclaimed Sci-Fi PS5 Shooter to Get Free Starter Edition appeared first on PlayStation LifeStyle .",
-          "date": "2026-12-16T22:06:45+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/9.jpg?w=1024"
         }
       ]
     },
     "PlayStation Blog": {
       "url": "https://blog.playstation.com/feed/",
       "articles": [
+        {
+          "title": "PS Blog Game of the Year 2026: The Winners",
+          "link": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+          "description": "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the nominees across the awards’ 19 categories were revealed, it was up to you, the player, to cast your vote and shape who would",
+          "date": "2026-12-18T13:01:49+00:00",
+          "image": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg"
+        },
         {
           "title": "An inside look at how PS5 is tested for quality and reliability",
           "link": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
@@ -366,19 +373,19 @@
           "description": "From unforgettable stories and unique worlds to fresh gameplay experiences and unexpected surprises, these standout Indie games released over the past year showcase the incredible creativity of independent developers. Whatever your taste, there’s something here worth discovering and plenty of reason",
           "date": "2026-12-14T14:01:03+00:00",
           "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
-        },
-        {
-          "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
-          "link": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17/",
-          "description": "Hey PlayStation community! PBA Pro Bowling 2027 is coming to PS5 on December 17. This is our first back-to-back release for the series, so we wanted to explain why, show you what’s new, and give you an exclusive first look at our launch DLC. Why a new game and not just an update? We put […]",
-          "date": "2026-12-14T13:00:11+00:00",
-          "image": "https://blog.playstation.com/tachyon/2026/12/c9499f2408715989710acc96609e91368ea6e4dd.png"
         }
       ]
     },
     "Push Square": {
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
+        {
+          "title": "Ace Combat 8 PS5 Demo Lets You Sample One of 2026's Best Games for Free",
+          "link": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free",
+          "description": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves. It's the fastest-selling entry in Bandai Namco's historic fighter jet action series, but clearly the publisher wants to g",
+          "date": "2026-12-18T10:15:00+00:00",
+          "image": "https://images.pushsquare.com/40e29b83f4a55/large.jpg"
+        },
         {
           "title": "PS5's Massive 2027 Hyped in 2-Minute Montage Trailer",
           "link": "https://www.pushsquare.com/news/2026/12/ps5s-massive-2027-hyped-in-2-minute-montage-trailer",
@@ -441,13 +448,6 @@
           "description": "Beware of spoilers inside. If the final cutscene tease and a previous trademark didn't convince you the sequel to Lies of P will be themed around The Wizard of Oz , then here's yet more evidence: a second trademark has been registered that again heavily suggests we're going to Oz. The new trademark ",
           "date": "2026-12-17T13:15:00+00:00",
           "image": "https://images.pushsquare.com/a603a6a896aee/large.jpg"
-        },
-        {
-          "title": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series",
-          "link": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-          "description": "Falcom's on fire. Christmas has come early for Trails fans, as Falcom absolutely packed its annual shareholders meeting with big announcements. The developer confirmed that it has not one, not two, not three , but four Trails games now in some form of development. Read the full article on pushsquare",
-          "date": "2026-12-17T12:00:00+00:00",
-          "image": "https://images.pushsquare.com/e5ef46e918bd5/large.jpg"
         }
       ]
     },
