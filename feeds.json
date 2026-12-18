@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-18T00:55:59.667546+00:00",
+  "updated": "2026-12-18T06:25:03.177675+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Robert Pattinson and Matt Reeves Remaking Kyle MacLachlan’s ‘The Hidden’",
+          "link": "https://bloody-disgusting.com/movie/3978922/the-hidden-movie-remake-robert-pattinson/",
+          "description": "Robert Pattinson has had quite the busy 2026. As far as theatrical releases, his movies The Drama and Primetime sparked some of the most passionate and interesting discussions among cinephiles, while he also appears in Dune: Part Three, which is one of the year’s most anticipated blockbusters. Alrea",
+          "date": "2026-12-18T00:58:52+00:00",
+          "image": ""
+        },
         {
           "title": "AMC+ Announces Surprise Early Premiere for ‘Anne Rice’s Mayfair Witches: Salem Coven’",
           "link": "https://bloody-disgusting.com/tv/3978918/amc-announces-surprise-early-premiere-for-anne-rices-mayfair-witches-salem-coven/",
@@ -66,13 +73,6 @@
           "description": "Stop me if you’ve heard this one before: a family moves into a new home only to find themselves contending with paranormal activity and things that go bump in the night. It’s a setup for countless horror films, particularly of the haunted house variety. That’s something that Hostile Dimensions and D",
           "date": "2026-12-17T18:06:16+00:00",
           "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/4878014np7ah1.jpg?resize=683%2C1024&#038;ssl=1"
-        },
-        {
-          "title": "The 2000s Horror Trend Critics Loved to Hate Is Still Influencing Movies Today",
-          "link": "https://bloody-disgusting.com/editorials/3978775/a-history-and-defense-of-torture-porn-horror-movies/",
-          "description": "Media from the 2000s is often associated with dreamy Frutiger Aero visuals and unwarranted optimism about the future. However, behind the copious amounts of reality TV and exaggerated demonstrations of patriotism, there was also a secret dark side to the first decade of the new millennium. Whether i",
-          "date": "2026-12-17T18:00:07+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2015/05/zGn9p1upcUgQTKynrjsdN0PONgd.jpg?resize=1024%2C576&#038;ssl=1"
         }
       ]
     },
