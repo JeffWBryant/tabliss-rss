@@ -1,9 +1,51 @@
 {
-  "updated": "2026-12-18T18:18:37.051717+00:00",
+  "updated": "2026-12-18T22:20:05.594570+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "8 New Horror Movies Released This Week – Friday, December 18",
+          "link": "https://bloody-disgusting.com/movie/3978990/8-new-horror-movies-released-this-week-friday-december-18/",
+          "description": "It’s the final Friday until Christmas, and that means I’m back with yet another batch of freshly baked horror movies meant to make your holiday season just a tiny bit spookier! From retro scares to modern slashers, there’s something for everyone this week, so long as you don’t mind getting some bloo",
+          "date": "2026-12-18T21:20:54+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/You-Cant-Leave.jpg?resize=1024%2C576&#038;ssl=1"
+        },
+        {
+          "title": "‘Lovecraft Country’ Creator Misha Green Developing Erotic Thriller ‘Paramour’",
+          "link": "https://bloody-disgusting.com/movie/3978988/misha-green-movie-paramour-erotic-thriller/",
+          "description": "Virtually all movies and TV series released in 2020 and 2021 feel like they fell into a black hole. Understandably, a global pandemic and the closure of movie theaters, along with quarantine measures causing major production delays, means many of us had more important things on our minds those days.",
+          "date": "2026-12-18T20:17:00+00:00",
+          "image": ""
+        },
+        {
+          "title": "Robert Eggers’ ‘A Christmas Carol’ With Willem Dafoe Seemingly Scrapped at Warner Bros.",
+          "link": "https://bloody-disgusting.com/movie/3978984/a-christmas-carol-robert-eggers-willem-dafoe-canceled/",
+          "description": "Ever since his debut movie The Witch, Robert Eggers has shown his devotion to gothic and period-accurate storytelling. Regardless of the challenges such devotion brings, his work on The Lighthouse and Nosferatu and the critical acclaim such movies earned highlighted how such commitment could pay off",
+          "date": "2026-12-18T19:54:59+00:00",
+          "image": ""
+        },
+        {
+          "title": "The Definitive Stephen King Book Ranking: #5-1 [The Losers’ Club Podcast]",
+          "link": "https://bloody-disgusting.com/podcast-news/3978981/the-definitive-stephen-king-book-ranking-5-1-the-losers-club-podcast/",
+          "description": "The Definitive Stephen King Book Ranking has come to an end. All year long, The Losers’ Club: A Stephen King Podcast have been counting down their picks for Stephen King’s published novels — specifically, novels (no collections) — from worst to best. It’s been a long walk, you could say, but now the",
+          "date": "2026-12-18T19:04:19+00:00",
+          "image": ""
+        },
+        {
+          "title": "‘Longlegs 2’ Adds ‘Bones and All’ Star Michael Stuhlbarg",
+          "link": "https://bloody-disgusting.com/movie/3978976/longlegs-2-michael-stuhlbarg-nicolas-cage/",
+          "description": "Osgood Perkins‘ Longlegs was one of 2024’s most talked-about horror movies. From the creepy and cryptic marketing campaign to Nicolas Cage‘s transformative role as a serial killer, the movie dominated pop culture for nearly the entire year. While the movie itself understandably included the potentia",
+          "date": "2026-12-18T18:36:45+00:00",
+          "image": ""
+        },
+        {
+          "title": "‘Conscript: Director’s Cut’ Now Available on Consoles [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3978938/conscript-directors-cut-now-available-on-consoles-trailer/",
+          "description": "A year after the Director’s Cut of Conscript showed up on Steam, Catchweight Studio and Team 17 Digital have brought the updated version of the WWI survival horror title to the Xbox Series, PlayStation 5, the Nintendo Switch, and the Epic Games Store and GOG. As before, the update brings several qua",
+          "date": "2026-12-18T18:33:17+00:00",
+          "image": ""
+        },
         {
           "title": "Mike Flanagan-Produced Body Horror Movie ‘Rot’ Adds ‘Influencer’ Star and More to Cast",
           "link": "https://bloody-disgusting.com/movie/3978972/mike-flanagan-rot-adds-influencer-star-and-more-to-cast/",
@@ -31,54 +73,26 @@
           "description": "Teased during The Horror Game Awards back in November, Panache Digital Games has released the first major content update for 1666: Amsterdam. The update more than doubles the game’s explorable area and introduces new story content, a new Esbat, additional spells, and combat improvements. Players can",
           "date": "2026-12-18T16:30:27+00:00",
           "image": ""
-        },
-        {
-          "title": "Vanessa Paradis Reteams With ‘Knife + Heart’ Filmmaker on Seductive Horror Thriller ‘Dying to Love’",
-          "link": "https://bloody-disgusting.com/movie/3978954/vanessa-paradis-reteams-with-knife-heart-filmmaker-on-seductive-horror-thriller-dying-to-love/",
-          "description": "French pop star and actor Vanessa Paradis starred as a gay porn producer on a production targeted by a masked killer in the vibrant giallo-inspired Knife + Heart, and she’s set to reteam with its director/co-writer, Yann Gonzalez, on his third feature, Dying to Love. Altered Innocence, the North Ame",
-          "date": "2026-12-18T15:35:20+00:00",
-          "image": ""
-        },
-        {
-          "title": "More Jason, More Gore: 5 Things ‘Crystal Lake’ Season 2 Needs",
-          "link": "https://bloody-disgusting.com/editorials/3978905/5-things-we-want-to-see-in-season-2-of-crystal-lake/",
-          "description": "It certainly took a while, but Friday the 13th enthusiasts finally have new projects to look forward to as Jason Voorhees rises from the grave, with the machete-wielding killer ready to retake his rightful place alongside Michael, Freddy, and Leatherface on the Mount Rushmore of our favorite horror ",
-          "date": "2026-12-18T15:02:06+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/10/NUP_211580_00005.jpg?resize=1000%2C606&#038;ssl=1"
-        },
-        {
-          "title": "Cannibalistic Dungeon Crawler ‘Medium Rare’ Bites Into January 15 Release [Trailer]",
-          "link": "https://bloody-disgusting.com/video-games/3978934/cannibalistic-dungeon-crawler-medium-rare-bites-into-january-15-release-trailer/",
-          "description": "ExeCo will kick off 2027 with the release of its cannibalistic turn-based survival dungeon crawler Medium Rare on January 15. And in case you missed it, you can still check out the demo on Steam. As an added incentive, those who complete the demo will receive the Hunting Knife skin in the full relea",
-          "date": "2026-12-18T14:30:42+00:00",
-          "image": ""
-        },
-        {
-          "title": "‘Perceptum’ Preview: Smart New Indie Horror Game Finds a Fresh Way to Scare You Without Jump Scares",
-          "link": "https://bloody-disgusting.com/video-games/3978940/perceptum-preview-smart-new-indie-horror-game-finds-a-fresh-way-to-scare-you-without-jump-scares/",
-          "description": "The first thing we notice upon entering the study in indie horror game Perceptum is how unnaturally chilly it is. When we crossed the precipice from the tepid corridor outside into this new foreboding space, it was as if we had transitioned into an entirely different climate. Which does make sense, ",
-          "date": "2026-12-18T14:25:20+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/perceptum.jpg?resize=900%2C580&#038;ssl=1"
-        },
-        {
-          "title": "‘Toxic Crusaders’ Gets April 1 Release, New Demo on Steam [Trailer]",
-          "link": "https://bloody-disgusting.com/video-games/3978928/toxic-crusaders-gets-april-1-release-new-demo-on-steam-trailer/",
-          "description": "The long, long wait for Retroware’s Toxic Crusaders will end next year when the game launches April 1 on PC via Steam, PlayStation 5, PlayStation 4, Xbox One, Xbox Series, and the Nintendo Switch. And to seemingly make up for what seems like an eternity for the game to come out, Retroware has releas",
-          "date": "2026-12-18T12:30:15+00:00",
-          "image": ""
-        },
-        {
-          "title": "Robert Pattinson and Matt Reeves Remaking Kyle MacLachlan’s ‘The Hidden’",
-          "link": "https://bloody-disgusting.com/movie/3978922/the-hidden-movie-remake-robert-pattinson/",
-          "description": "Robert Pattinson has had quite the busy 2026. As far as theatrical releases, his movies The Drama and Primetime sparked some of the most passionate and interesting discussions among cinephiles, while he also appears in Dune: Part Three, which is one of the year’s most anticipated blockbusters. Alrea",
-          "date": "2026-12-18T00:58:52+00:00",
-          "image": ""
         }
       ]
     },
     "Den of Geek": {
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
+        {
+          "title": "Star Trek: Ranking Every Jeffrey Combs Character",
+          "link": "https://www.denofgeek.com/tv/star-trek-ranking-every-jeffrey-combs-character/",
+          "description": "Back in 1987, Jeffrey Combs received bad news. Despite having worked on cult faves like The Man With Two Brains, Re-Animator, and From Beyond, Gene Roddenberry had passed on his audition to play Commander William Riker on Star Trek: The Next Generation. Instead, the part went to TV player Jonathan F",
+          "date": "2026-12-18T20:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2021/09/star-trek-jeffrey-combs-interview.png"
+        },
+        {
+          "title": "Star Trek’s Transporters, Wolverine’s Healing Factor, and More: Does it Fly? Explains it All",
+          "link": "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/",
+          "description": "Does it Fly? from Roddenberry Entertainment is the podcast that puts your favorite pop culture concepts to the test. Hosted by astrophysicist Dr. Hakeem Oluseyi (How the Universe Works) and pop culture expert Tamara Krinsky (Tomorrow’s World Today), each episode dives deep into the science, the stor",
+          "date": "2026-12-18T18:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2024/07/Hugh-Jackman-as-Wolverine-in-Deadpool-3.jpg"
+        },
         {
           "title": "Avengers: Doomsday Will Make You Look Differently at Avengers: Endgame",
           "link": "https://www.denofgeek.com/movies/avengers-doomsday-will-make-you-look-differently-at-avengers-endgame/",
@@ -134,26 +148,26 @@
           "description": "There are certain movies you put on when you don't particularly feel like keeping track of a complicated story. You want to see Jackie Chan do something outrageous with a piece of furniture or watch Jason Statham get behind the wheel of a very expensive car. And there's absolutely nothing wrong with",
           "date": "2026-12-18T13:30:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024617_-1.jpg"
-        },
-        {
-          "title": "15 Dads Working on Their Cars Back in the Day",
-          "link": "https://www.denofgeek.com/msn/15-dads-working-on-their-cars-back-in-the-day/",
-          "description": "If your dad liked working on cars, chances are you spent at least a few afternoons of your childhood holding a flashlight or looking for a wrench in the garage. Before you could pull up a video explaining how to fix practically anything, there were repair manuals and relatives who knew their way aro",
-          "date": "2026-12-18T13:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-4.jpg"
-        },
-        {
-          "title": "15 Vintage Photos That Just Feel Like ‘Back in the Day’",
-          "link": "https://www.denofgeek.com/msn/15-vintage-photos-that-just-feel-like-back-in-the-day/",
-          "description": "Nostalgia can take us on a wild trip, even when we’re nostalgic about a time and a place we didn't live through. This is because, after years of being conditioned how something old is meant to look and feel, we know how to react to something seemingly from ‘back in the day.’ Due to these reactions, ",
-          "date": "2026-12-18T12:30:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-51.jpg"
         }
       ]
     },
     "Fangoria": {
       "url": "https://www.fangoria.com/feed/",
       "articles": [
+        {
+          "title": "UNTIL DAWN 2 Wants To Bring The Series To The Next Level [EXCLUSIVE INTERVIEW]",
+          "link": "https://www.fangoria.com/until-dawn-2-horror-video-game-interview/",
+          "description": "The new game took inspiration from J-horror and K-horror, so now we're even more excited for UNTIL DAWN 2.",
+          "date": "2026-12-18T21:00:11+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/untildawn_01.jpg.webp"
+        },
+        {
+          "title": "Lily-Rose Depp’s WERWULF Character Is ‘The Polar Opposite’ of NOSFERATU",
+          "link": "https://www.fangoria.com/lily-rose-depp-werwulf-opposite-nosferatu-interview/",
+          "description": "The range on display in Lily-Rose Depp's two performances in Robert Eggers' films proves that she's one of the horror genre's most talented stars.",
+          "date": "2026-12-18T19:30:56+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/11/werwulf_mOXX5s.jpg"
+        },
         {
           "title": "12 Must-Watch Christmas Horror Films (Without A Killer Santa)",
           "link": "https://www.fangoria.com/12-must-watch-christmas-horror-without-killer-santa/",
@@ -209,26 +223,19 @@
           "description": "1981 technically saw THREE different werewolf movies by major studios, and the under-discussed WOLFEN is worth revisiting all these years later.",
           "date": "2026-12-16T21:00:14+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-2.03.12-PM.png"
-        },
-        {
-          "title": "Maika Monroe & Joe Keery Fight A Grotesque Demon in BLOOD COVENANT Trailer",
-          "link": "https://www.fangoria.com/blood-covenant-trailer/",
-          "description": "Watch the trailer for BLOOD COVENANT, a new horror anthology film featuring stars like Maika Monroe and STRANGER THINGS' Joe Keery.",
-          "date": "2026-12-16T19:30:03+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/BloodCovenant-1340x754_5.jpg"
-        },
-        {
-          "title": "FANGORIA Studios Wraps Production on GOREZONE Vol. 1, Reviving Cult Horror Magazine as Anthology Feature",
-          "link": "https://www.fangoria.com/gorezone-revival-anthology-film-fangoria-studios/",
-          "description": "The cult horror magazine returns as GOREZONE Vol. 1, a new anthology feature from FANGORIA Studios, bringing four horror tales together on the big screen in 2027.",
-          "date": "2026-12-16T17:34:48+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/GOREZONE-header-announcement.jpg"
         }
       ]
     },
     "PlayStation Lifestyle": {
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
+        {
+          "title": "Adorable Square Enix PS5 RPG Getting Major Free Update",
+          "link": "https://www.playstationlifestyle.net/2026/12/18/ps5-rpg-dragon-quest-withered-world-free-update",
+          "description": "Square Enix has announced a major free update for one of its adorable RPGs, giving players more reasons to return to its colorful world. The upcoming release will add new content for players to explore in early January 2027. The game combines monster collecting, turn-based battles and exploration, a",
+          "date": "2026-12-18T18:36:33+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Deepesh-personal-1200-_-675-2026-12-18T235259.145.png?w=1024"
+        },
         {
           "title": "Play Popular PSP RPG’s PS5 Remake for Free Ahead of Launch",
           "link": "https://www.playstationlifestyle.net/2026/12/18/ps5-rpg-fate-extra-record-free-demo-ps-store",
@@ -291,19 +298,19 @@
           "description": "An acclaimed World War-themed survival horror game for PS5 and PS4 has returned with a free update. Released two years ago, the title is developed by Catchweight Studio and published by Team17. Conscript: Director’s Cut is now available to download for free on PlayStation 5 and PlayStation 4, as wel",
           "date": "2026-12-17T17:12:34+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/2.jpg?w=1024"
-        },
-        {
-          "title": "Chilling PS5 Pro-Enhanced Adventure Game Is 85% Off on PlayStation Store",
-          "link": "https://www.playstationlifestyle.net/2026/12/17/the-sinking-city-remastered-ps5-deal",
-          "description": "PlayStation owners can now grab an acclaimed supernatural mystery game at a steep discount The post Chilling PS5 Pro-Enhanced Adventure Game Is 85% Off on PlayStation Store appeared first on PlayStation LifeStyle .",
-          "date": "2026-12-17T15:58:28+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Sinking-City.jpg?w=1024"
         }
       ]
     },
     "PlayStation Blog": {
       "url": "https://blog.playstation.com/feed/",
       "articles": [
+        {
+          "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+          "link": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+          "description": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayStation Blog GOTW awards 2026 winners, and prepare for more g",
+          "date": "2026-12-18T19:32:21+00:00",
+          "image": "https://blog.playstation.com/tachyon/2026/09/1c3481bf10fb1f00372ad48b52fcb3e181dfb759.jpg"
+        },
         {
           "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
           "link": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
@@ -366,19 +373,19 @@
           "description": "2026 may be coming to a close, but we can’t help taking a look back to celebrate this incredible year in gaming. The PlayStation Blog team wants to thank you for your support throughout the year, and wish you happy holidays. Joining us in wishing warm seasons greetings are our talent developer and s",
           "date": "2026-12-15T17:00:24+00:00",
           "image": "https://live.staticflickr.com/65535/55703143630_dd778c7bfd_k.jpg"
-        },
-        {
-          "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
-          "link": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
-          "description": "There’s a moment after you cast a line when all there is to do is wait. You watch the ripples calmly spreading out, listen to the gently lapping water and watch the wildlife around you. That’s the feeling we wanted to capture in Cast n Chill, a deeply relaxing fishing game set in the Canadian […]",
-          "date": "2026-12-15T13:00:10+00:00",
-          "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg"
         }
       ]
     },
     "Push Square": {
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
+        {
+          "title": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
+          "link": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
+          "description": "A tough 24 hours. Stranger Than Heaven’s PS5 demo, released earlier this week alongside Snoop Dogg and Ado’s anticipated song , has received an extremely mixed reception. And controversial comments from RGG Studio boss Masayoshi Yokoyama have certainly not helped matters. Read the full article on pu",
+          "date": "2026-12-18T18:45:00+00:00",
+          "image": "https://images.pushsquare.com/1b2c01ecf45fb/large.jpg"
+        },
         {
           "title": "Feature: PS Plus Members Should Consider These 20+ PS5 Deals Before PS Store's January Sale",
           "link": "https://www.pushsquare.com/features/ps-plus-members-should-consider-these-20plus-ps5-deals-before-ps-stores-january-sale",
@@ -441,13 +448,6 @@
           "description": "\"People are drawn to the stories of the artists\". Sony is increasingly positioning itself as an entertainment company, and you’d hope it would understand the importance of human creativity as a result. In an insightful investors interview with Mizuho Securities analyst Yasuo Nakane, CEO Hiroki Totok",
           "date": "2026-12-17T18:30:00+00:00",
           "image": "https://images.pushsquare.com/ca758accf613b/large.jpg"
-        },
-        {
-          "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
-          "link": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
-          "description": "\"PS5 is doing very well\". If you believe everything Sony CEO Hiroki Totoki is saying during a new investor interview , then there’s very little chance of the PS6 releasing next year. Speaking with analyst Yasuo Nakane from Mizuho Securities, the suit explained that PlayStation does not need to chase",
-          "date": "2026-12-17T18:00:00+00:00",
-          "image": "https://images.pushsquare.com/d10967d9ce9db/large.jpg"
         }
       ]
     },
