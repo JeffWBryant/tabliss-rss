@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:15:23.430199+00:00",
+  "updated": "2026-12-19T21:37:02.023760+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Director Peter Hengl on Bringing a Forgotten Gothic Tale to THE HAUNTED SEASON",
+          "link": "https://www.fangoria.com/peter-hengl-interview-the-haunted-season-fated-hour/",
+          "description": "Curl up next to a roaring fire and read our interview with the director of \"The Fated Hour\" episode of THE HAUNTED SEASON, now available on Shudder.",
+          "date": "2026-12-19T19:00:34+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/11/2606_FatedHour_Stills_1.142.1.png"
+        },
+        {
           "title": "The Marvel Cinematic Universe Can Be Saved By Embracing Horror",
           "link": "https://www.fangoria.com/marvel-cinematic-universe-embrace-horror/",
           "description": "Your eyes don’t deceive you; this is a MCU article on a horror website. After AVENGERS: DOOMSDAY, it's time for Marvel to pivot to horror. Let me explain...",
@@ -216,13 +223,6 @@
           "description": "Melissa Roxburgh, alum of NBC shows like MANIFEST and THE HUNTING PARTY, is set to star in the new tech thriller MEMO INC. Get all the details here.",
           "date": "2026-12-17T18:10:27+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/the-hunting-party_PZFqaO.jpg"
-        },
-        {
-          "title": "New THE THIRD PARENT Trailer Teases Tommy Taffy’s Reign Of Terror",
-          "link": "https://www.fangoria.com/the-third-parent-new-trailer/",
-          "description": "And you thought your family reunions were bad.",
-          "date": "2026-12-17T17:20:31+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/THE-THIRD-PARENT.png"
         }
       ]
     },
@@ -380,6 +380,27 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
+          "link": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
+          "description": "You won't Adam & Eve it. A prominent Pro Evolution Soccer kit creator is taking a break from football shirts to re-texture a modded version of Team Soho’s The Getaway – and it looks great. While still popular among fans, the London-based open world rarely gets the attention it deserves. Read the ful",
+          "date": "2026-12-19T21:00:00+00:00",
+          "image": "https://images.pushsquare.com/ae2236ed5a280/large.jpg"
+        },
+        {
+          "title": "Feature: Going Platinum: God of War Ragnarok, a Tremendous Sequel and a Pleasure to Plat",
+          "link": "https://www.pushsquare.com/features/going-platinum-god-of-war-ragnarok-a-tremendous-sequel-and-a-pleasure-to-plat",
+          "description": "Thor winner. Platinum Trophy #41: God of War Ragnarok Date Earned: 21st November 2022 Read the full article on pushsquare.com",
+          "date": "2026-12-19T20:00:00+00:00",
+          "image": "https://images.pushsquare.com/a7c0c9111738a/large.jpg"
+        },
+        {
+          "title": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day",
+          "link": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+          "description": "Accusations of user info being leaked or sold. We’ve known all year that PlayStation has a huge problem with social engineering , but I think this issue gets bleaker as more information comes to light. The most remarkable thing to me is that it keeps happening, despite many prominent users in the Pl",
+          "date": "2026-12-19T18:30:00+00:00",
+          "image": "https://images.pushsquare.com/e8508b331f174/large.jpg"
+        },
+        {
           "title": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
           "link": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
           "description": "No Kratos? No problem. Even with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to be the most pre-ordered release heading into the New Year. As always with the research firm, it’s worth noting that its numbers are not official",
@@ -427,27 +448,6 @@
           "description": "There will be Tears (of the Kingdom). Sony’s live action The Legend of Zelda movie will get its first full trailer before Christmas, as Nintendo has scheduled a livestream for 22nd December. You’ll be able to watch the broadcast on YouTube from 6AM PT / 9AM ET / 2PM GMT. Here’s when you can expect t",
           "date": "2026-12-18T15:00:00+00:00",
           "image": "https://images.pushsquare.com/3a6df50e46f7d/large.jpg"
-        },
-        {
-          "title": "007 First Light Sequel Announced, in Development Now",
-          "link": "https://www.pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now",
-          "description": "\"The best is yet to come\". IO Interactive and Amazon MGM Studios have confirmed a sequel to 007 First Light is now officially in development. Having sold over five million copies of the base game, the two companies jointly revealed the follow-up shall \"expand on everything players loved about Bond’s",
-          "date": "2026-12-18T14:15:00+00:00",
-          "image": "https://images.pushsquare.com/6882d0aad201e/large.jpg"
-        },
-        {
-          "title": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
-          "link": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
-          "description": "As it focuses on more natural exploration. It seems CD Projekt Red is placing a considerable focus on The Witcher 4's optional content and also how you discover those quests and activities, according to new quotes from development leads at the studio. In conversation with Bloomberg , narrative direc",
-          "date": "2026-12-18T13:30:00+00:00",
-          "image": "https://images.pushsquare.com/9a56e636e033f/large.jpg"
-        },
-        {
-          "title": "Ace Combat 8 PS5 Demo Lets You Sample One of 2026's Best Games for Free",
-          "link": "https://www.pushsquare.com/news/2026/12/ace-combat-8-ps5-demo-lets-you-sample-one-of-2026s-best-games-for-free",
-          "description": "Cleared for takeoff. In a fantastic year for games, Ace Combat 8: Wings of Theve is among the best, though it still feels like it hasn't quite cut through as much as it deserves. It's the fastest-selling entry in Bandai Namco's historic fighter jet action series, but clearly the publisher wants to g",
-          "date": "2026-12-18T10:15:00+00:00",
-          "image": "https://images.pushsquare.com/40e29b83f4a55/large.jpg"
         }
       ]
     },
