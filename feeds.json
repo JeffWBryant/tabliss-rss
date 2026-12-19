@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-18T22:20:05.594570+00:00",
+  "updated": "2026-12-19T01:32:43.176058+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "‘FROM’ Sequel Series Reportedly in the Works With Netflix",
+          "link": "https://bloody-disgusting.com/news/3979038/from-sequel-series-spin-off-netflix-mgm-plus-harold-perrineau/",
+          "description": "Let’s be honest: MGM+ is far from the most well-known of streaming services. While platforms like Netflix, Prime Video, and Disney+ regularly dominate streaming conversations, MGM+, which was first known as Epix, has always been a niche service. Mind you, this isn’t meant to be a knock on the titles",
+          "date": "2026-12-19T00:22:11+00:00",
+          "image": ""
+        },
+        {
+          "title": "‘Buddy’ Arrives Exclusively on Shudder in January",
+          "link": "https://bloody-disgusting.com/movie/3979029/buddy-streaming-release-date-shudder/",
+          "description": "It feels like an idea that’s so simple, it’s hard to accept that it hasn’t really been done before: what if a seemingly beloved kid-friendly mascot was actually the thing of nightmares? Well, that’s exactly the premise that filmmaker Casper Kelly explored with Buddy. The movie was the perfect opport",
+          "date": "2026-12-18T22:42:50+00:00",
+          "image": ""
+        },
         {
           "title": "8 New Horror Movies Released This Week – Friday, December 18",
           "link": "https://bloody-disgusting.com/movie/3978990/8-new-horror-movies-released-this-week-friday-december-18/",
@@ -58,20 +72,6 @@
           "link": "https://bloody-disgusting.com/movie/3978962/michael-rosenbaums-fletcher-lake-to-bring-a-supernatural-mystery-to-an-indiana-small-town/",
           "description": "Urban Legend and Smallville actor and Inside of You podcast host Michael Rosenbaum is taking his lifelong love of horror to the next level with Fletcher Lake, a supernatural horror thriller that he wrote, will direct and appear in a supporting role, THR reports this morning. Fletcher Lake follows a ",
           "date": "2026-12-18T17:06:40+00:00",
-          "image": ""
-        },
-        {
-          "title": "Robert Eggers’ ‘Werwulf’ Score Lands Online, Stream the Haunting Music Now",
-          "link": "https://bloody-disgusting.com/news/3978959/werwulf-score-music-streaming-listen-ethel-cain-robin-carolan/",
-          "description": "It’s safe to say that no one is making horror movies quite like Robert Eggers. From evoking powerful performances from his cast to the visceral cinematography and the uncompromising narratives, there’s plenty of reasons why an Eggers movie is a must-see event for cinephiles. Another key component of",
-          "date": "2026-12-18T16:34:51+00:00",
-          "image": ""
-        },
-        {
-          "title": "First Major Content Update Now Available for ‘1666: Amsterdam’ [Trailer]",
-          "link": "https://bloody-disgusting.com/video-games/3978936/first-major-content-update-now-available-for-1666-amsterdam-trailer/",
-          "description": "Teased during The Horror Game Awards back in November, Panache Digital Games has released the first major content update for 1666: Amsterdam. The update more than doubles the game’s explorable area and introduces new story content, a new Esbat, additional spells, and combat improvements. Players can",
-          "date": "2026-12-18T16:30:27+00:00",
           "image": ""
         }
       ]
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Missed Him In Theaters? BUDDY Is Coming to Shudder on New Year’s Day",
+          "link": "https://www.fangoria.com/buddy-streaming-shudder/",
+          "description": "IT'S BUDDY! OH, BUDDY! HE'S CUDDLY, SNUGGLY, OUR BEST FRIEND!",
+          "date": "2026-12-19T01:18:53+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/unnamed-2.jpg"
+        },
+        {
           "title": "UNTIL DAWN 2 Wants To Bring The Series To The Next Level [EXCLUSIVE INTERVIEW]",
           "link": "https://www.fangoria.com/until-dawn-2-horror-video-game-interview/",
           "description": "The new game took inspiration from J-horror and K-horror, so now we're even more excited for UNTIL DAWN 2.",
@@ -216,19 +223,19 @@
           "description": "Nicolas Curcio’s directorial debut hits theaters on April 2, 2027.",
           "date": "2026-12-17T16:17:02+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/PLAY-HOUSE2-scaled.png"
-        },
-        {
-          "title": "WOLFEN: 35 Years As ‘The Runt’ of 1981’s Werewolf Trilogy of Greatness",
-          "link": "https://www.fangoria.com/wolfen-35-years-later-werewolf/",
-          "description": "1981 technically saw THREE different werewolf movies by major studios, and the under-discussed WOLFEN is worth revisiting all these years later.",
-          "date": "2026-12-16T21:00:14+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-2.03.12-PM.png"
         }
       ]
     },
     "PlayStation Lifestyle": {
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
+        {
+          "title": "PlayStation Canceling Orders for Anticipated PS5 Accessory After Delay",
+          "link": "https://www.playstationlifestyle.net/2026/12/18/playstation-cancels-ps5-accessory-preorders-after-delay",
+          "description": "PlayStation is cancelling existing preorder reservations after a delay in accessory release. The post PlayStation Canceling Orders for Anticipated PS5 Accessory After Delay appeared first on PlayStation LifeStyle .",
+          "date": "2026-12-18T22:34:02+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps.jpg?w=1024"
+        },
         {
           "title": "Adorable Square Enix PS5 RPG Getting Major Free Update",
           "link": "https://www.playstationlifestyle.net/2026/12/18/ps5-rpg-dragon-quest-withered-world-free-update",
@@ -291,13 +298,6 @@
           "description": "Players can now get an early taste of one of Sega's upcoming action-adventure games. The post PS5 Users Can Play Promising Sega Action Game Early appeared first on PlayStation LifeStyle .",
           "date": "2026-12-17T17:35:09+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/sth_56741b.jpg?w=1024"
-        },
-        {
-          "title": "2024 PS5, PS4 World War 1 Game Drops Free Director’s Cut",
-          "link": "https://www.playstationlifestyle.net/2026/12/17/conscript-directors-cut-free-game-ps5-ps4",
-          "description": "An acclaimed World War-themed survival horror game for PS5 and PS4 has returned with a free update. Released two years ago, the title is developed by Catchweight Studio and published by Team17. Conscript: Director’s Cut is now available to download for free on PlayStation 5 and PlayStation 4, as wel",
-          "date": "2026-12-17T17:12:34+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/2.jpg?w=1024"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Talking Point: What Are You Playing This Weekend? - Issue 663",
+          "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-663",
+          "description": "Like the white winged dove. It’s the last WAYP before Xmas, so let’s make this a very special issue. I’m sure some of you will have already finished work for the year, but if you haven’t, I hope you have time to relax and enjoy some games this weekend. Graham Banas Now that classes are over, I've ea",
+          "date": "2026-12-19T00:00:00+00:00",
+          "image": "https://images.pushsquare.com/9c38c41e19972/large.jpg"
+        },
+        {
           "title": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast",
           "link": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
           "description": "A tough 24 hours. Stranger Than Heaven’s PS5 demo, released earlier this week alongside Snoop Dogg and Ado’s anticipated song , has received an extremely mixed reception. And controversial comments from RGG Studio boss Masayoshi Yokoyama have certainly not helped matters. Read the full article on pu",
@@ -441,13 +448,6 @@
           "description": "\"Think about why publishers keep bringing their major titles\". Sony famously convinced the industry’s biggest publishers to join its PS1 project by treating them like rockstars, a lesson it learned from sister subsidiary Sony Music. And in an investors interview , CEO Hiroki Totoki has hinted that h",
           "date": "2026-12-17T20:00:00+00:00",
           "image": "https://images.pushsquare.com/fef43fa9c9df2/large.jpg"
-        },
-        {
-          "title": "'There Has to Be Something Special': Sony CEO Seems Open-Minded But Sceptical of AI",
-          "link": "https://www.pushsquare.com/news/2026/12/there-has-to-be-something-special-sony-ceo-seems-open-minded-but-sceptical-of-ai",
-          "description": "\"People are drawn to the stories of the artists\". Sony is increasingly positioning itself as an entertainment company, and you’d hope it would understand the importance of human creativity as a result. In an insightful investors interview with Mizuho Securities analyst Yasuo Nakane, CEO Hiroki Totok",
-          "date": "2026-12-17T18:30:00+00:00",
-          "image": "https://images.pushsquare.com/ca758accf613b/large.jpg"
         }
       ]
     },
