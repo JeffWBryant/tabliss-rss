@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-20T17:11:43.131152+00:00",
+  "updated": "2026-12-20T20:39:07.314442+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "‘ReVamp’ Physical and Collector’s Editions Coming Spring 2027 [Trailer]",
+          "link": "https://bloody-disgusting.com/video-games/3979054/revamp-physical-and-collectors-editions-coming-spring-2027-trailer/",
+          "description": "While Digital Sun is still working away at their “Tower Defensevania” title ReVamp for release next year, they’ve taken time to announce that they’ve teamed up with Silver Lining Interactive to bring the game to fans in physical form for the PlayStation 5, Nintendo Switch and the Switch 2. Pre-order",
+          "date": "2026-12-20T18:30:20+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/collectors.jpg?resize=1314%2C739&#038;ssl=1"
+        },
         {
           "title": "20 Forgotten ‘Scream’ Slasher Copycats That Deserve a Second Look",
           "link": "https://bloody-disgusting.com/editorials/3978423/20-forgotten-scream-slasher-copycats-that-deserve-a-second-look/",
@@ -65,13 +72,6 @@
           "link": "https://bloody-disgusting.com/movie/3978976/longlegs-2-michael-stuhlbarg-nicolas-cage/",
           "description": "Osgood Perkins‘ Longlegs was one of 2024’s most talked-about horror movies. From the creepy and cryptic marketing campaign to Nicolas Cage‘s transformative role as a serial killer, the movie dominated pop culture for nearly the entire year. While the movie itself understandably included the potentia",
           "date": "2026-12-18T18:36:45+00:00",
-          "image": ""
-        },
-        {
-          "title": "‘Conscript: Director’s Cut’ Now Available on Consoles [Trailer]",
-          "link": "https://bloody-disgusting.com/video-games/3978938/conscript-directors-cut-now-available-on-consoles-trailer/",
-          "description": "A year after the Director’s Cut of Conscript showed up on Steam, Catchweight Studio and Team 17 Digital have brought the updated version of the WWI survival horror title to the Xbox Series, PlayStation 5, the Nintendo Switch, and the Epic Games Store and GOG. As before, the update brings several qua",
-          "date": "2026-12-18T18:33:17+00:00",
           "image": ""
         }
       ]
@@ -155,6 +155,27 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Soho Horror Film Festival Announces Jury And Audience Awards For 2026",
+          "link": "https://www.fangoria.com/soho-horror-film-festival-winners-2026/",
+          "description": "Vampire thrills, found-footage conspiracy, and dark fantasy wins big at the UK-based indie fest.",
+          "date": "2026-12-20T20:13:22+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/iloveparis.webp"
+        },
+        {
+          "title": "TRAIN TO BUSAN, COLONY, And Fatherhood At The End Of The World",
+          "link": "https://www.fangoria.com/train-to-busan-colony-yeon-sang-ho-korean-horror-fatherhood/",
+          "description": "Two of the best Korean horror films of the decade have plenty to say about what it means to be a good dad.",
+          "date": "2026-12-20T18:00:48+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2024/03/Gong_Yoo-_Train_to_Busan.jpeg"
+        },
+        {
+          "title": "The Top 10 Horror Video Games of 2026",
+          "link": "https://www.fangoria.com/top-10-horror-video-games-2026/",
+          "description": "Take a minute away from GTA VI to scare yourself with the best horror video games this year had to offer.",
+          "date": "2026-12-20T18:00:40+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/HELLRAISER-REVIVAL-4-scaled.jpeg"
+        },
+        {
           "title": "Director Peter Hengl on Bringing a Forgotten Gothic Tale to THE HAUNTED SEASON",
           "link": "https://www.fangoria.com/peter-hengl-interview-the-haunted-season-fated-hour/",
           "description": "Curl up next to a roaring fire and read our interview with the director of \"The Fated Hour\" episode of THE HAUNTED SEASON, now available on Shudder.",
@@ -202,27 +223,6 @@
           "description": "With the holiday just around the corner, we've got your Christmas horror watch-list ready for anyone sick of Saint Nick slashers.",
           "date": "2026-12-18T17:00:27+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/MCDBEWA_EC008-2-scaled.webp"
-        },
-        {
-          "title": "OBSESSION’s Curry Barker Has Joined The Remake Of One Of The Most Messed Up Movies Of All Time",
-          "link": "https://www.fangoria.com/curry-barker-coffee-table/",
-          "description": "Sickos rejoice.",
-          "date": "2026-12-17T20:32:59+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2025/11/coffee-table-review-fb.jpg.webp"
-        },
-        {
-          "title": "VAMPYR Trailer: A Legendary Artist Is More Than Meets The Eye",
-          "link": "https://www.fangoria.com/vampyr-trailer/",
-          "description": "Check out a first look at the Norweigan-language film, premiering next month at the Rotterdam International Film Festival.",
-          "date": "2026-12-17T18:41:24+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/6a5427d3-fd20-4bf9-adaa-9b489a5fae11.jpg"
-        },
-        {
-          "title": "Melissa Roxburgh Does A Dangerous Type Of Therapy In Tech Horror MEMO INC.",
-          "link": "https://www.fangoria.com/memo-inc-melissa-roxburgh/",
-          "description": "Melissa Roxburgh, alum of NBC shows like MANIFEST and THE HUNTING PARTY, is set to star in the new tech thriller MEMO INC. Get all the details here.",
-          "date": "2026-12-17T18:10:27+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/the-hunting-party_PZFqaO.jpg"
         }
       ]
     },
