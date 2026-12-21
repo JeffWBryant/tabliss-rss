@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:18:22.793153+00:00",
+  "updated": "2026-12-21T06:06:18.535425+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -80,6 +80,13 @@
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
         {
+          "title": "The Gilded Age Season 4: The Cast and Crew Break Down Peggy’s Statue of Liberty Speech",
+          "link": "https://www.denofgeek.com/tv/the-gilded-age-season-4-peggy-statue-of-liberty-speech/",
+          "description": "The Gilded Age season 4 proves two modern day societal questions are older than we believe. The notions of whether women can have both a fulfilling marriage and a fulfilling career and what “liberty” in America means to disadvantaged members of society were just as relevant in 1886 as they are today",
+          "date": "2026-12-21T03:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/The-Gilded-Age-Season-4-Episode-8.jpg"
+        },
+        {
           "title": "Dune: Part Three vs. the Book: What Are the Differences?",
           "link": "https://www.denofgeek.com/movies/dune-part-three-vs-the-book-what-are-the-differences/",
           "description": "This article contains massive spoilers for Dune: Part Three, not to mention the book. Writer-director Denis Villeneuve once told me that he suspects Dune Messiah is the least popular of the Dune novels written by Frank Herbert. It’s a curious statement considering the Canadian filmmaker often cites ",
@@ -141,13 +148,6 @@
           "description": "This article contains spoilers for Marvel’s Wolverine. Fan-favorite actor Liam McIntyre had a particularly momentous September 2026, starring in the eagerly anticipated PlayStation 5 game Marvel’s Wolverine as well as the animated series Golden Axe, which premiered the day after the PS5 game’s relea",
           "date": "2026-12-18T14:00:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/unnamed-1.jpg"
-        },
-        {
-          "title": "10 Times an Actor Got Replaced Mid-Shoot",
-          "link": "https://www.denofgeek.com/msn/10-times-an-actor-got-replaced-mid-shoot/",
-          "description": "Imagine spending weeks learning your lines, getting fitted for costumes, and shooting scenes for a movie that you ultimately won't appear in. It's happened to some surprisingly big names in Hollywood, including actors who had already established themselves as leading stars. Sometimes an injury makes",
-          "date": "2026-12-18T14:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-1-1.jpg"
         }
       ]
     },
