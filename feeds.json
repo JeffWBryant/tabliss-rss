@@ -1,9 +1,37 @@
 {
-  "updated": "2026-12-22T18:10:01.203404+00:00",
+  "updated": "2026-12-22T23:28:15.245623+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "The Lasting Legacy of ‘Scream’: A Horror Classic That Keeps Finding New Fans",
+          "link": "https://bloody-disgusting.com/editorials/3979120/scream-legacy-30-years-later/",
+          "description": "I have a visceral memory of seeing Scream in theaters. In late December of 1996, wearing my brand new skirt from The Limited, I drove myself to the local multiplex three weeks after getting my driver’s license. I hurried in to meet my friends while daydreaming about the guy I thought might ask me to",
+          "date": "2026-12-22T23:01:51+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2021/12/SCREAM-Randy-Meeks.jpeg?resize=1024%2C686&#038;ssl=1"
+        },
+        {
+          "title": "‘Cape Fear’s Javier Bardem Casts Doubt on Getting a Season 2 of Apple TV Reboot",
+          "link": "https://bloody-disgusting.com/news/3979432/cape-fear-season-2-javier-bardem-plans-canceled/",
+          "description": "As confirmed by Gus Van Sant‘s Psycho, if you’re going to revive a beloved narrative, you better put a fresh spin on it. While that movie faithfully attempted to replicate Alfred Hitchcock‘s movie shot for shot, earning it an underwhelming reception, there are a number of other attempts at reboots t",
+          "date": "2026-12-22T20:15:22+00:00",
+          "image": ""
+        },
+        {
+          "title": "Unhappy Holidays: 5 Feel-Bad Holiday Horror Movies To Stream This Week",
+          "link": "https://bloody-disgusting.com/editorials/3979429/feel-bad-holiday-horror-movies-streaming/",
+          "description": "Releasing this Friday, on Christmas Day, is Robert Eggers’ Werwulf, a grim folktale that’s so dark the filmmaker is taking a break from the genre for his next outing. It’s not hyperbole, either; Werwulf is the kind of Bleak with a capital B. That it also uses the holiday as a minor backdrop makes it",
+          "date": "2026-12-22T19:54:47+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2022/09/calvaire-hd.jpg?resize=1024%2C681&#038;ssl=1"
+        },
+        {
+          "title": "Robert Eggers Reveals the Ghost Movie That Nearly Came After ‘Werwulf’",
+          "link": "https://bloody-disgusting.com/movie/3979416/robert-eggers-ghost-horror-movie-plans-delayed/",
+          "description": "From witches to vampires to werewolves, Robert Eggers has put his spin on some of the most beloved figures in horror. Even movies like The Lighthouse and The Northman, which aren’t overtly horror, allowed him the chance to explore mermaids and sorcerers in ways only he could. With Werwulf, he’s offe",
+          "date": "2026-12-22T18:41:02+00:00",
+          "image": ""
+        },
         {
           "title": "10 Overlooked Werewolf Horror Movies That Deserve a Second Look",
           "link": "https://bloody-disgusting.com/editorials/3979095/10-overlooked-werewolf-horror-movies-that-deserve-a-second-look/",
@@ -45,40 +73,19 @@
           "description": "Much like filmmakers at the center of meta-slashers Teenage Sex and Death at Camp Miasma and Big Baby, a screenwriter (Helena Howard, I Saw the TV Glow) finds the lines between fiction and reality blurring in bloody, ultraviolent ways in our exclusive trailer for meta home invasion horror The Red Ma",
           "date": "2026-12-22T16:00:47+00:00",
           "image": ""
-        },
-        {
-          "title": "‘Mortal Shell II’ Eclipses One Million in Total Sales; New Update Due Early 2027 [Trailer]",
-          "link": "https://bloody-disgusting.com/video-games/3979349/mortal-shell-ii-eclipses-one-million-in-total-sales-new-update-due-early-2027-trailer/",
-          "description": "Released back in August, Playstack and Cold Symmetry’s soulslike Mortal Shell II has just crossed the one million total sales milestone across PlayStation 5, Xbox Series, and Steam. The teams made the announcement, coinciding with a new trailer touting the accolades for the sequel, which has reached",
-          "date": "2026-12-22T15:22:50+00:00",
-          "image": ""
-        },
-        {
-          "title": "Joko Anwar’s ‘Satan’s Slaves 3: Origin’ Teaser Trailer Takes Occult Horror Back to The Beginning",
-          "link": "https://bloody-disgusting.com/movie/3979385/joko-anwars-satans-slaves-3-origin-teaser-trailer-takes-occult-horrors-back-to-the-beginning/",
-          "description": "Indonesian horror master Joko Anwar terrified audiences in 2017 with breakout feature Satan’s Slaves, and doubled down on the terror five years later with sequel Satan’s Slaves 2: Communion. Both tracked a family under siege by a Satanic cult and a curse, raising as many lingering questions as fear.",
-          "date": "2026-12-22T15:13:47+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/HYW7qDFboAA-V-2.jpg?resize=823%2C1024&#038;ssl=1"
-        },
-        {
-          "title": "‘Begotten’ 4K Review: A Transgressive Cult Classic Hits a Gorgeous New Level",
-          "link": "https://bloody-disgusting.com/reviews/3979252/begotten-4k-review-a-transgressive-cult-classic-hits-a-gorgeous-new-level/",
-          "description": "You will find precious little in the way of ornamentation or explanation lurking in Kino Lorber‘s beautifully minimalist 4K edition of E. Elias Merhige‘s experimental horror classic Begotten. There are no new commentary tracks, no video essays, no interviews with any of the film’s participants. The ",
-          "date": "2026-12-22T14:00:28+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Begotten_1920x1080.jpg?resize=1024%2C576&#038;ssl=1"
-        },
-        {
-          "title": "‘God Save Birmingham’ Switches to Devolver Digital as Publisher, Releases New Early Access Trailer [Watch]",
-          "link": "https://bloody-disgusting.com/video-games/3979347/god-save-birmingham-switches-to-devolver-digital-as-publisher-releases-new-early-access-trailer-watch/",
-          "description": "Ocean Drive Studio has announced a switch of publishers for its physics-driven zombie survival simulator God Save Birmingham, teaming up with Devolver Digital. Cementing the new partnership is a brand new trailer for God Save Birmingham, which will be heading to Steam Early Access this March. “When ",
-          "date": "2026-12-22T12:30:55+00:00",
-          "image": ""
         }
       ]
     },
     "Den of Geek": {
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
+        {
+          "title": "The Greatest Monologues in Star Trek History",
+          "link": "https://www.denofgeek.com/tv/greatest-monologues-in-star-trek-history/",
+          "description": "Star Trek is about a lot of things. It’s about optimism and exploration, it’s about action and space battles. But most of all, it’s about big ideas, using the medium of science fiction to wrestle with questions about our present. And by casting theatrical actors in major parts, Star Trek has express",
+          "date": "2026-12-22T20:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/10/Patrick-Stewart-Jean-Luc-Picard.png"
+        },
         {
           "title": "The New Friday the 13th Movie Is Making One Key Change for the Better",
           "link": "https://www.denofgeek.com/movies/new-friday-the-13th-movie-making-one-key-change/",
@@ -141,13 +148,6 @@
           "description": "It's funny how much you can tell about a decade just by looking at someone's desk. In the '70s, even the most ordinary offices had some interesting furniture, and by the '80s, those enormous computers were becoming part of the scenery. There was also a time when an entire room of people could get th",
           "date": "2026-12-22T14:00:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-8-1.jpg"
-        },
-        {
-          "title": "15 TV Families With the Most Unexplainable Finances",
-          "link": "https://www.denofgeek.com/msn/15-tv-families-with-the-most-unexplainable-finances/",
-          "description": "How much of Lorelai Gilmore's monthly income went toward coffee and takeout food? And how did Al Bundy manage to keep a roof over his family's heads selling shoes? These are the kinds of questions that never occurred to us when we first watched some of our favorite TV shows. As adults, though, we te",
-          "date": "2026-12-22T13:30:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-6-1.jpg"
         }
       ]
     },
@@ -230,9 +230,51 @@
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
         {
+          "title": "GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content",
+          "link": "https://www.playstationlifestyle.net/2026/12/22/gta-6-major-expansion-rumor-rockstar",
+          "description": "Rockstar Games may be planning to add more story chapters to Grand Theft Auto VI, if a new rumor is to be believed The post GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content appeared first on PlayStation LifeStyle .",
+          "date": "2026-12-22T22:47:54+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/16.jpg?w=1024"
+        },
+        {
+          "title": "PlayStation Store Update Worldwide December 22, 2026",
+          "link": "https://www.playstationlifestyle.net/2026/12/22/playstation-store-update-worldwide-december-22-2026",
+          "description": "Each week Sony brings PlayStation 4, PlayStation 5, PlayStation VR, and PlayStation Plus owners new content, add-ons, games, and more. Here is the complete global PlayStation Store update. PlayStation LifeStyle catalogs the PlayStation Store updates for the major regions across the globe. Check back",
+          "date": "2026-12-22T22:00:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2023/03/psglobalupdate.jpg?w=1024"
+        },
+        {
+          "title": "GTA 6 Bank Heist Takes a Hilarious Turn With an Unexpected Trick",
+          "link": "https://www.playstationlifestyle.net/2026/12/22/gta-6-bank-heist-unexpected-trick-gameplay",
+          "description": "GTA 6 players keep discovering new ways to pull off perfect bank heists. The latest incident involves Lucia robbing a bank using only beer bottles. One Grand Theft Auto VI player @Seph_wayne recently shared a clip on X, showing how they robbed a bank as Lucia without using any lethal means. Their po",
+          "date": "2026-12-22T21:36:55+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/GTA-6-bank-heist.jpg?w=1024"
+        },
+        {
+          "title": "Exciting PS5 Fighting Game Gets Release Window",
+          "link": "https://www.playstationlifestyle.net/2026/12/22/saturday-am-battle-manga-ps5-release-window-2027",
+          "description": "PlayStation 5 gamers have a fighting game release to look forward to next year. The new project brings characters from multiple manga series into a crossover gameplay experience. The latest announcement from developers Son Studios offers a release window and a new trailer. Son Studios has confirmed ",
+          "date": "2026-12-22T21:27:15+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/12_48066b.jpg?w=1024"
+        },
+        {
+          "title": "‘That’s What Took 13 Years’: GTA 6 Actor Has an Unexpected Explanation for the Long Wait",
+          "link": "https://www.playstationlifestyle.net/2026/12/22/gta-6-actor-sierra-katow-rockstar-role",
+          "description": "GTA 6 actor Sierra Katow has revealed a hilarious reason for the game’s lengthy development timeline. Rockstar Games’ latest entry in the open-world franchise arrived in November 2026, 13 years after GTA 5. Katow, who plays Nicole, shared a video on social media reflecting on her experience working ",
+          "date": "2026-12-22T20:55:22+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/‘Thats-What-Took-13-Years_-GTA-6-Actor-Has-an-Unexpected-Explanation-for-the-Long-Wait-1.jpg?w=1024"
+        },
+        {
+          "title": "GTA 6 Players Find a Way to Take Jason and Lucia’s Baby on Bank Heists",
+          "link": "https://www.playstationlifestyle.net/2026/12/22/gta-6-jason-lucia-baby-tomas-bank-robber",
+          "description": "Jason and Lucia aren’t the only playable characters in GTA 6 anymore due to a surprising twist. It lets their adorable baby, Tomas, join them on numerous bank heists. Tomas is now a playable character in Rockstar’s latest open-world blockbuster. X account @plenty888 recently shared gameplay of the a",
+          "date": "2026-12-22T18:11:45+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/GTA-6-6.jpg?w=1024"
+        },
+        {
           "title": "GTA 6’s Creepiest NPC Easter Egg Is Hidden in This Location",
           "link": "https://www.playstationlifestyle.net/2026/12/22/gta-6-creepiest-npc-easter-egg-location",
-          "description": "Grand Theft Auto VI players have discovered a disturbing easter egg that appears to break the fourth wall. Hidden inside an ordinary suburban house, the discovery raises questions about whether one of the game’s NPCs has realized that their world is a simulation. A clip from Enigma Gaming on X revea",
+          "description": "Grand Theft Auto VI players have discovered a disturbing Easter egg that appears to break the fourth wall. Hidden inside an ordinary suburban house, the discovery raises questions about whether one of the game’s NPCs has realized that their world is a simulation. A clip from Enigma Gaming on X revea",
           "date": "2026-12-22T16:33:05+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/GTA-6-Easter-egg.jpg?w=1024"
         },
@@ -256,48 +298,6 @@
           "description": "Insomniac Games has released a second Marvel’s Wolverine free PS5 update for December 2026, adding two new suit variants to the game. This patch follows a major content update rolled out earlier this month, which introduced new features. Marvel’s Wolverine PS5 December 21, 2026 update adds two new v",
           "date": "2026-12-22T13:30:00+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/05/marvels-wolverine-ps5-update.jpg?w=1024"
-        },
-        {
-          "title": "Pair of Popular Sony First-Party PS5 Games Shutting Down",
-          "link": "https://www.playstationlifestyle.net/2026/12/22/mlb-the-show-21-22-ps5-ps4-shutting-down-date",
-          "description": "Two popular PlayStation Studios-developed PS5 and PS4 games are scheduled to shut down in 2027. Sony Interactive Entertainment has announced that the servers for MLB The Show 21 and 22 will be decommissioned soon, almost three years after MLB The Show 19 and 20 were shut down. MLB The Show 21, 22 PS",
-          "date": "2026-12-22T13:00:00+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/mlb-the-show-21-22-ps5-ps4-shutting-down.jpg?w=1024"
-        },
-        {
-          "title": "PS Plus Adds Acclaimed 2025 Marvel Action Game to Catalog",
-          "link": "https://www.playstationlifestyle.net/2026/12/22/ps-plus-game-marvel-cosmic-invasion-final-batch",
-          "description": "PS Plus Extra and Premium users can now play an acclaimed 2025 Marvel adventure game alongside two other titles. The final batch of December 2026 catalog games is rolling out now in the U.S., U.K., and Japan, where Sony staggers the release of PS Plus games. Headlining today’s update is Marvel Cosmi",
-          "date": "2026-12-22T09:06:53+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps-plus-december-game-marvel-cosmic-invasion.jpg?w=1024"
-        },
-        {
-          "title": "GTA 6’s Manifest Canyon Hides a Creepy Mystery Involving Jason",
-          "link": "https://www.playstationlifestyle.net/2026/12/21/gta-6-manifest-canyon-jason-duval-mystery",
-          "description": "Grand Theft Auto VI fans have discovered a new mystery hidden near Manifest Canyon. The discovery raises questions about Jason Duval‘s past and the people who may be keeping tabs on him across Leonida. The hidden Easter egg in GTA 6 is a mysterious phone call players can trigger by visiting the cell",
-          "date": "2026-12-21T23:23:21+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/13.jpg?w=1024"
-        },
-        {
-          "title": "PlayStation 5 Sequel to Sleeper Hit PS4 RPG Surpasses Major Milestone",
-          "link": "https://www.playstationlifestyle.net/2026/12/21/mortal-shell-2-surpasses-one-million-sales",
-          "description": "A sequel to a cult-favorite PlayStation 4 RPG has reached a significant sales milestone. The post PlayStation 5 Sequel to Sleeper Hit PS4 RPG Surpasses Major Milestone appeared first on PlayStation LifeStyle .",
-          "date": "2026-12-21T22:39:42+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/mc.jpg?w=1024"
-        },
-        {
-          "title": "Avatar Legends Adds a Powerful New Fighter for Free in PS5 Update",
-          "link": "https://www.playstationlifestyle.net/2026/12/21/avatar-legends-free-ps5-update-new-fighter",
-          "description": "Avatar Legends has introduced a popular character for its PS5 fighting game with its free update. The acclaimed title is developed by Gameplay Group International and published by Paramount Games. Tagah has finally broken free after 5,000 years, and Avatar Legends: The Fighting Game players can see ",
-          "date": "2026-12-21T21:48:40+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Avatar-Legends-PS5-update.jpg?w=1024"
-        },
-        {
-          "title": "Square Enix RPG’s PS5 Remake Reveals New Characters & War Mode Details",
-          "link": "https://www.playstationlifestyle.net/2026/12/21/square-enix-romancing-saga-3-destinies-united-new-details",
-          "description": "Square Enix has shared new details about Romancing SaGa 3: Destinies United, including six traveling companions, four dangerous dungeons, and the enemies guarding them. War Mode lets players command armies during selected story quests, using different battlefield tactics. According to Gematsu, the r",
-          "date": "2026-12-21T20:26:58+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/7_27886b.jpg?w=1024"
         }
       ]
     },
@@ -380,6 +380,27 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Game of the Year: Best PS5 Remake or Remaster of 2026",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026",
+          "description": "Not another one. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 remake or remaster of 2026 . Bronze Trophy: Dragon Quest 7 Reimagined Read the ful",
+          "date": "2026-12-22T20:00:00+00:00",
+          "image": "https://images.pushsquare.com/233d977a90bf8/large.jpg"
+        },
+        {
+          "title": "Finally, an Update on Kairosoft's KochiKame Game for PS5",
+          "link": "https://www.pushsquare.com/news/2026/12/finally-an-update-on-kairosofts-kochikame-game-for-ps5",
+          "description": "Ryo-san's billion-yen beat. Kairosoft has been one of the most prolific pixel art devs in modern times, and it’s gradually been expanding its output to licensed properties, like Doraemon Dorayaki Shop Story and One Piece: Grand Gourmet . But I’ve been particularly looking forward to its adaptation o",
+          "date": "2026-12-22T18:45:00+00:00",
+          "image": "https://images.pushsquare.com/6d460c8bc43fa/large.jpg"
+        },
+        {
+          "title": "Wuthering Waves' Biggest Ever Update, with Iron Man Gameplay, Is Out on PS5 Now",
+          "link": "https://www.pushsquare.com/news/2026/12/wuthering-waves-biggest-ever-update-with-iron-man-gameplay-is-out-on-ps5-now",
+          "description": "Chapter of the Year is underway. Wuthering Waves’ biggest ever update, the sequel-sized ‘Embers of the Everbright’, is available to download and play on the PS5 right now. It’s the first of a series of major updates to PlayStation’s biggest free-to-play games, with Honkai: Star Rail , NTE , and Wher",
+          "date": "2026-12-22T18:30:00+00:00",
+          "image": "https://images.pushsquare.com/fc3f20978b3ef/large.jpg"
+        },
+        {
           "title": "Game of the Year: #10 - Onimusha: Way of the Sword Revives a Classic Series in Utterly Sublime Style",
           "link": "https://www.pushsquare.com/features/game-of-the-year-10-onimusha-way-of-the-sword-revives-a-classic-series-in-utterly-sublime-style",
           "description": "Next-Genma. Many had thought Capcom's once beloved series had been completely abandoned, but Onimusha: Way of the Sword brought it back with one hell of a bang. There's no question that this is a different kind of Onimusha — a much more modern interpretation of the property. But if there's one thing",
@@ -427,27 +448,6 @@
           "description": "Merry Christmas. The final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan. Due to Sony’s experimental scheduling, subscribers elsewhere in the world will have already received your final update last week. Read the full article on pushsquare",
           "date": "2026-12-22T10:30:00+00:00",
           "image": "https://images.pushsquare.com/5451145c4947d/large.jpg"
-        },
-        {
-          "title": "Push Square's Annual Game of the Year Bonanza Begins Now",
-          "link": "https://www.pushsquare.com/news/2026/12/push-squares-annual-game-of-the-year-bonanza-begins-now",
-          "description": "The fun never stops. Exciting news, folks – our smorgasbord of annual Game of the Year content begins today! This year, we’re following our tried and trusted format, with a full top ten that will slowly unfold over the coming days, with our eventual winner announced on 1st January, 2027. (Bet you ca",
-          "date": "2026-12-22T10:00:00+00:00",
-          "image": "https://images.pushsquare.com/c9a2897c1fbdd/large.jpg"
-        },
-        {
-          "title": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
-          "link": "https://www.pushsquare.com/reviews/ps5/silver-palace",
-          "description": "Elementary. Anime-style gacha games have become dime-a-dozen on the PS5, but Silver Palace manages to set itself apart from the crowd with a Sherlock Holmes -inspired detective storyline and a Victorian aesthetic that gives it a ton more identity compared to its peers. In this free-to-play RPG, you’",
-          "date": "2026-12-22T00:00:00+00:00",
-          "image": "https://images.pushsquare.com/reviews/ps5/silver-palace/large.jpg"
-        },
-        {
-          "title": "Guide: All PS Plus Games Available Now",
-          "link": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
-          "description": "Every PS Plus game, updated in one place. We’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service. This page lists all current PS Plus Essential , PS Plus Extra , and PS Plus Premium games across PS5 and PS4 , alongside ",
-          "date": "2026-12-21T19:00:00+00:00",
-          "image": "https://images.pushsquare.com/6ff77b2ddb12e/large.jpg"
         }
       ]
     },
