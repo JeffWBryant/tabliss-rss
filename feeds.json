@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-21T22:57:35.344900+00:00",
+  "updated": "2026-12-22T03:48:42.379120+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "John Carpenter Debuts All-New Holiday-Inspired Song “Evil Christmas”",
+          "link": "https://bloody-disgusting.com/news/3979322/john-carpenter-holiday-song-evil-christmas/",
+          "description": "Horror fans have all collectively been asking for one gift year after year, and that gift is a new movie directed by John Carpenter. While the filmmaker himself regularly claims that directing a movie is just too much work, he’s still gifted us with a number of musical albums, allowing him to more f",
+          "date": "2026-12-21T23:41:02+00:00",
+          "image": ""
+        },
         {
           "title": "Alan Tudyk Joins New Horror Thriller ‘Taste’ With ‘Yellowjackets’ Star Sarah Desjardins",
           "link": "https://bloody-disgusting.com/movie/3979290/taste-movie-thriller-alan-tudyk-sarah-desjardins/",
@@ -66,13 +73,6 @@
           "description": "Inspired by the viral Southern Gothic photography of Briscoe Park, and featuring creature design by Siren Head creator Trevor Henderson, writer and director Blair Bathory has unleashed the brand new horror short REM, and Bloody Disgusting is excited to exclusively premiere the nightmarish horror sho",
           "date": "2026-12-21T17:58:17+00:00",
           "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/IMG_2237-scaled.jpg?resize=1920%2C2560&#038;ssl=1"
-        },
-        {
-          "title": "‘Werwulf’ Yule Log and New Promo Promise Nothing Will Be Bright This Christmas",
-          "link": "https://bloody-disgusting.com/movie/3979182/werwulf-yule-log-christmas-promo-robert-eggers/",
-          "description": "While many families will be celebrating the holiday season with repeat viewings of classics like It’s a Wonderful Life, Home Alone, and Elf, us horror sickos are looking forward to the release of Robert Eggers‘ Werwulf on Christmas Day. Charles Dickens and his A Christmas Carol confirm that there’s ",
-          "date": "2026-12-21T17:53:41+00:00",
-          "image": ""
         }
       ]
     },
@@ -155,6 +155,20 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "John Carpenter Just Dropped A Christmas Song!",
+          "link": "https://www.fangoria.com/john-carpenter-evil-christmas/",
+          "description": "The holiday season just got a little more evil.",
+          "date": "2026-12-22T00:41:03+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-4.30.30-PM-Firefly-Upscaler-2-2x-scale.png"
+        },
+        {
+          "title": "FANGORIA Says Farewell To The Incomparable Lance Henriksen",
+          "link": "https://www.fangoria.com/lance-henriksen-tribute/",
+          "description": "Rest in peace to one of the greatest to ever do it, and thank you Lance for sharing your gift with the world.",
+          "date": "2026-12-21T23:00:17+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/MV5BMTJkZDI3OTktZjBmYS00OTUyLWI4NzAtYzIzNzQzNTQ5NTQxXkEyXkFqcGc@._V1_.jpg"
+        },
+        {
           "title": "Top Horror Movies Streaming This Week",
           "link": "https://www.fangoria.com/top-horror-movies-streaming-this-week/",
           "description": "Feel the winter chill through this week's scary movies, LITTLE BONE LODGE, Osgood Perkins' LONGLEGS, and Robert Egger' NOSFERATU. Check out the latest top ten list at FANGORIA.",
@@ -209,26 +223,19 @@
           "description": "Two of the best Korean horror films of the decade have plenty to say about what it means to be a good dad.",
           "date": "2026-12-20T18:00:48+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2024/03/Gong_Yoo-_Train_to_Busan.jpeg"
-        },
-        {
-          "title": "The Top 10 Horror Video Games of 2026",
-          "link": "https://www.fangoria.com/top-10-horror-video-games-2026/",
-          "description": "Take a minute away from GTA VI to scare yourself with the best horror video games this year had to offer.",
-          "date": "2026-12-20T18:00:40+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/HELLRAISER-REVIVAL-4-scaled.jpeg"
-        },
-        {
-          "title": "Director Peter Hengl on Bringing a Forgotten Gothic Tale to THE HAUNTED SEASON",
-          "link": "https://www.fangoria.com/peter-hengl-interview-the-haunted-season-fated-hour/",
-          "description": "Curl up next to a roaring fire and read our interview with the director of \"The Fated Hour\" episode of THE HAUNTED SEASON, now available on Shudder.",
-          "date": "2026-12-19T19:00:34+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/11/2606_FatedHour_Stills_1.142.1.png"
         }
       ]
     },
     "PlayStation Lifestyle": {
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
+        {
+          "title": "GTA 6’s Manifest Canyon Hides a Creepy Mystery Involving Jason",
+          "link": "https://www.playstationlifestyle.net/2026/12/21/gta-6-manifest-canyon-jason-duval-mystery",
+          "description": "Grand Theft Auto VI fans have discovered a new mystery hidden near Manifest Canyon. The discovery raises questions about Jason Duval‘s past and the people who may be keeping tabs on him across Leonida. The hidden Easter egg in GTA 6 is a mysterious phone call players can trigger by visiting the cell",
+          "date": "2026-12-21T23:23:21+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/13.jpg?w=1024"
+        },
         {
           "title": "PlayStation 5 Sequel to Sleeper Hit PS4 RPG Surpasses Major Milestone",
           "link": "https://www.playstationlifestyle.net/2026/12/21/mortal-shell-2-surpasses-one-million-sales",
@@ -291,13 +298,6 @@
           "description": "Square Enix has announced a major free update for one of its adorable RPGs, giving players more reasons to return to its colorful world. The upcoming release will add new content for players to explore in early January 2027. The game combines monster collecting, turn-based battles and exploration, a",
           "date": "2026-12-18T18:36:33+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Deepesh-personal-1200-_-675-2026-12-18T235259.145.png?w=1024"
-        },
-        {
-          "title": "Play Popular PSP RPG’s PS5 Remake for Free Ahead of Launch",
-          "link": "https://www.playstationlifestyle.net/2026/12/18/ps5-rpg-fate-extra-record-free-demo-ps-store",
-          "description": "A remake of a popular PSP RPG is now available to play for free on PS5 ahead of its official launch. The game is Fate/Extra Record, a full remake of Type-Moon’s 2010 PSP dungeon-crawling RPG, Fate/Extra. The game is developed by Meteorise alongside Type-Moon and published by Aniplex. It is scheduled",
-          "date": "2026-12-18T16:36:18+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Play-Popular-PSP-RPGs-PS5-Remake-for-Free-Ahead-of-Launch.jpg?w=1024"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Review: Silver Palace (PS5) - Sherlock Holmes Goes Gacha in This Surprisingly Good RPG",
+          "link": "https://www.pushsquare.com/reviews/ps5/silver-palace",
+          "description": "Elementary. Anime-style gacha games have become dime-a-dozen on the PS5, but Silver Palace manages to set itself apart from the crowd with a Sherlock Holmes -inspired detective storyline and a Victorian aesthetic that gives it a ton more identity compared to its peers. In this free-to-play RPG, you’",
+          "date": "2026-12-22T00:00:00+00:00",
+          "image": "https://images.pushsquare.com/reviews/ps5/silver-palace/large.jpg"
+        },
+        {
           "title": "Guide: All PS Plus Games Available Now",
           "link": "https://www.pushsquare.com/guides/all-ps-plus-games-available-now",
           "description": "Every PS Plus game, updated in one place. We’re tracking every PS Plus game available now, so you always know exactly what’s included in your tier of Sony’s subscription service. This page lists all current PS Plus Essential , PS Plus Extra , and PS Plus Premium games across PS5 and PS4 , alongside ",
@@ -441,13 +448,6 @@
           "description": "Laufey's Collector's Box and FlexStrike among them. Sony says it will launch an “enhanced shopping experience” on PS Direct in 2027, but several pre-orders have seemingly been cancelled in the process. God of War Laufey’s Collector’s Box and the PS5’s perpetually delayed arcade stick FlexStrike are ",
           "date": "2026-12-20T01:00:00+00:00",
           "image": "https://images.pushsquare.com/e7cb289ce9ab3/large.jpg"
-        },
-        {
-          "title": "This Modded Version of PS2's The Getaway Shows How Groundbreaking It Was",
-          "link": "https://www.pushsquare.com/news/2026/12/this-modded-version-of-ps2s-the-getaway-shows-how-groundbreaking-it-was",
-          "description": "You won't Adam & Eve it. A prominent Pro Evolution Soccer kit creator is taking a break from football shirts to re-texture a modded version of Team Soho’s The Getaway – and it looks great. While still popular among fans, the London-based open world rarely gets the attention it deserves. Read the ful",
-          "date": "2026-12-19T21:00:00+00:00",
-          "image": "https://images.pushsquare.com/ae2236ed5a280/large.jpg"
         }
       ]
     },
