@@ -1,9 +1,16 @@
 {
-  "updated": "2026-12-22T23:28:15.245623+00:00",
+  "updated": "2026-12-23T03:35:32.707471+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Remembering Lance Henriksen: Where to Stream the Genre Icon’s Best Movies",
+          "link": "https://bloody-disgusting.com/movie/3979469/where-to-stream-lance-henriksen-movies-aliens-terminator/",
+          "description": "It’s no exaggeration to say we recently lost a genre icon in Lance Henriksen. The beloved actor’s family announced over the weekend that Henriksen had passed away last week, after amassing literally hundreds of on-screen credits across movies and TV. Everyone has their favorite Henriksen role, which",
+          "date": "2026-12-23T01:03:17+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Tales-from-the-Crypt-Lance-Henriksen.jpg?resize=1920%2C1080&#038;ssl=1"
+        },
         {
           "title": "The Lasting Legacy of ‘Scream’: A Horror Classic That Keeps Finding New Fans",
           "link": "https://bloody-disgusting.com/editorials/3979120/scream-legacy-30-years-later/",
@@ -66,13 +73,6 @@
           "description": "Making a successful movie is a challenge. Making a successful movie that also permeates all corners of pop culture is a challenge. Making a successful movie that permeates all corners of pop culture and then making another successful movie right after is a challenge, though it’s one that Curry Barke",
           "date": "2026-12-22T16:03:09+00:00",
           "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/HaJqnFhWMAA0Am1.jpg?resize=819%2C1024&#038;ssl=1"
-        },
-        {
-          "title": "‘The Red Mask’ Exclusive Trailer Is Packed With Horror References and Meta Home Invasion Horror",
-          "link": "https://bloody-disgusting.com/exclusives/3979224/the-red-mask-exclusive-trailer-is-packed-with-horror-references-and-meta-home-invasion-horror/",
-          "description": "Much like filmmakers at the center of meta-slashers Teenage Sex and Death at Camp Miasma and Big Baby, a screenwriter (Helena Howard, I Saw the TV Glow) finds the lines between fiction and reality blurring in bloody, ultraviolent ways in our exclusive trailer for meta home invasion horror The Red Ma",
-          "date": "2026-12-22T16:00:47+00:00",
-          "image": ""
         }
       ]
     },
@@ -305,6 +305,13 @@
       "url": "https://blog.playstation.com/feed/",
       "articles": [
         {
+          "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+          "link": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+          "description": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming story DLC, spotlighting our new protagonist Canine, and what players can expect when they return to the ruins of Raccoon City",
+          "date": "2026-12-23T00:00:00+00:00",
+          "image": "https://live.staticflickr.com/65535/55722384702_77ea064be7_4k.jpg"
+        },
+        {
           "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
           "link": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
           "description": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of the year, it’s the perfect time to highlight some of the timeless games available to PlayStation Plus ",
@@ -366,19 +373,19 @@
           "description": "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the nominees across the awards’ 19 categories were revealed, it was up to you, the player, to cast your vote and shape who would",
           "date": "2026-12-18T13:01:49+00:00",
           "image": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg"
-        },
-        {
-          "title": "An inside look at how PS5 is tested for quality and reliability",
-          "link": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
-          "description": "When you’re immersed in a game, you probably don’t think much about the hardware’s build. You hit the power button, it boots up, and the controller responds instantly to every input. Whether it’s a sweltering summer day or a freezing winter night, during hours of back-to-back gaming sessions, your e",
-          "date": "2026-12-17T13:00:05+00:00",
-          "image": "https://live.staticflickr.com/65535/55703360320_b8540c10d0_k.jpg"
         }
       ]
     },
     "Push Square": {
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
+        {
+          "title": "Sony Sends Security Tips to All PS5 Players Amid Ongoing Social Engineering Scandal",
+          "link": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
+          "description": "Review your PlayStation account security settings. There’s a good chance you got a notification from Sony about your PS5 account’s security today, and if, like me, you’re aware of the console’s ongoing social engineering scandal , your heart rate likely increased tenfold upon receiving it. The email",
+          "date": "2026-12-23T01:30:00+00:00",
+          "image": "https://images.pushsquare.com/db23bca094df1/large.jpg"
+        },
         {
           "title": "Game of the Year: Best PS5 Remake or Remaster of 2026",
           "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-remake-or-remaster-of-2026",
@@ -441,13 +448,6 @@
           "description": "Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of video producer Aaron Bayne . 5. Escape the Backrooms Read the full article on pushsquare.com",
           "date": "2026-12-22T11:15:00+00:00",
           "image": "https://images.pushsquare.com/e9d33a6e8d49f/large.jpg"
-        },
-        {
-          "title": "3 New PS Plus Extra Games Available Now in Final Update of 2026",
-          "link": "https://www.pushsquare.com/news/2026/12/3-new-ps-plus-extra-games-available-now-in-final-update-of-2026",
-          "description": "Merry Christmas. The final three PS Plus Extra games of 2026 are available to download now – assuming you’re in the UK, USA, or Japan. Due to Sony’s experimental scheduling, subscribers elsewhere in the world will have already received your final update last week. Read the full article on pushsquare",
-          "date": "2026-12-22T10:30:00+00:00",
-          "image": "https://images.pushsquare.com/5451145c4947d/large.jpg"
         }
       ]
     },
