@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:35:32.707471+00:00",
+  "updated": "2026-12-23T11:18:24.798257+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Game of the Year: John's Top 5 PS5 Games of 2026",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
+          "description": "Big guns. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer John Cal McCormick . 5. Saros Read the full article on pushsquare.com",
+          "date": "2026-12-23T11:00:00+00:00",
+          "image": "https://images.pushsquare.com/2004d12af7b32/large.jpg"
+        },
+        {
           "title": "Sony Sends Security Tips to All PS5 Players Amid Ongoing Social Engineering Scandal",
           "link": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
           "description": "Review your PlayStation account security settings. There’s a good chance you got a notification from Sony about your PS5 account’s security today, and if, like me, you’re aware of the console’s ongoing social engineering scandal , your heart rate likely increased tenfold upon receiving it. The email",
@@ -441,13 +448,6 @@
           "description": "Something to noodle around with. Stop the count, 2026’s best free DLC has arrived before Christmas! Available in Capcom’s innovative third-person shooter now, Pragmata’s Diana can be dressed as a Nissin Cup Noodle. Read the full article on pushsquare.com",
           "date": "2026-12-22T12:30:00+00:00",
           "image": "https://images.pushsquare.com/ebc7dd6d950aa/large.jpg"
-        },
-        {
-          "title": "Game of the Year: Aaron's Top 5 PS5 Games of 2026",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-aarons-top-5-ps5-games-of-2026",
-          "description": "Lovin' Leonida. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of video producer Aaron Bayne . 5. Escape the Backrooms Read the full article on pushsquare.com",
-          "date": "2026-12-22T11:15:00+00:00",
-          "image": "https://images.pushsquare.com/e9d33a6e8d49f/large.jpg"
         }
       ]
     },
