@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:37:53.591030+00:00",
+  "updated": "2026-12-24T11:17:27.282414+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Game of the Year: Liam's Top 5 PS5 Games of 2026",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-liams-top-5-ps5-games-of-2026",
+          "description": "Rockstar energy. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of deputy editor Liam Croft . 5. Resident Evil Requiem Read the full article on pushsquare.com",
+          "date": "2026-12-24T11:00:00+00:00",
+          "image": "https://images.pushsquare.com/82a7b144ab771/large.jpg"
+        },
+        {
           "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
           "link": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
           "description": "Burn this shhh down. It was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’: The video features numerous references to GTA 6",
@@ -441,13 +448,6 @@
           "description": "Mustn't run away. SEGA's mashup kart racer Sonic Racing: CrossWorlds is keeping the ball rolling as its second season continues. Following on from the Godzilla DLC pack, which launched back in November, Sonic and co. will be introduced to the world of Evangelion in just a few weeks: Read the full ar",
           "date": "2026-12-23T14:00:00+00:00",
           "image": "https://images.pushsquare.com/3f7efea95f9a1/large.jpg"
-        },
-        {
-          "title": "Hollow Knight: Silksong - Steelslayer Announced, New Free DLC Coming 2027",
-          "link": "https://www.pushsquare.com/news/2026/12/hollow-knight-silksong-steelslayer-announced-new-free-dlc-coming-2027",
-          "description": "Not so hollow. Developer Team Cherry has just announced a second DLC for its popular Metroidvania action game, Hollow Knight: Silksong . It's named Steelslayer, and all we have so far is the below teaser trailer: Read the full article on pushsquare.com",
-          "date": "2026-12-23T13:00:00+00:00",
-          "image": "https://images.pushsquare.com/4891a6788f1a9/large.jpg"
         }
       ]
     },
