@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:25:28.689098+00:00",
+  "updated": "2026-12-24T03:37:53.591030+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
+          "link": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
+          "description": "Burn this shhh down. It was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’: The video features numerous references to GTA 6",
+          "date": "2026-12-24T00:30:00+00:00",
+          "image": "https://images.pushsquare.com/cc5f1fc7f9219/large.jpg"
+        },
+        {
           "title": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
           "link": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
           "description": "Not-so incredible. There’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings. Some publishers will give a heads-up that their games are about to be removed, giving you time to snap up said titles before they’re gone forever. The sma",
@@ -441,13 +448,6 @@
           "description": "Not so hollow. Developer Team Cherry has just announced a second DLC for its popular Metroidvania action game, Hollow Knight: Silksong . It's named Steelslayer, and all we have so far is the below teaser trailer: Read the full article on pushsquare.com",
           "date": "2026-12-23T13:00:00+00:00",
           "image": "https://images.pushsquare.com/4891a6788f1a9/large.jpg"
-        },
-        {
-          "title": "Game of the Year: John's Top 5 PS5 Games of 2026",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-johns-top-5-ps5-games-of-2026",
-          "description": "Big guns. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer John Cal McCormick . 5. Saros Read the full article on pushsquare.com",
-          "date": "2026-12-23T11:00:00+00:00",
-          "image": "https://images.pushsquare.com/2004d12af7b32/large.jpg"
         }
       ]
     },
