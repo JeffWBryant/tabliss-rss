@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-25T10:11:50.158623+00:00",
+  "updated": "2026-12-25T17:20:00.513497+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "Forget Frosty: ‘Jack Frost’ and Its Sequel Gave Us the Greatest Evil Snowman in Horror",
+          "link": "https://bloody-disgusting.com/editorials/3978363/forget-frosty-jack-frost-and-its-sequel-gave-us-the-greatest-evil-snowman-in-horror/",
+          "description": "The most distinct snowman from my twisted youth is the one from 1997’s Jack Frost. That slice of low-budget ‘90s horror offers the exact opposite of what most people consider to be a snowman; the namesake of Michael Cooney’s movie is hardly cozy and comforting. However, if the word “snowman” is ever",
+          "date": "2026-12-25T15:00:54+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Jack-Frost-Christmas-tree-kill.png?resize=1024%2C576&#038;ssl=1"
+        },
+        {
+          "title": "‘Werwulf’: Robert Eggers Breaks Down the Folklore, the Creature, and the Ending [EXCLUSIVE]",
+          "link": "https://bloody-disgusting.com/movie/3978803/werwulf-interview-robert-eggers-explained-ending-spoilers/",
+          "description": "Robert Eggers immediately made a name for himself in horror with his debut movie The Witch. He took home a best directing award when the film premiered at the Sundance Film Festival, though it was more than a year before the movie was finally released in theaters. The Witch was praised for its perio",
+          "date": "2026-12-25T13:00:00+00:00",
+          "image": ""
+        },
         {
           "title": "Loved ‘The Devils’? Watch These 5 Religious Horror Films Next",
           "link": "https://bloody-disgusting.com/editorials/3979465/5-religious-horror-films-for-fans-of-ken-russells-the-devils/",
@@ -59,20 +73,6 @@
           "description": "Werewolves are often thought of as movie monsters, but these hairy beasts have populated the small screen, as well. Next to vampires and witches, werewolves are a favorite in supernatural dramas. Keep in mind, the werewolf isn’t just limited to the horror genre; as this list proves, those snarling, ",
           "date": "2026-12-23T22:00:13+00:00",
           "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Dark-Shadows-werewolf.jpg?resize=1280%2C1030&#038;ssl=1"
-        },
-        {
-          "title": "M. Night Shyamalan’s Next Movie Secures 2028 Release",
-          "link": "https://bloody-disgusting.com/movie/3979543/m-night-shyamalan-next-movie-2028-release/",
-          "description": "At one point in his career, M. Night Shyamalan had a massive streak of successes, thanks to titles like The Sixth Sense, Unbreakable, and Signs, but later in his career, his movies started receiving more divisive responses. While this understandably comes with some consequences, one benefit is that ",
-          "date": "2026-12-23T21:15:15+00:00",
-          "image": ""
-        },
-        {
-          "title": "These 5 Snowy Horror Games Are the Perfect Way to Spend a Cold Winter’s Night",
-          "link": "https://bloody-disgusting.com/video-games/3979438/5-snowy-horror-games-to-play-this-winter/",
-          "description": "Half the fun of experiencing horror narratives is being able to imagine yourself in these terrible situations, and that’s exactly why I’m such a big fan of seasonal scares – especially when it comes to video games. After all, it’s a lot easier to immerse yourself in a title when it already feels lik",
-          "date": "2026-12-23T21:00:57+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Penguin-Colony.jpg?resize=1024%2C576&#038;ssl=1"
         }
       ]
     },
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "The Vile Misery of WERWULF Is Exactly Why You Should See It",
+          "link": "https://www.fangoria.com/werwulf-misery-robert-eggers-true-power/",
+          "description": "Robert Eggers' latest is as bleak and harrowing as claimed, and that's precisely why WERWULF is one of the best films of the year.",
+          "date": "2026-12-25T17:00:59+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Werwulf-Alternate-Reality-Game-Full-Moon-Robert-Eggers-Lily-Rose-Depp-Horror-Movie.webp"
+        },
+        {
           "title": "SILENT NIGHT, DEADLIER NIGHT: A New ‘Part 2’ Without Recycled Footage",
           "link": "https://www.fangoria.com/silent-night-deadlier-night-novel-new-part-2/",
           "description": "If they ever want to make another SILENT NIGHT, DEADLY NIGHT film, the new novelization from Armando Muñoz would make for some seriously gnarly source material.",
@@ -216,19 +223,19 @@
           "description": "The holiday season just got a little more evil.",
           "date": "2026-12-22T00:41:03+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Screenshot-2026-12-21-at-4.30.30-PM-Firefly-Upscaler-2-2x-scale.png"
-        },
-        {
-          "title": "FANGORIA Says Farewell To The Incomparable Lance Henriksen",
-          "link": "https://www.fangoria.com/lance-henriksen-tribute/",
-          "description": "Rest in peace to one of the greatest to ever do it, and thank you Lance for sharing your gift with the world.",
-          "date": "2026-12-21T23:00:17+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/MV5BMTJkZDI3OTktZjBmYS00OTUyLWI4NzAtYzIzNzQzNTQ5NTQxXkEyXkFqcGc@._V1_.jpg"
         }
       ]
     },
     "PlayStation Lifestyle": {
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
+        {
+          "title": "Classic Sonic PS4, PS5 Action Game Gets 70% Off in PlayStation Store Deal",
+          "link": "https://www.playstationlifestyle.net/2026/12/25/sonic-origins-ps4-ps5-70-percent-off-ps-store-deal",
+          "description": "The PlayStation Store is offering an acclaimed collection of classic Sonic games at a significant discount. Titled Sonic Origins, the compilation features remastered versions of four iconic platformers from the beloved franchise. Sonic Origins is now 70% off on the PlayStation Store, bringing its pr",
+          "date": "2026-12-25T15:00:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Sonic-Origins-PS-deal.jpg?w=1024"
+        },
         {
           "title": "Upcoming Promising PS5 RPG Pushes Release Window Further Into 2027",
           "link": "https://www.playstationlifestyle.net/2026/12/23/haruka-beyond-the-stars-ps5-release-delay",
@@ -291,13 +298,6 @@
           "description": "2025’s most popular PS5 and PS4 game, which earned several GOTY nominations, is dropping another free expansion. Hollow Knight: Silksong‘s “Steelslayer” DLC follows the free Sea of Sorrow expansion, which is out now. PS5, PS4 game Hollow Knight: Silksong’s free ‘Steelslayer’ expansion coming in 2027",
           "date": "2026-12-23T13:00:00+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps5-game-hollow-knight-silksong-free-dlc.jpg?w=1024"
-        },
-        {
-          "title": "GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content",
-          "link": "https://www.playstationlifestyle.net/2026/12/22/gta-6-major-expansion-rumor-rockstar",
-          "description": "Rockstar Games may be planning to add more story chapters to Grand Theft Auto VI, if a new rumor is to be believed The post GTA 6 Rumor Teases Major Expansion as Rockstar Plans More Content appeared first on PlayStation LifeStyle .",
-          "date": "2026-12-22T22:47:54+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/16.jpg?w=1024"
         }
       ]
     },
@@ -380,6 +380,20 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
+          "link": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
+          "description": "Worse than the winter flu. I’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer. This new video – filled with unsettling imagery of tentacle-type substances and various viscera – is the latest in a l",
+          "date": "2026-12-25T13:30:00+00:00",
+          "image": "https://images.pushsquare.com/637eace3b7243/large.jpg"
+        },
+        {
+          "title": "Feature: We Wish You a Very Merry Christmas",
+          "link": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
+          "description": "Compliments of the season to you. Merry Christmas ! Whether you celebrate it or not, I hope I find you in good spirits today – preferably with a mouth full of Brussel sprouts. Read the full article on pushsquare.com",
+          "date": "2026-12-25T12:00:00+00:00",
+          "image": "https://images.pushsquare.com/8550be8e7ec1d/large.jpg"
+        },
+        {
           "title": "Game of the Year: Best PS5 Open World Game of 2026",
           "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
           "description": "Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 open world game of 2026 . Bronze Trophy: Assassin's Creed: Black Flag Resynced R",
@@ -434,20 +448,6 @@
           "description": "Rockstar energy. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of deputy editor Liam Croft . 5. Resident Evil Requiem Read the full article on pushsquare.com",
           "date": "2026-12-24T11:00:00+00:00",
           "image": "https://images.pushsquare.com/82a7b144ab771/large.jpg"
-        },
-        {
-          "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
-          "link": "https://www.pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video",
-          "description": "Burn this shhh down. It was pretty much expected after photos of Manni L. Perez on set with Travis Scott leaked earlier in the year, but here’s the Lucia actress starring alongside the American rapper in his new music video for ‘ Burn This Shit Down ’: The video features numerous references to GTA 6",
-          "date": "2026-12-24T00:30:00+00:00",
-          "image": "https://images.pushsquare.com/cc5f1fc7f9219/large.jpg"
-        },
-        {
-          "title": "LEGO The Incredibles Suddenly Delisted on PS4 without Warning",
-          "link": "https://www.pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning",
-          "description": "Not-so incredible. There’s much to criticise about our impending digital future , but one thing that really grinds my gears is sudden delistings. Some publishers will give a heads-up that their games are about to be removed, giving you time to snap up said titles before they’re gone forever. The sma",
-          "date": "2026-12-24T00:00:00+00:00",
-          "image": "https://images.pushsquare.com/32b2e4ced0f4a/large.jpg"
         }
       ]
     },
