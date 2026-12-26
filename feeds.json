@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:06:18.119557+00:00",
+  "updated": "2026-12-26T02:33:14.089147+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Talking Point: What Are You Playing This Weekend? - Issue 664",
+          "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664",
+          "description": "Box clever. That’s Christmas done and dusted now! It’s time to sit back and enjoy some good ol’ fashioned video games. Did you get anything new for the holidays? Graham Banas With great progress on Control Resonant , I have a huge backlog to dig into now. Maybe it's time to finally dust off 007 Firs",
+          "date": "2026-12-26T00:00:00+00:00",
+          "image": "https://images.pushsquare.com/15f8764f04dd6/large.jpg"
+        },
+        {
           "title": "Game of the Year: Best PS5 Art Direction of 2026",
           "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-art-direction-of-2026",
           "description": "Artfully done. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 art direction of 2026 . Bronze Trophy: Denshattack Read the full article on pushsqua",
@@ -441,13 +448,6 @@
           "description": "Whoops. ’Tis the season of goodwill, but Gran Turismo creator Kaz Yamauchi is getting nothing but bah humbugs after posting an AI generated anniversary image. To be fair to the veteran, he replaced the picture promptly , explaining he “couldn’t find the illustrator’s original file, but I found it, s",
           "date": "2026-12-24T13:00:00+00:00",
           "image": "https://images.pushsquare.com/efe80a4069a1e/large.jpg"
-        },
-        {
-          "title": "'We're Not Five Years Off Anymore': Saber CEO Shares Update on Jurassic Park: Survival",
-          "link": "https://www.pushsquare.com/news/2026/12/were-not-five-years-off-anymore-saber-ceo-shares-update-on-jurassic-park-survival",
-          "description": "\"I feel really really good about it\". It's now been over three years since the initial announcement of Jurassic Park: Survival , and in all that time, we've not seen hide nor hair of the game. Details remain scarce; all we know is it's a first-person adventure in development at Saber Interactive, in",
-          "date": "2026-12-24T12:00:00+00:00",
-          "image": "https://images.pushsquare.com/8f09880e76062/large.jpg"
         }
       ]
     },
