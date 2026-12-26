@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:08:59.558403+00:00",
+  "updated": "2026-12-26T20:17:46.940494+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Audiences in 2026 Rejected AI Horror Slop",
+          "link": "https://www.fangoria.com/audiences-hate-ai-horror-slop/",
+          "description": "As we enter the new year, horror filmmakers would be wise to abandon AI.",
+          "date": "2026-12-26T18:00:51+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Ice-Cream-Man.jpg"
+        },
+        {
           "title": "Give Yourself The Christmas Gift of Sam and Krampus",
           "link": "https://www.fangoria.com/sam-soul-of-halloween-krampus-short/",
           "description": "The latest short from SAM: THE SOUL OF HALLOWEEN is frighteningly festive.",
@@ -216,13 +223,6 @@
           "description": "Here’s our first look at one of 2027's hottest horror titles.",
           "date": "2026-12-23T14:25:19+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/ABG.jpg.webp"
-        },
-        {
-          "title": "Exclusive SPLIT ROCK Clip: Strange Things Are Afoot In The Desert",
-          "link": "https://www.fangoria.com/split-rock-shudder-exclusive-clip-clark-backo/",
-          "description": "Watch a surreal segment from Ryan Glover's new film before it hits Shudder on Christmas Day.",
-          "date": "2026-12-22T16:00:02+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/SPLIT_ROCK_STILL_02.jpg"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
+          "link": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
+          "description": "But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com",
+          "date": "2026-12-26T20:00:00+00:00",
+          "image": "https://images.pushsquare.com/e4ffb744547af/large.jpg"
+        },
+        {
           "title": "Game of the Year: #7 - Phantom Blade Zero Is Intense, Flashy, and Incredible",
           "link": "https://www.pushsquare.com/features/game-of-the-year-7-phantom-blade-zero-is-intense-flashy-and-incredible",
           "description": "S-Game debuts with an S rank. Phantom Blade Zero is the first game S-Game released in the West, so to go from unknown newcomer to Game of the Year contender within just one release is a highly commendable feat in itself. What makes the achievement even more impressive is it's blatantly obvious the t",
@@ -441,13 +448,6 @@
           "description": "Escape will make me God. Bungie has a way of subverting expectations. Nobody could have guessed that the iconic Halo series would be followed by Destiny , and as a massive Destiny fan, Marathon certainly wasn’t what I expected either. However, we’re lucky to have a developer that is always pushing t",
           "date": "2026-12-24T16:00:00+00:00",
           "image": "https://images.pushsquare.com/c908903cfd2e9/large.jpg"
-        },
-        {
-          "title": "Ace Combat's Excellent Soundtracks Celebrated in Special Live Music Fest Video",
-          "link": "https://www.pushsquare.com/news/2026/12/ace-combats-excellent-soundtracks-celebrated-in-special-live-music-fest-video",
-          "description": "Song of wings. Die-hard fans of Ace Combat will tell you the series has some of the best original soundtracks in video games, and speaking as a die-hard fan, it's hard to argue. The games have many great qualities, but a consistent high point across the fighter jet action series is the surprisingly ",
-          "date": "2026-12-24T15:00:00+00:00",
-          "image": "https://images.pushsquare.com/3bd0e279f1dee/large.jpg"
         }
       ]
     },
