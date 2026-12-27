@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:58:59.867617+00:00",
+  "updated": "2026-12-27T17:58:33.385004+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,20 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
+          "description": "Total eclipse. Housemarque is one of my favourite game studios working today, and that's in no small part because of its output during the PS5 generation. I absolutely love Saros , an arcadey third-person shooter that's only really matched by its older sibling, Returnal . What a pair. Read the full ",
+          "date": "2026-12-27T16:00:00+00:00",
+          "image": "https://images.pushsquare.com/21a58cabbd51a/large.jpg"
+        },
+        {
+          "title": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
+          "link": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
+          "description": "It's coming. Naughty Dog’s new game Intergalactic: The Heretic Prophet has always felt like it’s on course for a release next year, but “multiple sources” now claim it will launch specifically in Fall 2027. That’s according to reporting from Bonus XP , which would see the title deploying right in th",
+          "date": "2026-12-27T13:00:00+00:00",
+          "image": "https://images.pushsquare.com/76cd2d8926b7b/large.jpg"
+        },
+        {
           "title": "Game of the Year: Robert's Top 5 PS5 Games of 2026",
           "link": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
           "description": "Love is a long, long road. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Robert Ramsey . 5. Trails beyond the Horizon Read the full article on pushsquare.com",
@@ -434,20 +448,6 @@
           "description": "Worse than the winter flu. I’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer. This new video – filled with unsettling imagery of tentacle-type substances and various viscera – is the latest in a l",
           "date": "2026-12-25T13:30:00+00:00",
           "image": "https://images.pushsquare.com/637eace3b7243/large.jpg"
-        },
-        {
-          "title": "Feature: We Wish You a Very Merry Christmas",
-          "link": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
-          "description": "Compliments of the season to you. Merry Christmas ! Whether you celebrate it or not, I hope I find you in good spirits today – preferably with a mouth full of Brussel sprouts. Read the full article on pushsquare.com",
-          "date": "2026-12-25T12:00:00+00:00",
-          "image": "https://images.pushsquare.com/8550be8e7ec1d/large.jpg"
-        },
-        {
-          "title": "Game of the Year: Best PS5 Open World Game of 2026",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-open-world-game-of-2026",
-          "description": "Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 open world game of 2026 . Bronze Trophy: Assassin's Creed: Black Flag Resynced R",
-          "date": "2026-12-24T20:00:00+00:00",
-          "image": "https://images.pushsquare.com/e9f5aaf5684fa/large.jpg"
         }
       ]
     },
