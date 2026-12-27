@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:58:33.385004+00:00",
+  "updated": "2026-12-27T22:05:39.280792+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "FROGMAN and FROGMAN RETURNS Are Heading On A Double-Feature Roadshow [EXCLUSIVE]",
+          "link": "https://www.fangoria.com/frogman-double-feature-roadshow-exclusive/",
+          "description": "The indie found-footage cult hit is going on tour and we've got the scoop on where FROGMAN is coming and how you can request the Ohio cryptid to make a visit to your local theater.",
+          "date": "2026-12-27T19:00:22+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2024/03/Frogman_.width-800.jpg"
+        },
+        {
           "title": "Audiences in 2026 Rejected AI Horror Slop",
           "link": "https://www.fangoria.com/audiences-hate-ai-horror-slop/",
           "description": "As we enter the new year, horror filmmakers would be wise to abandon AI.",
@@ -216,13 +223,6 @@
           "description": "Feedback on Werwulf has been polarizing, so we've published two reviews from FANGORIA contributors with very different feelings about Robert Eggers' latest feature. This writer was disappointed.",
           "date": "2026-12-23T15:00:54+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Screenshot2026-09-26at11.06.25-AM.webp"
-        },
-        {
-          "title": "ANYTHING BUT GHOSTS Trailer: Curry Barker’s OBSESSION Follow Up Leans Into His Comedy Roots",
-          "link": "https://www.fangoria.com/anything-but-ghosts-trailer/",
-          "description": "Here’s our first look at one of 2027's hottest horror titles.",
-          "date": "2026-12-23T14:25:19+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/ABG.jpg.webp"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Game of the Year: Best PS5 RPG of 2026",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-rpg-of-2026",
+          "description": "Let's role. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 RPG of 2026 . Bronze Trophy: The Blood of Dawnwalker Read the full article on pushsquar",
+          "date": "2026-12-27T20:00:00+00:00",
+          "image": "https://images.pushsquare.com/4c65bd0c1346a/large.jpg"
+        },
+        {
           "title": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
           "link": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
           "description": "Total eclipse. Housemarque is one of my favourite game studios working today, and that's in no small part because of its output during the PS5 generation. I absolutely love Saros , an arcadey third-person shooter that's only really matched by its older sibling, Returnal . What a pair. Read the full ",
@@ -441,13 +448,6 @@
           "description": "Artfully done. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 art direction of 2026 . Bronze Trophy: Denshattack Read the full article on pushsqua",
           "date": "2026-12-25T20:00:00+00:00",
           "image": "https://images.pushsquare.com/7c90b4f5de7c8/large.jpg"
-        },
-        {
-          "title": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
-          "link": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
-          "description": "Worse than the winter flu. I’m not fully convinced unsettling first-person horror ILL is ever coming out, but Team Clout sure knows how to make a compelling pseudo-gameplay trailer. This new video – filled with unsettling imagery of tentacle-type substances and various viscera – is the latest in a l",
-          "date": "2026-12-25T13:30:00+00:00",
-          "image": "https://images.pushsquare.com/637eace3b7243/large.jpg"
         }
       ]
     },
