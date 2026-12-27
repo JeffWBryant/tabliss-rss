@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:16:11.252101+00:00",
+  "updated": "2026-12-27T11:58:59.867617+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Game of the Year: Robert's Top 5 PS5 Games of 2026",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-roberts-top-5-ps5-games-of-2026",
+          "description": "Love is a long, long road. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Robert Ramsey . 5. Trails beyond the Horizon Read the full article on pushsquare.com",
+          "date": "2026-12-27T11:00:00+00:00",
+          "image": "https://images.pushsquare.com/689007f9de30a/large.jpg"
+        },
+        {
           "title": "Feature: Going Platinum: I Don't Really Know Why I Bothered with Sonic Frontiers",
           "link": "https://www.pushsquare.com/features/going-platinum-i-dont-really-know-why-i-bothered-with-sonic-frontiers",
           "description": "But I did. Platinum Trophy #42: Sonic Frontiers Date Earned: 25th November 2022 Read the full article on pushsquare.com",
@@ -441,13 +448,6 @@
           "description": "Take a wild guess. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 open world game of 2026 . Bronze Trophy: Assassin's Creed: Black Flag Resynced R",
           "date": "2026-12-24T20:00:00+00:00",
           "image": "https://images.pushsquare.com/e9f5aaf5684fa/large.jpg"
-        },
-        {
-          "title": "Game of the Year: #8 - Marathon Shows Bungie Still Has the Sauce",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-8-marathon-shows-bungie-still-has-the-sauce",
-          "description": "Escape will make me God. Bungie has a way of subverting expectations. Nobody could have guessed that the iconic Halo series would be followed by Destiny , and as a massive Destiny fan, Marathon certainly wasn’t what I expected either. However, we’re lucky to have a developer that is always pushing t",
-          "date": "2026-12-24T16:00:00+00:00",
-          "image": "https://images.pushsquare.com/c908903cfd2e9/large.jpg"
         }
       ]
     },
