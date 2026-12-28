@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:18:36.468109+00:00",
+  "updated": "2026-12-28T10:12:52.658739+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -230,6 +230,13 @@
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
         {
+          "title": "PlayStation Portal Cloud Streaming Down for Many Players",
+          "link": "https://www.playstationlifestyle.net/2026/12/28/playstation-portal-cloud-streaming-down-dec-27",
+          "description": "A number of PlayStation Portal users have reported that cloud streaming has been down for several hours at the time of this writing. The issue is affecting those who are directly streaming from the PlayStation cloud library, but Sony‘s official server status page doesn’t acknowledge any service issu",
+          "date": "2026-12-28T08:13:58+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/playstation-cloud-streaming-down.jpg?w=1024"
+        },
+        {
           "title": "Underrated Marvel PS5 RPG Gets Massive 90% Discount on PlayStation Store",
           "link": "https://www.playstationlifestyle.net/2026/12/26/marvels-midnight-suns-ps5-90-percent-off-ps-store-deal",
           "description": "Marvel fans can pick up an underrated tactical RPG featuring several superheroes for under $10 on the PlayStation Store. The post Underrated Marvel PS5 RPG Gets Massive 90% Discount on PlayStation Store appeared first on PlayStation LifeStyle .",
@@ -291,13 +298,6 @@
           "description": "A promising SOCOM-inspired action game is headed to PS5, and you can play it for free right now via the PlayStation Store. Zero Ops: Covert Warfare seems to have flown under the radar, but from what we’ve seen of the game, it certainly has potential, and all players can check it out for themselves. ",
           "date": "2026-12-23T14:00:00+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps5-action-game-zero-ops-covert-warfare.jpg?w=1024"
-        },
-        {
-          "title": "Massively Popular 2020 Action Game Finally Out on PS5",
-          "link": "https://www.playstationlifestyle.net/2026/12/23/ps5-action-game-fireworks-mania-out-now-ps-store",
-          "description": "A surprise hit 2020 action sandbox game has finally launched on the PS5, and console players are already in love. Fireworks Mania is a simulation game that lets you play with fireworks however you please, even if you want to blow things up. PS5 action sandbox game Fireworks Mania is described as an ",
-          "date": "2026-12-23T13:30:00+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps5-action-game-fireworks-mania.jpg?w=1024"
         }
       ]
     },
