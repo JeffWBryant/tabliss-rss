@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-28T21:01:55.312104+00:00",
+  "updated": "2026-12-29T03:55:45.799236+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
         {
-          "title": "Ranking: The ‘Hellraiser’ Franchise [Halloweenies Podcast]",
-          "link": "https://bloody-disgusting.com/podcast-news/3979635/ranking-hellraiser-franchise-halloweenies-podcast/",
-          "description": "You solved the box. We came. Now you must leave But first, our rankings… Join the Halloweenies as they fiddle with the Lament Configuration for the very last time with their season finale ranking on the Hellraiser franchise. From Clive Barker‘s 1987 original to David Bruckner‘s 2022 reimagining, the",
-          "date": "2026-12-28T19:49:05+00:00",
-          "image": ""
-        },
-        {
           "title": "Dark Adventure Game ‘Ever Fables’ Announced for PC, Consoles [Trailer]",
           "link": "https://bloody-disgusting.com/video-games/3979586/dark-adventure-game-ever-fables-announced-for-pc-consoles-trailer/",
           "description": "Another dark fairy-tale adventure game is on the way, this time from independent studio NorthStar Games and their recently-revealed Ever Fables. Coming to PlayStation 5, Xbox Series, the Nintendo Switch 2, and PC via Steam, the reveal was accompanied by an announcement trailer that shows off some in",
           "date": "2026-12-28T18:26:11+00:00",
+          "image": ""
+        },
+        {
+          "title": "Ranking: The ‘Hellraiser’ Franchise [Halloweenies Podcast]",
+          "link": "https://bloody-disgusting.com/podcast-news/3979635/ranking-hellraiser-franchise-halloweenies-podcast/",
+          "description": "You solved the box. We came. Now you must leave But first, our rankings… Join the Halloweenies as they fiddle with the Lament Configuration for the very last time with their season finale ranking on the Hellraiser franchise. From Clive Barker‘s 1987 original to David Bruckner‘s 2022 reimagining, the",
+          "date": "2026-12-28T18:20:05+00:00",
           "image": ""
         },
         {
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Here’s What It’s Really Like Going to SLEEPAWAY CAMP",
+          "link": "https://www.fangoria.com/sleepaway-camp-real-life-visit/",
+          "description": "It was the experience of a lifetime to visit the sacred grounds where Angela Baker took her righteous revenge.",
+          "date": "2026-12-28T21:00:32+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/A-screening-on-the-beach.jpg"
+        },
+        {
           "title": "WOLF CRE3K Teaser Trailer: Mick Taylor Gives American Tourists A Bloody Welcome To Australia",
           "link": "https://www.fangoria.com/wolf-cre3k-teaser-trailer-mick-taylor-australian-horror/",
           "description": "Welcome to Australia, indeed.",
@@ -216,19 +223,19 @@
           "description": "As SPLIT ROCK and YAGA star Clark Backo tells FANGORIA, “I will do horror until I die.”",
           "date": "2026-12-23T18:00:16+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Split-Rock-2026-horror-movie-review.jpg"
-        },
-        {
-          "title": "Watch An Exclusive Clip From New Meta-Horror Thriller, CATCH A KILLER",
-          "link": "https://www.fangoria.com/catch-a-killer-exclusive-clip/",
-          "description": "Test your horror movie knowledge with the new film from Teddy Grennan, which hits digital and streaming this week.",
-          "date": "2026-12-23T16:00:41+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/TX-LA-82.jpg"
         }
       ]
     },
     "PlayStation Lifestyle": {
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
+        {
+          "title": "GTA 6 Has a Rare Supercar & More Hidden at This Secret Location",
+          "link": "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location",
+          "description": "GTA 6 features a luxurious supercar that most players may want to own right now in the open-world blockbuster. Now, one player has revealed the process to obtain this exclusive reward. Grand Theft Auto VI player xGarbett recently shared a gameplay clip on X, showing how one can find the hidden Pegas",
+          "date": "2026-12-28T22:57:37+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/GTA-6-hidden-rewards-location.jpg?w=1024"
+        },
         {
           "title": "GTA 6’s Vice City Call Center Hides a Wildly Realistic Detail",
           "link": "https://www.playstationlifestyle.net/2026/12/28/gta-6-vice-city-call-center-easter-egg",
@@ -291,13 +298,6 @@
           "description": "The PlayStation Store is offering an acclaimed collection of classic Sonic games at a significant discount. Titled Sonic Origins, the compilation features remastered versions of four iconic platformers from the beloved franchise. Sonic Origins is now 70% off on the PlayStation Store, bringing its pr",
           "date": "2026-12-25T15:00:00+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Sonic-Origins-PS-deal.jpg?w=1024"
-        },
-        {
-          "title": "Upcoming Promising PS5 RPG Pushes Release Window Further Into 2027",
-          "link": "https://www.playstationlifestyle.net/2026/12/23/haruka-beyond-the-stars-ps5-release-delay",
-          "description": "The release window for a promising RPG for PS5 has been pushed further into 2027. HARUKA: Beyond the Stars from PLAYISM has been delayed even further from its previously planned 2026 release window. As developer atelier mimina said in a Steam post, “HARUKA: Beyond the Stars is currently in the final",
-          "date": "2026-12-23T23:13:32+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/HARUKA-Beyond-the-Stars.jpg?w=1024"
         }
       ]
     },
