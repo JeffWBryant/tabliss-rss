@@ -1,9 +1,51 @@
 {
-  "updated": "2026-12-29T12:15:26.723743+00:00",
+  "updated": "2026-12-29T20:20:37.615095+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
       "articles": [
+        {
+          "title": "38 Things We Learned from Guillermo del Toro’s ‘Frankenstein’ Commentary",
+          "link": "https://bloody-disgusting.com/editorials/3979663/38-things-we-learned-from-guillermo-del-toros-frankenstein-commentary/",
+          "description": "Look, do I wish that Guillermo del Toro would make another original film or something that hasn’t already been adapted for the screen? Yes, I do. Do I want him to trick Netflix into funding his adaptation of H. P. Lovecraft’s At the Mountains of Madness? Obviously, for now, though, we just have to a",
+          "date": "2026-12-29T19:00:13+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/193_PF_20240418_16462_R.jpg?resize=1024%2C683&#038;ssl=1"
+        },
+        {
+          "title": "The 10 Best Horror Novels of 2026 Every Horror Fan Should Read",
+          "link": "https://bloody-disgusting.com/editorials/3979612/the-10-best-horror-novels-of-2026-every-horror-fan-should-read/",
+          "description": "*Keep up with our ongoing end of the year coverage here* As great as horror has been at the box office over the last few years, it’s been even better at the bookstore. Veteran icons, legends in the making, and newcomers to the genre are all putting out deeply engrossing, terrifying reads month after",
+          "date": "2026-12-29T18:00:29+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/04/japanese-gothic-cover.jpg?resize=675%2C1024&#038;ssl=1"
+        },
+        {
+          "title": "Best of 2026: The Top 10 Horror Movies of the Year",
+          "link": "https://bloody-disgusting.com/editorials/3979602/best-horror-movies-of-2026/",
+          "description": "*Keep up with our ongoing end of the year coverage here* What a wild year 2026 has been for horror. The genre has continued to shake up the box office. That’s not just reflected in the record-breaking numbers, thanks in large part to the one-two punch of Obsession and Backrooms, but also in the way ",
+          "date": "2026-12-29T17:00:04+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/09/Never-After-Dark-Airi-Lights-Match-For-Spirit-Ritual.jpg?resize=1024%2C576&#038;ssl=1"
+        },
+        {
+          "title": "These 5 Terrifying Creepypastas Need the Big Screen Treatment Next",
+          "link": "https://bloody-disgusting.com/editorials/3979276/5-creepypastas-that-hollywood-should-adapt-after-the-third-parent/",
+          "description": "Creepypastas originated as the internet’s equivalent to spooky campfire stories meant to be shared with a small audience of chronically online genre fans. However, 2026 turned out to be the year that Hollywood finally cracked the formula when it comes to adapting these online yarns to the big screen",
+          "date": "2026-12-29T16:00:14+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/This-Man-2024.jpg?resize=1024%2C576&#038;ssl=1"
+        },
+        {
+          "title": "The Best Horror Television Series of 2026, From ‘Carrie’ to ‘Widow’s Bay’",
+          "link": "https://bloody-disgusting.com/editorials/3978417/the-best-horror-television-series-of-2026-from-carrie-to-widows-bay/",
+          "description": "*Keep up with our ongoing end of the year coverage here* As 2026 comes to a close, it’s wild to consider how much horror TV debuted over the last calendar year, much of it quite good! Here’s a survey of the best small screen horror that the year had to offer. Below Fancy a slice […] The post The Bes",
+          "date": "2026-12-29T15:00:36+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Below_n_S1_E4_00_34_37_03_R.jpg?resize=1024%2C466&#038;ssl=1"
+        },
+        {
+          "title": "Studio Ellipsis Talks Pivoting to Asymmetrical Multiplayer and More for ‘Nightholme’ [Interview]",
+          "link": "https://bloody-disgusting.com/video-games/3979570/studio-ellipsis-talks-pivoting-to-asymmetrical-multiplayer-and-more-for-nightholme-interview/",
+          "description": "“People read the tag ‘PvP’ and they think it’s going to be like Marvel Rivals or something, where there’s a bunch of twelve-year-olds with much faster reflexes pummelling you into the ground. And that can be a real turn-off!” This is a pretty candid admission for a developer who is currently in the ",
+          "date": "2026-12-29T14:00:10+00:00",
+          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/alexnightholme.jpg?resize=900%2C580&#038;ssl=1"
+        },
         {
           "title": "Dark Adventure Game ‘Ever Fables’ Announced for PC, Consoles [Trailer]",
           "link": "https://bloody-disgusting.com/video-games/3979586/dark-adventure-game-ever-fables-announced-for-pc-consoles-trailer/",
@@ -31,54 +73,68 @@
           "description": "In 2005, director Greg McLean introduced the world to Mick Taylor, a terrifying outback serial killer who indiscriminately shot, cut, and stabbed his way to horror icon status in the original Australian horror movie Wolf Creek, followed by the gorier sequel Wolf Creek 2 and a television series that ",
           "date": "2026-12-28T17:00:49+00:00",
           "image": ""
-        },
-        {
-          "title": "Hunt Demons in Supernatural Metroidvania ‘KIMON: Eight Demons of the Gate’ [Trailer]",
-          "link": "https://bloody-disgusting.com/video-games/3979584/hunt-demons-in-supernatural-metroidvania-kimon-eight-demons-of-the-gate-trailer/",
-          "description": "If you snagged a Steam gift card, and are itching to find a new release, Eager Dragon Publishing and developer MediaVerse Labs may have just the thing with KIMON: Eight Demons of the Gate, which just released on Steam and the Epic Games Store. This 2.5D katana Metroidvania set in a dark, supernatura",
-          "date": "2026-12-28T15:30:53+00:00",
-          "image": ""
-        },
-        {
-          "title": "What Kane Parsons’ ‘Backrooms’ Says About Nostalgia and the Future of Horror",
-          "link": "https://bloody-disgusting.com/editorials/3977736/kane-parsons-backrooms-the-future-of-horror/",
-          "description": "*Keep up with our ongoing end of the year coverage here* For better or worse, nostalgia is a very natural thing in the world of moviemaking. For instance, when baby boomers became adults, they looked back fondly on the theatrical serials from their youth, and that’s how we got movies like Star Wars ",
-          "date": "2026-12-28T15:00:12+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/04/backrooms-stills4.jpg?resize=1024%2C576&#038;ssl=1"
-        },
-        {
-          "title": "‘Split Rock’ Review: Ryan Glover’s Atmospheric Eco-Horror Is Filled with Ancient Dread",
-          "link": "https://bloody-disgusting.com/reviews/3979592/split-rock-review-ryan-glovers-atmospheric-eco-horror-is-filled-with-ancient-dread/",
-          "description": "Ask me my favorite horror subgenre, and the answer is sure to change from one day to the next. Ask me for my top three horror subgenres, though, and eco-horror is guaranteed to be among them. Whether in the form of deserved animal attacks (Day of the Animals, The Pack) or tales of Mother Nature […] ",
-          "date": "2026-12-28T14:07:30+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/SPLIT_ROCK_STILL_02.jpg?resize=1024%2C384&#038;ssl=1"
-        },
-        {
-          "title": "Helping Audrey II Take Over The World in 1986’s ‘Little Shop of Horrors’ [Horror Queers Podcast]",
-          "link": "https://bloody-disgusting.com/podcast-news/3979568/helping-audrey-ii-take-over-the-world-in-1986s-little-shop-of-horrors-horror-queers-podcast/",
-          "description": "The Horror Queers month of anniversaries presses on! After kicking off December with Judi Dench’s predatory lesbian in Notes on a Scandal (listen), then revisiting Tim Burton’s wacky Martians in Mars Attacks! (listen), we celebrated the 30th anniversary of Scream (listen). Now it’s time to fete one ",
-          "date": "2026-12-28T13:57:29+00:00",
-          "image": ""
-        },
-        {
-          "title": "‘Werwulf’ Creature Designer David White Talks Bringing Robert Eggers’ Nightmarish Werewolf to Life",
-          "link": "https://bloody-disgusting.com/movie/3978879/werwulf-creature-designer-interview-david-white-explained-spoilers/",
-          "description": "Filmmaker Robert Eggers ventured into well-worn territory with movies like The Witch and Nosferatu, as we’ve seen countless big-screen stories exploring the worlds of witches and vampires. What made those stories feel entirely fresh, however, is that he approached those familiar premises from unexpe",
-          "date": "2026-12-28T13:00:11+00:00",
-          "image": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/Werwulf-Movie-Aaron-Taylor-Johnson.jpg?resize=1920%2C1080&#038;ssl=1"
-        },
-        {
-          "title": "New ‘ILL’ Trailer Celebrates Horror for the Holidays [Watch]",
-          "link": "https://bloody-disgusting.com/video-games/3979575/new-ill-trailer-celebrates-horror-for-the-holidays-watch/",
-          "description": "In case you didn’t get enough in your stocking this year, Team Clout has a treat for you in the form of a holiday trailer for their upcoming action survival horror title, ILL. While we don’t get to see any gory monstrosities in this trailer, we do get a glimpse of sorts at the mysterious […] The pos",
-          "date": "2026-12-28T12:30:30+00:00",
-          "image": ""
         }
       ]
     },
     "Den of Geek": {
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
+        {
+          "title": "VHS Rises: Why VCRs, Cassettes, and Other Dead Media Are Returning",
+          "link": "https://www.denofgeek.com/movies/vhs-rises-why-vcrs-cassettes-and-other-dead-media-are-returning/",
+          "description": "This article appears in the new issue of DEN OF GEEK magazine. Find out how you can subscribe to get the full physical copy right here! Camp Miasma is not a real movie. Its partial namesake, Teenage Sex and Death at Camp Miasma, is. A hypnotic fever dream that was the toast of Cannes earlier this […",
+          "date": "2026-12-29T17:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/VHS-Returns.png"
+        },
+        {
+          "title": "Avengers: Doomsday Is Giving Marvel Comics A Rather Unexpected Win",
+          "link": "https://www.denofgeek.com/comics/avengers-doomsday-giving-marvel-comics-unexpected-win/",
+          "description": "This article contains spoilers for Avengers: Doomsday. Avengers: Doomsday is a bit of a paradox. While its critical reception falls far short of previous Avengers movies, it’s clearly appealing to wider audiences, as it’s held the #1 spot at the box office for two weeks straight. Doomsday’s appeal i",
+          "date": "2026-12-29T16:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Avengers-Doomsday-Cast.jpg"
+        },
+        {
+          "title": "15 Movies Where the Hero Was the Dumbest Person in the Room",
+          "link": "https://www.denofgeek.com/tv/15-movies-where-the-hero-was-the-dumbest-person-in-the-room/",
+          "description": "The main character of a movie isn't necessarily the one with the most common sense. Sometimes there's a perfectly reasonable friend standing right next to them, offering advice that could have saved everyone a great deal of trouble. Naturally, it goes ignored. Some heroes are surprisingly easy to ma",
+          "date": "2026-12-29T15:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-3-3.jpg"
+        },
+        {
+          "title": "15 Workplace Problems That Could Have Been Solved With a Single Email",
+          "link": "https://www.denofgeek.com/msn/15-workplace-problems-that-could-have-been-solved-with-a-single-email/",
+          "description": "One of the more frustrating things about working in an office is finding out that a problem everyone has been dealing with all morning was completely avoidable. It could be something as simple as booking the same room twice or something that actually costs the company money, like having two employee",
+          "date": "2026-12-29T14:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-2-4.jpg"
+        },
+        {
+          "title": "15 Movies You Can’t Think About Logically Or They Fall Apart",
+          "link": "https://www.denofgeek.com/msn/15-movies-you-cant-think-about-logically-or-they-fall-apart/",
+          "description": "A movie can get away with quite a lot when the audience is having a good time. Nobody watching a bus fly over a gap in a freeway is particularly eager to stop the action and work out the math. It's usually on a second or third viewing that the questions start coming up. Why did those characters go t",
+          "date": "2026-12-29T14:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-1-4.jpg"
+        },
+        {
+          "title": "15 Historical Photos We Thought Were Worth it to Share",
+          "link": "https://www.denofgeek.com/msn/15-historical-photos-we-thought-were-worth-it-to-share/",
+          "description": "Imagine walking through a park in Paris and coming across the unfinished head of the Statue of Liberty, or gathering with your neighbors to watch an airplane take flight in the early 1900s. Old photographs give us a better idea of what these experiences might have been like for the people who were a",
+          "date": "2026-12-29T13:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024617_-5.jpg"
+        },
+        {
+          "title": "15 Totally Pointless Romances in Movies and TV",
+          "link": "https://www.denofgeek.com/msn/15-totally-pointless-romances-in-movies-and-tv/",
+          "description": "Remember when Joey and Rachel tried dating in Friends? They had been great friends for years, which made their sudden romantic involvement feel a little strange. Sometimes writers seem so determined to pair characters up that they overlook how well those characters worked together in the first place",
+          "date": "2026-12-29T13:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-14-1.jpg"
+        },
+        {
+          "title": "15 Products That Were So Well Made They Became Bad for Business",
+          "link": "https://www.denofgeek.com/msn/15-products-that-were-so-well-made-they-became-bad-for-business/",
+          "description": "What does it mean that something can be too well made for it to be bad for business? Well, if someone buys a product and never needs a replacement, you only get money from that person once. Hence why products sometimes breaking or needing replacements is an ideal business strategy. The products we w",
+          "date": "2026-12-29T12:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-33-1.jpg"
+        },
         {
           "title": "AI Slop That Has Turned Into Real Media",
           "link": "https://www.denofgeek.com/msn/ai-slop-that-has-turned-into-real-media/",
@@ -92,68 +148,26 @@
           "description": "When discussing World War II, certain battles inevitably dominate the conversation. Engagements like Stalingrad, Midway, and Normandy have inspired countless documentaries and movies, often overshadowing other equally fascinating chapters of the conflict. However, some lesser-known battles played in",
           "date": "2026-12-29T12:00:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-31-1.jpg"
-        },
-        {
-          "title": "15 Comedies That Would Be Horror Shows to Live Inside Of",
-          "link": "https://www.denofgeek.com/msn/15-comedies-that-would-be-horror-shows-to-live-inside-of/",
-          "description": "Depending on your outlook on life, you could see your everyday happenings as a drama or as a comedy. Of course, when we see shows and movies based on these genres, we as the audience see everything as, for instance, a comedy. But do the characters living in that world feel the same? The answer, quit",
-          "date": "2026-12-29T11:45:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-30-2.jpg"
-        },
-        {
-          "title": "15 Movies With Great Execution, But Horrible Concepts",
-          "link": "https://www.denofgeek.com/msn/15-movies-with-great-execution-but-horrible-concepts/",
-          "description": "Coming up with a great movie doesn't necessarily require starting with a great idea. In fact, some remarkably entertaining productions have premises that sound downright ridiculous or practically impossible to translate into compelling cinematic experiences. Today, we’re delving into some films that",
-          "date": "2026-12-29T11:30:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-29-2.jpg"
-        },
-        {
-          "title": "15 Historical Photos We’re Not Sure if You’ve Seen Before",
-          "link": "https://www.denofgeek.com/msn/15-historical-photos-were-not-sure-if-youve-seen-before/",
-          "description": "Visitors to the 1900 Paris World's Fair could travel around the exhibition on a moving sidewalk, a sight that might seem surprisingly modern in a photograph taken more than a century ago. Old pictures are full of little surprises like this. Some capture inventions that never became particularly popu",
-          "date": "2026-12-28T15:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-13-1.jpg"
-        },
-        {
-          "title": "15 Actors That Actually Stood Up to Injustice",
-          "link": "https://www.denofgeek.com/msn/15-actors-that-actually-stood-up-to-injustice/",
-          "description": "One of the more unusual moments at the Academy Awards came in 1973, when Marlon Brando won an Oscar for The Godfather but refused to accept it. He used the occasion to draw attention to the treatment of Native Americans in Hollywood. Other performers have taken a different approach, whether that mea",
-          "date": "2026-12-28T14:30:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-12-1.jpg"
-        },
-        {
-          "title": "15 Times Hollywood Let an Actor Down",
-          "link": "https://www.denofgeek.com/msn/15-times-hollywood-let-an-actor-down/",
-          "description": "Leslie Grace had already finished filming Batgirl when she found out that the movie wouldn't be released. Imagine spending months working on a project that audiences would never get to see. Other actors have attended their own movie premieres only to discover that most of their scenes had been cut. ",
-          "date": "2026-12-28T14:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-11-1.jpg"
-        },
-        {
-          "title": "‘It’s a Heist Story’ – Apple TV’s Neuromancer Producers Talk Long-Awaited William Gibson Adaptation",
-          "link": "https://www.denofgeek.com/tv/apple-tv-neuromancer-producers-long-awaited-william-gibson-adaptation/",
-          "description": "This article appears in the new issue of DEN OF GEEK magazine. Find out how you can subscribe to get the full physical copy right here! “The sky above the port was the color of television, tuned to a dead channel.” So read the opening words of Neuromancer, William Gibson’s massively influential 1984",
-          "date": "2026-12-28T14:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Neuromancer.png"
-        },
-        {
-          "title": "15 Major Movies That Leave Out Critical Details",
-          "link": "https://www.denofgeek.com/msn/15-major-movies-that-leave-out-critical-details/",
-          "description": "Readers of Philip Pullman's The Golden Compass probably noticed that the movie ended a little earlier than expected. Three chapters of the book were cut, and the planned sequel never happened. Sometimes it's easier to understand why filmmakers make these decisions, particularly when they're working ",
-          "date": "2026-12-28T13:30:00+00:00",
-          "image": ""
-        },
-        {
-          "title": "15 People Share the Movie They Could Watch Forever and Never Grow Tired Of",
-          "link": "https://www.denofgeek.com/msn/15-people-share-the-movie-they-could-watch-forever-and-never-grow-tired-of/",
-          "description": "There are certain movies that never seem to get old, even when you know exactly how they end. Sometimes it's the dialogue that keeps you coming back, while other times it's the nostalgia of watching something you loved growing up. In a recent r/AskReddit thread, people were asked which movie they co",
-          "date": "2026-12-28T13:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-10-2.jpg"
         }
       ]
     },
     "Fangoria": {
       "url": "https://www.fangoria.com/feed/",
       "articles": [
+        {
+          "title": "You Can Now Watch Over 200 FANGORIA Chainsaw Award-Winning (and Nominated) Titles on Tubi",
+          "link": "https://www.fangoria.com/prime-cuts-terror-on-tubi-chainsaw-awards/",
+          "description": "FANGORIA Prime Cuts x Terror On Tubi is a match in horror fan heaven. Here are some Fango favorites that you can stream, right now, for free.",
+          "date": "2026-12-29T17:00:52+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Merch-Roundup-.png"
+        },
+        {
+          "title": "Not All Horror Is For Everyone: In Defense Of WERWULF, Which I Did Not Like",
+          "link": "https://www.fangoria.com/in-defense-of-werwulf/",
+          "description": "The argument of whether horror goes \"too far\" has been around for over 100 years and it doesn't show signs of stopping.",
+          "date": "2026-12-29T15:00:53+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2026/11/werwulf_mOXX5s.jpg"
+        },
         {
           "title": "Here’s What It’s Really Like Going to SLEEPAWAY CAMP",
           "link": "https://www.fangoria.com/sleepaway-camp-real-life-visit/",
@@ -209,26 +223,47 @@
           "description": "If they ever want to make another SILENT NIGHT, DEADLY NIGHT film, the new novelization from Armando Muñoz would make for some seriously gnarly source material.",
           "date": "2026-12-24T18:00:44+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/905f1072-a6c6-4e1f-be70-50ece78923b0_1200x675.jpg"
-        },
-        {
-          "title": "GNOMES Is HOT FUZZ Meets GREMLINS, Here’s Who Made It Happen",
-          "link": "https://www.fangoria.com/gnomes-shudder-horror-tv-show-interview/",
-          "description": "Check out our interview with the creative minds behind the wildest holiday horror show you'll see this year.",
-          "date": "2026-12-24T17:00:53+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Gnomes1.jpg"
-        },
-        {
-          "title": "SPLIT ROCK Unearths Existential Eco-Dread in the Canadian Badlands [Interview]",
-          "link": "https://www.fangoria.com/split-rock-interview-clark-backo-ryan-glover/",
-          "description": "As SPLIT ROCK and YAGA star Clark Backo tells FANGORIA, “I will do horror until I die.”",
-          "date": "2026-12-23T18:00:16+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Split-Rock-2026-horror-movie-review.jpg"
         }
       ]
     },
     "PlayStation Lifestyle": {
       "url": "https://www.playstationlifestyle.net/feed/",
       "articles": [
+        {
+          "title": "Popular PS5 Action Game Is 80% Off on PlayStation Store",
+          "link": "https://www.playstationlifestyle.net/2026/12/29/trailmakers-ps5-ps-store-deal-80-percent-off",
+          "description": "An acclaimed PS5 sandbox game is now 80% off on the PlayStation Store. The action-adventure title is developed and published by Flashbulb. PlayStation 5 owners can currently get Trailmakers for just $5.99 via PS Store that usually costs $29.99. Players need to grab the deal quickly as the limited-ti",
+          "date": "2026-12-29T17:14:38+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Trailmakers-PS5-deal.jpg?w=1024"
+        },
+        {
+          "title": "PS5 Is Getting an Intriguing Dark Fairy Tale Adventure Game",
+          "link": "https://www.playstationlifestyle.net/2026/12/29/ps5-adventure-game-ever-fables-announced",
+          "description": "PS5 is getting a new dark fairy tale adventure game by Vietnam-based independent studio NorthStar Games. Ever Fables will also release on Xbox Series X|S, Nintendo Switch 2, and PC on an unspecified date. Upcoming PS5 adventure game Ever Fables looks promising In Ever Fables, players step into the s",
+          "date": "2026-12-29T14:30:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps5-adventure-game-ever-fables.jpg?w=1024"
+        },
+        {
+          "title": "PS4, PS5 Exclusive Action Game Shutting Down After 9 Years",
+          "link": "https://www.playstationlifestyle.net/2026/12/29/ps5-action-game-mobile-suit-gundam-bo2-shutting-down",
+          "description": "A fan-favorite Bandai Namco Entertainment PS5 and PS4 exclusive action game is shutting down after nearly a decade, the publisher has announced. First released in 2018, Mobile Suit Gundam: Battle Operation 2 will go offline in 2027, but it’s not all bad news. PS5 and PS4 action game Mobile Suit Gund",
+          "date": "2026-12-29T14:00:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps5-action-game-mobile-suit-gundam-bo2-shutting-down.jpg?w=1024"
+        },
+        {
+          "title": "PS5 Users Can Play Promising Console Exclusive RPG for Free",
+          "link": "https://www.playstationlifestyle.net/2026/12/29/ps5-rpg-vindictus-defying-fate-free-open-beta",
+          "description": "PS5 players will soon be able to get their hands on an intriguing console-exclusive medieval fantasy action RPG. Nexon is giving all players an opportunity to try Vindictus: Defying Fate for free ahead of its launch sometime in 2027. The long-awaited RPG’s open beta test is scheduled for next week. ",
+          "date": "2026-12-29T13:30:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps5-rpg-vindictus-defying-fate.jpg?w=1024"
+        },
+        {
+          "title": "GTA 6 Has Already Landed a Lawsuit Over Alleged Use of Likeness",
+          "link": "https://www.playstationlifestyle.net/2026/12/29/gta-6-lawsuit-boobie-likeness",
+          "description": "An actor has filed a lawsuit against Rockstar Games over the alleged use of his likeness in GTA 6, according to a new report. George Anthony Richardson reportedly did some motion capture and voice work on the game starting in June 2022 and claims that the character Boobie is based on his looks. GTA ",
+          "date": "2026-12-29T13:00:00+00:00",
+          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/gta-6-lawsuit.jpg?w=1024"
+        },
         {
           "title": "GTA 6 Has a Rare Supercar & More Hidden at This Secret Location",
           "link": "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location",
@@ -263,41 +298,6 @@
           "description": "The PlayStation Store has added two new free PS5 games, in case you’ve run out of your Christmas gift cards. As I always say, these freebies aren’t AAA games or high-quality indies, but they do offer some mindless fun and easy Platinum trophies. Overview of new free PS5 and PS4 games added to the Pl",
           "date": "2026-12-28T14:00:00+00:00",
           "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/free-ps5-games.jpg?w=1024"
-        },
-        {
-          "title": "Fun PS4 Disney Game Suddenly Delisted After PS Plus Removal",
-          "link": "https://www.playstationlifestyle.net/2026/12/28/ps4-game-lego-incredibles-delisted-after-ps-plus",
-          "description": "A 2018 PS4 action-adventure game has been delisted without notice following its removal from PS Plus earlier this year. Developed by TT Fusion and published by Warner Bros., Lego The Incredibles is based on the Disney property of the same name. There was no indication that the game was set to be rem",
-          "date": "2026-12-28T13:30:00+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/ps4-ps-plus-game-lego-the-incredibles.jpg?w=1024"
-        },
-        {
-          "title": "PlayStation May Use Your Personal Info to Train AI, Sony Clarifies",
-          "link": "https://www.playstationlifestyle.net/2026/12/28/playstation-privacy-policy-personal-info-ai-training",
-          "description": "Over the weekend, Sony Interactive Entertainment emailed PlayStation users to clarify how it uses their personal info for its services. The company combined region-specific versions of its privacy policy into a single global policy that applies to all PlayStation services. The update went live on Se",
-          "date": "2026-12-28T13:00:00+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/playstation-info.jpg?w=1024"
-        },
-        {
-          "title": "PlayStation Portal Cloud Streaming Down for Many Players",
-          "link": "https://www.playstationlifestyle.net/2026/12/28/playstation-portal-cloud-streaming-down-dec-27",
-          "description": "A number of PlayStation Portal users have reported that cloud streaming has been down for several hours at the time of this writing. The issue is affecting those who are directly streaming from the PlayStation cloud library, but Sony‘s official server status page doesn’t acknowledge any service issu",
-          "date": "2026-12-28T08:13:58+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/playstation-cloud-streaming-down.jpg?w=1024"
-        },
-        {
-          "title": "Underrated Marvel PS5 RPG Gets Massive 90% Discount on PlayStation Store",
-          "link": "https://www.playstationlifestyle.net/2026/12/26/marvels-midnight-suns-ps5-90-percent-off-ps-store-deal",
-          "description": "Marvel fans can pick up an underrated tactical RPG featuring several superheroes for under $10 on the PlayStation Store. The post Underrated Marvel PS5 RPG Gets Massive 90% Discount on PlayStation Store appeared first on PlayStation LifeStyle .",
-          "date": "2026-12-26T15:00:00+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Marvels-Midnight-Suns-PS-deal.jpg?w=1024"
-        },
-        {
-          "title": "Classic Sonic PS4, PS5 Action Game Gets 70% Off in PlayStation Store Deal",
-          "link": "https://www.playstationlifestyle.net/2026/12/25/sonic-origins-ps4-ps5-70-percent-off-ps-store-deal",
-          "description": "The PlayStation Store is offering an acclaimed collection of classic Sonic games at a significant discount. Titled Sonic Origins, the compilation features remastered versions of four iconic platformers from the beloved franchise. Sonic Origins is now 70% off on the PlayStation Store, bringing its pr",
-          "date": "2026-12-25T15:00:00+00:00",
-          "image": "https://www.playstationlifestyle.net/wp-content/uploads/sites/9/2026/12/Sonic-Origins-PS-deal.jpg?w=1024"
         }
       ]
     },
@@ -380,6 +380,41 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Game of the Year: Best PS5 Action Game of 2026",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-action-game-of-2026",
+          "description": "And... action! Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 action game of 2026 . Bronze Trophy: Pragmata Read the full article on pushsquare.co",
+          "date": "2026-12-29T20:00:00+00:00",
+          "image": "https://images.pushsquare.com/79879ab7f52e0/large.jpg"
+        },
+        {
+          "title": "Game of the Year: #4 - Star Wars: Galactic Racer Is One of PS5's Absolute Best Racing Games",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-4-star-wars-galactic-racer-is-one-of-ps5s-absolute-best-racing-games",
+          "description": "Search your feelings, you know it to be true. A long time ago in a galaxy far, far away, racing games used to be everywhere, and each one was unique and cool and exciting. Then, open world racing games stuffed with hundreds of the same licensed vehicles became the norm, and most of the interesting t",
+          "date": "2026-12-29T16:00:00+00:00",
+          "image": "https://images.pushsquare.com/c73e639ba7919/large.jpg"
+        },
+        {
+          "title": "Anticipated Warhammer RPG Dark Heresy Retreats from January Release Date",
+          "link": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+          "description": "By the Emperor's will. Warhammer 40,000: Dark Heresy has been hit with a delay. The RPG, developed by the genre specialists at OwlCat Games, was previously set to release on the 28th January, but it's now been pushed back by about a month. Read the full article on pushsquare.com",
+          "date": "2026-12-29T15:30:00+00:00",
+          "image": "https://images.pushsquare.com/2f17191e84aa7/large.jpg"
+        },
+        {
+          "title": "Guide: All 120fps PS5 Games",
+          "link": "https://www.pushsquare.com/guides/120fps-ps5-games",
+          "description": "Gotta go fast. If you're looking for a list of all PS5 games running at 120fps (or 120Hz), then you've come to the right place. Frames-per-second is the metric attributed to the refresh rate of a given game, and it can help explain why some games look and feel \"smoother\" than others. Read the full a",
+          "date": "2026-12-29T14:30:00+00:00",
+          "image": "https://images.pushsquare.com/31a7a81119797/large.jpg"
+        },
+        {
+          "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
+          "link": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
+          "description": "Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch. One thing that’s frustrated fans since launch is its heavy use of vignetting, which darkens the image around its perimeter. Read the full article on pushsquare.com",
+          "date": "2026-12-29T13:15:00+00:00",
+          "image": "https://images.pushsquare.com/b9d7fac636f20/large.jpg"
+        },
+        {
           "title": "Game of the Year: Khayl's Top 5 PS5 Games of 2026",
           "link": "https://www.pushsquare.com/features/game-of-the-year-khayls-top-5-ps5-games-of-2026",
           "description": "James bonding. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of reviewer Khayl Adam . 5. Valor Mortis Read the full article on pushsquare.com",
@@ -413,41 +448,6 @@
           "description": "But is it shameless? Ananta has showcased a series of short promo videos which will presumably run on YouTube and television in the weeks leading up to its 15th January launch. These give us our first look at the game’s Watch Dogs -inspired hacking gameplay, which allows you to move cars, commandeer",
           "date": "2026-12-28T14:30:00+00:00",
           "image": "https://images.pushsquare.com/a06bacaa28ec4/large.jpg"
-        },
-        {
-          "title": "Updated PS5 Privacy Policy Allows Your Personal Data to Be Used for AI Training",
-          "link": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
-          "description": "It's not sitting well. PS5 fans are fuming over a new global PS5 privacy policy which appears to suggest Sony can use your data to train AI tools. The document – sent out to players on Boxing Day but in effect since September 2026 – permits personal player information to be used to develop machine l",
-          "date": "2026-12-28T14:00:00+00:00",
-          "image": "https://images.pushsquare.com/134b7dcdb5c3a/large.jpg"
-        },
-        {
-          "title": "Game of the Year: Stephen's Top 5 PS5 Games of 2026",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-stephens-top-5-ps5-games-of-2026",
-          "description": "Starting from zero. Our individual Game of the Year articles allow our lovely team of writers and editors to share their own personal PS5 picks for 2026. Today, it's the turn of assistant editor Stephen Tailby . 5. Denshattack Read the full article on pushsquare.com",
-          "date": "2026-12-28T11:00:00+00:00",
-          "image": "https://images.pushsquare.com/81426db758959/large.jpg"
-        },
-        {
-          "title": "Game of the Year: Best PS5 RPG of 2026",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-rpg-of-2026",
-          "description": "Let's role. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 RPG of 2026 . Bronze Trophy: The Blood of Dawnwalker Read the full article on pushsquar",
-          "date": "2026-12-27T20:00:00+00:00",
-          "image": "https://images.pushsquare.com/4c65bd0c1346a/large.jpg"
-        },
-        {
-          "title": "Game of the Year: #6 - Saros Is a Dazzling Second Act in Housemarque's Generational Shooter Duology",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-6-saros-is-a-dazzling-second-act-in-housemarques-generational-shooter-duology",
-          "description": "Total eclipse. Housemarque is one of my favourite game studios working today, and that's in no small part because of its output during the PS5 generation. I absolutely love Saros , an arcadey third-person shooter that's only really matched by its older sibling, Returnal . What a pair. Read the full ",
-          "date": "2026-12-27T16:00:00+00:00",
-          "image": "https://images.pushsquare.com/21a58cabbd51a/large.jpg"
-        },
-        {
-          "title": "Rumour: Naughty Dog's Intergalactic PS5 Release Date Narrowed Down",
-          "link": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down",
-          "description": "It's coming. Naughty Dog’s new game Intergalactic: The Heretic Prophet has always felt like it’s on course for a release next year, but “multiple sources” now claim it will launch specifically in Fall 2027. That’s according to reporting from Bonus XP , which would see the title deploying right in th",
-          "date": "2026-12-27T13:00:00+00:00",
-          "image": "https://images.pushsquare.com/76cd2d8926b7b/large.jpg"
         }
       ]
     },
