@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:31:17.491634+00:00",
+  "updated": "2026-12-31T12:02:54.159231+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -80,6 +80,27 @@
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
         {
+          "title": "15 Once-Prestigious Professions That Have Lost Their Glamor",
+          "link": "https://www.denofgeek.com/msn/15-once-prestigious-professions-that-have-lost-their-glamor/",
+          "description": "Any kind of prestige, no matter if it is to people, objects, or what have you, is a social construction. As such, it’s something that can be taken away just as easily as it is given, and whatever is deemed prestigious at one time won’t necessarily remain that way in the future. Professions are no di",
+          "date": "2026-12-31T12:00:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-41-2.jpg"
+        },
+        {
+          "title": "15 Things Previous Generations Were Right to Be Worried About",
+          "link": "https://www.denofgeek.com/msn/15-things-previous-generations-were-right-to-be-worried-about/",
+          "description": "We all fear we’re nearing the end of the world as we know it, although that’s a fear previous generations had as well. And we’re still here, right? Well, yes and no. Humanity is still surviving, and in certain respects even thriving, but it’s not like there was no merit to the worries of people of o",
+          "date": "2026-12-31T11:45:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-40-2.jpg"
+        },
+        {
+          "title": "15 Funny Things People Have Done in GTA VI",
+          "link": "https://www.denofgeek.com/msn/15-funny-things-people-have-done-in-gta-vi/",
+          "description": "Rockstar Games spent years developing an extraordinarily detailed interpretation of Florida, complete with sophisticated physics and remarkably reactive pedestrians. Naturally, players immediately started looking for the most ridiculous ways to interact with it. Since the release of Grand Theft Auto",
+          "date": "2026-12-31T11:30:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-39-2.jpg"
+        },
+        {
           "title": "13 Historical Trends That Make Modern Internet Challenges Look Reasonable",
           "link": "https://www.denofgeek.com/msn/13-historical-trends-that-make-modern-internet-challenges-look-reasonable/",
           "description": "Whenever another ridiculous internet challenge becomes popular, someone inevitably questions whether humanity is becoming less intelligent. However, a quick look through history suggests that people have always possessed an extraordinary willingness to embarrass themselves, endure unnecessary discom",
@@ -127,27 +148,6 @@
           "description": "A job at a video rental store sounds fairly straightforward: put the returned tapes back on the shelves and make sure customers pay their late fees. Unless, of course, you're working at the video store in Be Kind Rewind, where knowing how to make a movie from scratch suddenly becomes a valuable skil",
           "date": "2026-12-30T13:30:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-5-3.jpg"
-        },
-        {
-          "title": "15 Historical Photos We Think You Wouldn’t Mind Seeing",
-          "link": "https://www.denofgeek.com/msn/15-historical-photos-we-think-you-wouldnt-mind-seeing/",
-          "description": "Some old photographs reveal things about the past that rarely come up in history books. Long before online classes became a possibility, for instance, children in remote parts of Australia communicated with their teachers over the radio. There are also plenty of fascinating photographs in color from",
-          "date": "2026-12-30T13:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-4-3.jpg"
-        },
-        {
-          "title": "14 Video Games Where the Side Quests Are Better Than the Main One",
-          "link": "https://www.denofgeek.com/msn/14-video-games-where-the-side-quests-are-better-than-the-main-one/",
-          "description": "There's something wonderfully ironic about spending dozens of hours playing a video game while actively ignoring its central storyline. Although developers dedicate considerable resources to crafting memorable main campaigns, optional quests occasionally end up stealing the spotlight. Perhaps it's t",
-          "date": "2026-12-30T12:30:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-38-2.jpg"
-        },
-        {
-          "title": "15 Video Games That Made Mundane Activities Weirdly Addictive",
-          "link": "https://www.denofgeek.com/msn/15-video-games-that-made-mundane-activities-weirdly-addictive/",
-          "description": "What’s the appeal of doing mundane activities in video games? Aren’t they all about escapism and becoming larger-than-life heroes? Well, video games are as varied as any other entertainment medium you can imagine, so they’re not all about fighting giant monsters in even bigger settings. Even so, the",
-          "date": "2026-12-30T12:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-36-2.jpg"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
+          "link": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
+          "description": "Who's the all-seer? The year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring. As is tradition, we each cooked up three predictions about 2026, and now we must see who was most accurate in their",
+          "date": "2026-12-31T11:00:00+00:00",
+          "image": "https://images.pushsquare.com/1be91746d4cd7/large.jpg"
+        },
+        {
           "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
           "link": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
           "description": "Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential . There’s no word just yet whether you’ll be able to purchase this separately, but it’s safe t",
@@ -441,13 +448,6 @@
           "description": "By the Emperor's will. Warhammer 40,000: Dark Heresy has been hit with a delay. The RPG, developed by the genre specialists at OwlCat Games, was previously set to release on the 28th January, but it's now been pushed back by about a month. Read the full article on pushsquare.com",
           "date": "2026-12-29T15:30:00+00:00",
           "image": "https://images.pushsquare.com/2f17191e84aa7/large.jpg"
-        },
-        {
-          "title": "Guide: All 120fps PS5 Games",
-          "link": "https://www.pushsquare.com/guides/120fps-ps5-games",
-          "description": "Gotta go fast. If you're looking for a list of all PS5 games running at 120fps (or 120Hz), then you've come to the right place. Frames-per-second is the metric attributed to the refresh rate of a given game, and it can help explain why some games look and feel \"smoother\" than others. Read the full a",
-          "date": "2026-12-29T14:30:00+00:00",
-          "image": "https://images.pushsquare.com/31a7a81119797/large.jpg"
         }
       ]
     },
