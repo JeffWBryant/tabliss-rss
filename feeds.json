@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:42:28.453826+00:00",
+  "updated": "2026-12-31T03:31:17.491634+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -80,6 +80,13 @@
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
         {
+          "title": "13 Historical Trends That Make Modern Internet Challenges Look Reasonable",
+          "link": "https://www.denofgeek.com/msn/13-historical-trends-that-make-modern-internet-challenges-look-reasonable/",
+          "description": "Whenever another ridiculous internet challenge becomes popular, someone inevitably questions whether humanity is becoming less intelligent. However, a quick look through history suggests that people have always possessed an extraordinary willingness to embarrass themselves, endure unnecessary discom",
+          "date": "2026-12-31T00:15:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-37-2.jpg"
+        },
+        {
           "title": "HBO’s Harry Potter Makes a Baffling Decision That Breaks The Series’ Lore",
           "link": "https://www.denofgeek.com/tv/hbo-harry-potter-cameos-breaks-series-lore/",
           "description": "In the lead up to and the premiere of HBO’s reboot of Harry Potter, there have been massive debates online about whether or not the series is a worthwhile investment. Many have pointed to author J.K. Rowling’s abhorrent online footprint and how the Potter franchise’s funds fuel anti-transgender orga",
@@ -141,13 +148,6 @@
           "description": "What’s the appeal of doing mundane activities in video games? Aren’t they all about escapism and becoming larger-than-life heroes? Well, video games are as varied as any other entertainment medium you can imagine, so they’re not all about fighting giant monsters in even bigger settings. Even so, the",
           "date": "2026-12-30T12:00:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-36-2.jpg"
-        },
-        {
-          "title": "15 Famous Landmarks That Were Originally Considered Eyesores",
-          "link": "https://www.denofgeek.com/msn/15-famous-landmarks-that-were-originally-considered-eyesores/",
-          "description": "Whenever something is built, someone is going to love it, and someone is going to hate it. That’s a truth that translates to most things in life, although with new visual sightings people can be particularly vocal. In essence, if someone doesn’t like something, they will make sure to let you know. T",
-          "date": "2026-12-30T11:45:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-35-2.jpg"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+          "link": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+          "description": "Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential . There’s no word just yet whether you’ll be able to purchase this separately, but it’s safe t",
+          "date": "2026-12-31T00:00:00+00:00",
+          "image": "https://images.pushsquare.com/65fd9c4726bb1/large.jpg"
+        },
+        {
           "title": "Game of the Year: Best PS5 Developer of 2026",
           "link": "https://www.pushsquare.com/features/game-of-the-year-best-ps5-developer-of-2026",
           "description": "Going the extra mile. Alongside our Game of the Year top 10 list and personal picks from the Push Square editorial team, we are recognising the best PS5 games of 2026 in select categories. Today is the turn of the best PS5 developer of 2026 . Bronze Trophy: IO Interactive Read the full article on pu",
@@ -441,13 +448,6 @@
           "description": "Gotta go fast. If you're looking for a list of all PS5 games running at 120fps (or 120Hz), then you've come to the right place. Frames-per-second is the metric attributed to the refresh rate of a given game, and it can help explain why some games look and feel \"smoother\" than others. Read the full a",
           "date": "2026-12-29T14:30:00+00:00",
           "image": "https://images.pushsquare.com/31a7a81119797/large.jpg"
-        },
-        {
-          "title": "Upcoming GTA 6 Patch Could Fix One of Fans' Biggest Complaints",
-          "link": "https://www.pushsquare.com/news/2026/12/upcoming-gta-6-patch-could-fix-one-of-fans-biggest-complaints",
-          "description": "Back of the vignette. GTA 6 is universally beloved, but it’s not a perfect game by any stretch. One thing that’s frustrated fans since launch is its heavy use of vignetting, which darkens the image around its perimeter. Read the full article on pushsquare.com",
-          "date": "2026-12-29T13:15:00+00:00",
-          "image": "https://images.pushsquare.com/b9d7fac636f20/large.jpg"
         }
       ]
     },
