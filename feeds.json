@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T13:22:50.655730+00:00",
+  "updated": "2027-01-02T19:02:29.198635+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Griffin Dunne and David Naughton on 45 Years of AN AMERICAN WEREWOLF IN LONDON",
+          "link": "https://www.fangoria.com/an-american-werewolf-in-london-interview/",
+          "description": "The stars talk about the legendary werewolf film and the emotionally devastating power of wearing Rick Baker's makeup.",
+          "date": "2027-01-02T18:00:48+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2024/03/anamericanwerewolfinlondon111.jpeg"
+        },
+        {
           "title": "Top Horror Movies Streaming This Week",
           "link": "https://www.fangoria.com/top-horror-movies-streaming-this-week/",
           "description": "Christmas and horror movies co-exist in this week's top ten as a large number of the list are holiday themed terror tales like SILENT NIGHT, DEADLY NIGHT, and BLACK CHRISTMAS. Check the list out at FANGORIA.",
@@ -216,13 +223,6 @@
           "description": "Ahead of the film’s 25th anniversary, we spoke to Neil Marshall for FANGORIA Presents: Werwolves about the conception and making of his breakthrough film.",
           "date": "2026-12-30T19:00:03+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2024/03/DogSoldiers1.jpg"
-        },
-        {
-          "title": "THE BOULET BROTHERS’ DRAGULA Season 7 Crowns Its Next Drag Supermonster",
-          "link": "https://www.fangoria.com/boulet-brothers-dragula-season-7-winner/",
-          "description": "A new reign of terror has officially begun.",
-          "date": "2026-12-30T18:32:59+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Dragula-S7.jpg"
         }
       ]
     },
@@ -380,6 +380,27 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Is Zach Cregger's Resident Evil on Netflix? Streaming Date Confirmed",
+          "link": "https://www.pushsquare.com/news/2027/01/is-zach-creggers-resident-evil-on-netflix-streaming-date-confirmed",
+          "description": "Not long to wait. If you haven’t had a chance to watch Sony and Zach Cregger’s award winning adaptation of Resident Evil yet, you’ll be able to stream it on Netflix from 16th January. That’s just two weeks away at the time of publication, following the film’s theatrical run last year. Read the full ",
+          "date": "2027-01-02T18:00:00+00:00",
+          "image": "https://images.pushsquare.com/419459f491ede/large.jpg"
+        },
+        {
+          "title": "Naughty Dog's Neil Druckmann Appears to Tease PS5's Intergalactic for 2027 Release",
+          "link": "https://www.pushsquare.com/news/2027/01/naughty-dogs-neil-druckmann-appears-to-tease-ps5s-intergalactic-for-2027-release",
+          "description": "Turning up the volume. A new screenshot of Intergalactic: The Heretic Prophet posted to director Neil Druckmann’s Instagram account appears to hint at a 2027 release date for the hotly anticipated title. The image – which shows heroine Jordan A. Mun operating her Porsche aircraft – features a close ",
+          "date": "2027-01-02T17:00:00+00:00",
+          "image": "https://images.pushsquare.com/989356026643c/large.jpg"
+        },
+        {
+          "title": "Game of the Year: Push Square Readers' Top 20 PS5 Games of 2026",
+          "link": "https://www.pushsquare.com/features/game-of-the-year-push-square-readers-top-20-ps5-games-of-2026",
+          "description": "As voted by you. Every year, we ask readers of Push Square to vote for their favourite PlayStation games of the last 12 months, with the most popular picks contributing to both our official Game of the Year rankings and the community's own top 20. You're reading the latter right now, as the votes ha",
+          "date": "2027-01-02T16:00:00+00:00",
+          "image": "https://images.pushsquare.com/3246e9c7016bc/large.jpg"
+        },
+        {
           "title": "Talking Point: What Are You Playing This Weekend? - Issue 665",
           "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
           "description": "The first of 2027. Welcome to the first WAYP of 2027! This series has been running weekly for over 10 years now, so we’d be crazy to stop at this point. Graham Banas I think it's time to finish off 007 First Light . Gotta get ready for a new Bond coming sometime relatively soon after all, right? Rea",
@@ -427,27 +448,6 @@
           "description": "\"A matter of interpretation, I’d say\". Game of the Year articles are always such a joy to put together. Reflecting on gaming’s best moments over the past 12 months really puts into perspective just how many amazing things this industry can push out in just one short calendar year. Read the full arti",
           "date": "2026-12-31T20:00:00+00:00",
           "image": "https://images.pushsquare.com/67d16d8bcc974/large.jpg"
-        },
-        {
-          "title": "Game of the Year: #2 - 007 First Light Brings the Best of Hitman and Uncharted in One Chaotic Campaign",
-          "link": "https://www.pushsquare.com/features/game-of-the-year-2-007-first-light-brings-the-best-of-hitman-and-uncharted-in-one-chaotic-campaign",
-          "description": "For the players, James. For my money, IOI’s Hitman: World of Assassination trilogy is one of the greatest games of all time. So with its follow-up 007 First Light , I was really excited to see how the Danish dev would blend its approach to large level design with the gadgets and gizmos James Bond is",
-          "date": "2026-12-31T16:00:00+00:00",
-          "image": "https://images.pushsquare.com/6c86a9be85c72/large.jpg"
-        },
-        {
-          "title": "Zenless Zone Zero Teases Its New Cast of Characters as Competition Hots Up in 2027",
-          "link": "https://www.pushsquare.com/news/2026/12/zenless-zone-zero-teases-its-new-cast-of-characters-as-competition-hots-up-in-2027",
-          "description": "Time is limited. In the increasingly crowded PS5 gacha game space, competition is at an all-time high. Following the recent release of the surprisingly strong Silver Palace , and with the highly anticipated Ananta a little over two weeks away, free-to-play titles are fighting for time more than ever",
-          "date": "2026-12-31T15:30:00+00:00",
-          "image": "https://images.pushsquare.com/8772de5f5f23e/large.jpg"
-        },
-        {
-          "title": "Feature: Our PS5 Predictions for 2026 - Results Revealed",
-          "link": "https://www.pushsquare.com/features/our-ps5-predictions-for-2026-results-revealed",
-          "description": "Who's the all-seer? The year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring. As is tradition, we each cooked up three predictions about 2026, and now we must see who was most accurate in their",
-          "date": "2026-12-31T11:00:00+00:00",
-          "image": "https://images.pushsquare.com/1be91746d4cd7/large.jpg"
         }
       ]
     },
