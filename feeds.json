@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:53:31.399610+00:00",
+  "updated": "2027-01-02T13:22:50.655730+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -80,6 +80,20 @@
       "url": "https://www.denofgeek.com/feed/",
       "articles": [
         {
+          "title": "15 Photos of the 1970s Being Picture Perfect",
+          "link": "https://www.denofgeek.com/msn/15-photos-of-the-1970s-being-picture-perfect/",
+          "description": "The 70s were certainly a great time to be alive. The same can be said about any time throughout human history, since it highly depends on where you were when certain historical moments happened. But the distance to the 70s makes it so it has an air of nostalgia other decades don’t have. This is why ",
+          "date": "2027-01-02T11:45:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-52.jpg"
+        },
+        {
+          "title": "13 Things Everyone Gets Wrong About Astrology",
+          "link": "https://www.denofgeek.com/msn/13-things-everyone-gets-wrong-about-astrology/",
+          "description": "Whether you religiously check your horoscope or dismiss astrology altogether, chances are you've encountered some misconceptions about the practice. Popular culture has largely reduced astrology to twelve personality types and warnings about Mercury retrograde. However, its history stretches back th",
+          "date": "2027-01-02T11:45:00+00:00",
+          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/img-51-1.jpg"
+        },
+        {
           "title": "15 Vintage Photos of Fun Bedrooms From the ’70s and ’80s",
           "link": "https://www.denofgeek.com/msn/15-vintage-photos-of-fun-bedrooms-from-the-70s-and-80s/",
           "description": "Back in the ’70s and ’80s, decorating a bedroom meant picking out wallpaper, finding a bedspread to match, and leaving enough room on the walls for a few favorite posters. Some kids grew up surrounded by rainbows and cartoon characters, while others devoted their bedrooms to music or sports. Adults ",
@@ -134,20 +148,6 @@
           "description": "Being considered a dangerous woman in ancient Rome meant something quite different from being wanted by the authorities in the 20th century. Some women earned that reputation by challenging powerful empires and fighting to preserve their independence. Others used their positions of authority to pers",
           "date": "2026-12-31T13:30:00+00:00",
           "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-4-4.jpg"
-        },
-        {
-          "title": "Upcoming Movies in 2027: The Most Anticipated Films of the New Year",
-          "link": "https://www.denofgeek.com/movies/upcoming-movies-2027-most-anticipated/",
-          "description": "Should old movie experiences be forgot and never brought to mind? Absolutely not! 2026 was a banner year for moviegoing, as we can attest right here, and its legacy is far from done as we head into awards season. Nevertheless, even while savoring the year that was, New Year’s is the moment we get to",
-          "date": "2026-12-31T13:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Upcoming-Movies-in-2027.png"
-        },
-        {
-          "title": "15 of Television’s Longest Running Shows",
-          "link": "https://www.denofgeek.com/msn/15-of-televisions-longest-running-shows/",
-          "description": "Someone who started watching General Hospital when it premiered could have raised an entire family while keeping up with the residents of Port Charles. Soap operas have a particular advantage when it comes to longevity, since there's always another wedding, family feud, or mysterious relative waitin",
-          "date": "2026-12-31T13:00:00+00:00",
-          "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/wp_image-_id__1009544_sizeSlug___large__linkDestination___none_-_-_figure-class_wp-block-image-size-large___img-src_https___www.denofgeek.com_wp-content_uploads_2026_07_image_b11ece.png_resize1024-2-5.jpg"
         }
       ]
     },
