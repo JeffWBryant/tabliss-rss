@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:59:09.559310+00:00",
+  "updated": "2027-01-02T05:53:31.399610+00:00",
   "feeds": {
     "Bloody Disgusting": {
       "url": "https://bloody-disgusting.com/feed",
@@ -155,6 +155,13 @@
       "url": "https://www.fangoria.com/feed/",
       "articles": [
         {
+          "title": "Top Horror Movies Streaming This Week",
+          "link": "https://www.fangoria.com/top-horror-movies-streaming-this-week/",
+          "description": "Christmas and horror movies co-exist in this week's top ten as a large number of the list are holiday themed terror tales like SILENT NIGHT, DEADLY NIGHT, and BLACK CHRISTMAS. Check the list out at FANGORIA.",
+          "date": "2027-01-02T04:03:21+00:00",
+          "image": "https://www.fangoria.com/wp-content/uploads/2027/01/MV5BMmNhYzk3MDAtMGRiNi00ZGE3LTliNmMtZDlhMTIxN2EyZGQ4XkEyXkFqcGc@._V1_-scaled.jpg"
+        },
+        {
           "title": "10 Terrifying Horror Collectibles You’ll Want To Take Home And Where To Find Them",
           "link": "https://www.fangoria.com/10-terrifying-horror-collectibles-youll-want-to-take-home-and-where-to-find-them-january-2027/",
           "description": "Chase away the January blues with some retail therapy, horror style.",
@@ -216,13 +223,6 @@
           "description": "A new reign of terror has officially begun.",
           "date": "2026-12-30T18:32:59+00:00",
           "image": "https://www.fangoria.com/wp-content/uploads/2026/12/Dragula-S7.jpg"
-        },
-        {
-          "title": "LITTLE SHOP OF HORRORS: The Monster Musical Masterpiece, 40 Years Later",
-          "link": "https://www.fangoria.com/little-shop-of-horrors-the-monster-musical-masterpiece-40-years-later/",
-          "description": "On the 21st day of the month of September in an early year of a decade not too long before our own, the human race suddenly encountered a deadly threat to its very existence...",
-          "date": "2026-12-30T17:00:21+00:00",
-          "image": "https://www.fangoria.com/wp-content/uploads/2026/12/littleshopofhorrors.jpg"
         }
       ]
     },
@@ -380,6 +380,13 @@
       "url": "https://www.pushsquare.com/feeds/latest",
       "articles": [
         {
+          "title": "Talking Point: What Are You Playing This Weekend? - Issue 665",
+          "link": "https://www.pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-665",
+          "description": "The first of 2027. Welcome to the first WAYP of 2027! This series has been running weekly for over 10 years now, so we’d be crazy to stop at this point. Graham Banas I think it's time to finish off 007 First Light . Gotta get ready for a new Bond coming sometime relatively soon after all, right? Rea",
+          "date": "2027-01-02T00:00:00+00:00",
+          "image": "https://images.pushsquare.com/ca39f29dfd489/large.jpg"
+        },
+        {
           "title": "Game of the Year: 20 Most Anticipated PS5 Games of 2027",
           "link": "https://www.pushsquare.com/features/game-of-the-year-20-most-anticipated-ps5-games-of-2027",
           "description": "Another huge year for PS5. As has become a Push Square tradition, we're wrapping up our Game of the Year coverage by looking towards the future. Near the end of 2026, we asked the community to vote for their most anticipated PS5 games of 2027 — and thousands upon thousands of you answered the call. ",
@@ -441,13 +448,6 @@
           "description": "Who's the all-seer? The year 2026 is over, and as 2027 whirs into motion, it's time to look back on all the predictions the Push Square team made about what this past year would bring. As is tradition, we each cooked up three predictions about 2026, and now we must see who was most accurate in their",
           "date": "2026-12-31T11:00:00+00:00",
           "image": "https://images.pushsquare.com/1be91746d4cd7/large.jpg"
-        },
-        {
-          "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
-          "link": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
-          "description": "Co-op mode available separately. As was the case with its previous game, dev Sucker Punch will be decoupling co-op spin-off Ghost of Yotei Legends and giving it away to all subscribers on PS Plus Essential . There’s no word just yet whether you’ll be able to purchase this separately, but it’s safe t",
-          "date": "2026-12-31T00:00:00+00:00",
-          "image": "https://images.pushsquare.com/65fd9c4726bb1/large.jpg"
         }
       ]
     },
